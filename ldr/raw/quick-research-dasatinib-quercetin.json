@@ -1,0 +1,606 @@
+{
+  "status": "success",
+  "summary": "Human clinical-trial evidence for dasatinib plus quercetin (D+Q) as a senolytic is limited to small pilot and early-phase studies, but it includes reports that intermittent D+Q can reduce senescent-cell burden or inflammatory/senescence-associated biomarkers and may improve physical-function measures. Specific human trial results reported include:\n\n- A pilot clinical trial in patients with diabetic kidney disease found that D+Q reduced systemic inflammation and markers associated with senescent cells, providing preliminary evidence that senescent cells can be decreased in humans [2], [9], [10], [15], [16].  \n- The first published human senolytic pilot study involved 14 adults with idiopathic pulmonary fibrosis who received dasatinib and quercetin, establishing early human use of the combination [4].  \n- Broader summaries report that recent human clinical trials of D+Q reduced the number of senescent cells and improved physical performance [13].  \n- A 20-week, phase 2 randomized controlled trial enrolled 60 healthy postmenopausal women and intermittently administered a senolytic combination composed of dasatinib and quercetin, indicating more controlled human testing of the regimen [7].  \n- Human clinical studies have described D+Q dosing protocols such as dasatinib 100 mg for two days plus quercetin [11].  \n- Overall, only small completed human clinical data exist for D+Q, and the evidence remains preliminary rather than definitive [1], [17], [18].",
+  "findings": [
+    {
+      "phase": "Iteration 1",
+      "content": "Searched with 1 questions, found 20 results.",
+      "question": "What clinical trial results exist for dasatinib plus quercetin as a senolytic in humans?",
+      "documents": []
+    },
+    {
+      "phase": "Final synthesis",
+      "content": "Human clinical-trial evidence for dasatinib plus quercetin (D+Q) as a senolytic is limited to small pilot and early-phase studies, but it includes reports that intermittent D+Q can reduce senescent-cell burden or inflammatory/senescence-associated biomarkers and may improve physical-function measures. Specific human trial results reported include:\n\n- A pilot clinical trial in patients with diabetic kidney disease found that D+Q reduced systemic inflammation and markers associated with senescent cells, providing preliminary evidence that senescent cells can be decreased in humans [2], [9], [10], [15], [16].  \n- The first published human senolytic pilot study involved 14 adults with idiopathic pulmonary fibrosis who received dasatinib and quercetin, establishing early human use of the combination [4].  \n- Broader summaries report that recent human clinical trials of D+Q reduced the number of senescent cells and improved physical performance [13].  \n- A 20-week, phase 2 randomized controlled trial enrolled 60 healthy postmenopausal women and intermittently administered a senolytic combination composed of dasatinib and quercetin, indicating more controlled human testing of the regimen [7].  \n- Human clinical studies have described D+Q dosing protocols such as dasatinib 100 mg for two days plus quercetin [11].  \n- Overall, only small completed human clinical data exist for D+Q, and the evidence remains preliminary rather than definitive [1], [17], [18].",
+      "question": "What clinical trial results exist for dasatinib plus quercetin as a senolytic in humans?",
+      "search_results": [
+        {
+          "id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12120425/",
+          "title": "Protocol for a pilot clinical trial of the senolytic drug combination ...",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12120425/",
+          "snippet": "Emerging research suggests that the senolytic regimen of dasatinib + quercetin (D+Q) reduces senescent cells, potentially mitigating age-related health and ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "1"
+        },
+        {
+          "id": "https://www.sciencedirect.com/science/article/pii/S2352396426000058",
+          "title": "Senolytics, dasatanib plus quercetin , reduce kidney inflammation ...",
+          "link": "https://www.sciencedirect.com/science/article/pii/S2352396426000058",
+          "snippet": "In our pilot clinical trial in patients with DKD, the senolytic combination dasatinib plus quercetin (D + Q) reduced systemic inflammation, senescent cell ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "2"
+        },
+        {
+          "id": "https://www.nature.com/articles/s41467-021-25453-2",
+          "title": "Long-term treatment with senolytic drugs Dasatinib and Quercetin ...",
+          "link": "https://www.nature.com/articles/s41467-021-25453-2",
+          "snippet": "Sep 3, 2021 ... Due to the link between disc degeneration and senescence, we explored the ability of the Dasatinib and Quercetin drug combination (D + Q) to ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "3"
+        },
+        {
+          "id": "https://acibademinternational.com/blog/quercetin-and-fisetin-the-senolytic-flavonoids-what-trials-show/",
+          "title": "Quercetin and Fisetin: The Senolytic Flavonoids: What Trials Show",
+          "link": "https://acibademinternational.com/blog/quercetin-and-fisetin-the-senolytic-flavonoids-what-trials-show/",
+          "snippet": "Oct 16, 2026 ... The first human senolytic pilot was published: 14 adults with idiopathic pulmonary fibrosis, a progressive scarring lung disease, received ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "4"
+        },
+        {
+          "id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9924942/",
+          "title": "Senolytic drugs, dasatinib and quercetin , attenuate adipose tissue ...",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9924942/",
+          "snippet": "Here, we demonstrate that dasatinib and quercetin (D&Q) have senolytic effects, reducing age‐related increase in senescence‐associated β‐galactosidase, ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "5"
+        },
+        {
+          "id": "https://www.vitalsvault.com/blog/senolytic-drugs-dasatinib-quercetin-brain-risks",
+          "title": "Dasatinib + Quercetin Brain Risks: What the New Study Shows",
+          "link": "https://www.vitalsvault.com/blog/senolytic-drugs-dasatinib-quercetin-brain-risks",
+          "snippet": "Aug 3, 2026 ... A new study published in PNAS has found that the most popular senolytic drug combination — dasatinib paired with quercetin — causes ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "6"
+        },
+        {
+          "id": "https://newsnetwork.mayoclinic.org/discussion/drugs-that-kill-zombie-cells-may-benefit-some-older-women-but-not-all-mayo-clinic-study-finds/",
+          "title": "Drugs that kill \"zombie\" cells may benefit some older women, but not ...",
+          "link": "https://newsnetwork.mayoclinic.org/discussion/drugs-that-kill-zombie-cells-may-benefit-some-older-women-but-not-all-mayo-clinic-study-finds/",
+          "snippet": "Jul 2, 2024 ... In the 20-week, phase 2 randomized controlled trial , 60 healthy women past menopause intermittently received a senolytic combination composed of ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "7"
+        },
+        {
+          "id": "https://www.empiremedicaltraining.com/antiaging-regenerative-workshops/resources/peptide-therapy/dasatinib-quercetin/",
+          "title": "Dasatinib + Quercetin : The Senolytic Combination",
+          "link": "https://www.empiremedicaltraining.com/antiaging-regenerative-workshops/resources/peptide-therapy/dasatinib-quercetin/",
+          "snippet": "The leading senolytic protocol combines a leukemia chemotherapy drug with a supplement flavonoid. The concept is genuinely important; what patients often miss ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "8"
+        },
+        {
+          "id": "https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=2467&context=som_pub",
+          "title": "Evaluation of Exploratory Fluid Biomarker Results from a Phase 1 ...",
+          "link": "https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=2467&context=som_pub",
+          "snippet": "Mar 8, 2024 ... from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney ... Senolytic drugs, dasatinib and quercetin ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "9"
+        },
+        {
+          "id": "https://www.thelancet.com/article/S2352-3964(19)30591-2/fulltext",
+          "title": "Senolytics decrease senescent cells in humans - The Lancet",
+          "link": "https://www.thelancet.com/article/S2352-3964(19)30591-2/fulltext",
+          "snippet": "Sep 18, 2019 ... Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "10"
+        },
+        {
+          "id": "https://clinicaltrials.gov/study/NCT04313634",
+          "title": "NCT04313634 | Targeting Cellular Senescence With Senolytics to ...",
+          "link": "https://clinicaltrials.gov/study/NCT04313634",
+          "snippet": "... clinical research studies and information about their results . The ... Subjects will receive Dasatinib (D; 100 mg for two days) plus Quercetin (Q ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "11"
+        },
+        {
+          "id": "https://onlinelibrary.wiley.com/doi/full/10.1111/acel.14361",
+          "title": "Senolytic therapy combining Dasatinib and Quercetin restores the ...",
+          "link": "https://onlinelibrary.wiley.com/doi/full/10.1111/acel.14361",
+          "snippet": "Oct 14, 2024 ... Senolytic therapy combining Dasatinib and Quercetin restores the chondrogenic phenotype of human osteoarthritic chondrocytes by the release of ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "12"
+        },
+        {
+          "id": "https://www.researchsquare.com/article/rs-123815/latest.pdf",
+          "title": "Long-term treatment with senolytic drugs Dasatinib and Quercetin ...",
+          "link": "https://www.researchsquare.com/article/rs-123815/latest.pdf",
+          "snippet": "Jan 21, 2021 ... In recent human clinical trials, D + Q reduced the number of senescent cells and improved physical performance27,28. Cognizant of these results , ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "13"
+        },
+        {
+          "id": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1748788/full",
+          "title": "Dasatinib and quercetin mitigate radiation-induced lung injury by ...",
+          "link": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1748788/full",
+          "snippet": "At the cellular and molecular levels, our data further elucidate the mechanisms underlying DQ's efficacy. DQ treatment markedly reduced the burden of senescent ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "14"
+        },
+        {
+          "id": "https://www.neurotherapeuticsjournal.org/article/S1878-7479(25)00069-8/fulltext",
+          "title": "Evaluation of exploratory fluid biomarkers from a phase 1 senolytic ...",
+          "link": "https://www.neurotherapeuticsjournal.org/article/S1878-7479(25)00069-8/fulltext",
+          "snippet": "Senolytics decrease senescent cells in humans: preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease.",
+          "engine": "searxng",
+          "category": "general",
+          "index": "15"
+        },
+        {
+          "id": "https://www.worldofmolecules.com/anti-aging-and-senolytics/dasatinib-and-quercetin-molecules.html",
+          "title": "Quercetin and Dasatinub -- Anti-Aging and Senolytic Properties",
+          "link": "https://www.worldofmolecules.com/anti-aging-and-senolytics/dasatinib-and-quercetin-molecules.html",
+          "snippet": "... clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease. \"...Senescent cells, which can release factors that cause ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "16"
+        },
+        {
+          "id": "https://www.fightaging.org/archives/2023/09/a-continued-painfully-slow-assessment-of-the-dasatinib-and-quercetin-senolytic-treatment-in-human-trials/",
+          "title": "A Continued Painfully Slow Assessment of the Dasatinib and ...",
+          "link": "https://www.fightaging.org/archives/2023/09/a-continued-painfully-slow-assessment-of-the-dasatinib-and-quercetin-senolytic-treatment-in-human-trials/",
+          "snippet": "Sep 14, 2023 ... A Continued Painfully Slow Assessment of the Dasatinib and Quercetin Senolytic Treatment in Human Trials ... A single course of treatment with the ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "17"
+        },
+        {
+          "id": "https://www.livenowlongevity.com/senolytics-evidence-grades",
+          "title": "Senolytics & Senolytic Supplements: Evidence Grades (2026)",
+          "link": "https://www.livenowlongevity.com/senolytics-evidence-grades",
+          "snippet": "Oct 30, 2026 ... Of the major candidates, only the dasatinib + quercetin combination has completed small human clinical data (Hickson 2019), and no senolytic is ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "18"
+        },
+        {
+          "id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8514064/",
+          "title": "Senolytic Combination of Dasatinib and Quercetin Alleviates ... - PMC",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8514064/",
+          "snippet": "Senescent cells accumulate in multiple tissues with aging and at etiological sites of multiple chronic disorders. The senolytic drug combination, Dasatinib plus ...",
+          "engine": "searxng",
+          "category": "general",
+          "index": "19"
+        },
+        {
+          "id": "https://www.mdpi.com/2079-9721/12/12/317",
+          "title": "Dasatinib and Quercetin as Senolytic Drugs Improve Fat Deposition ...",
+          "link": "https://www.mdpi.com/2079-9721/12/12/317",
+          "snippet": "Dec 4, 2024 ... Recently, dasatinib , an antitumor agent, and quercetin , a dietary supplement, were combined as a senolytic drug to eliminate senescent cells.",
+          "engine": "searxng",
+          "category": "general",
+          "index": "20"
+        }
+      ],
+      "documents": [
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12120425/",
+            "title": "Protocol for a pilot clinical trial of the senolytic drug combination ...",
+            "index": 1
+          },
+          "page_content": "Emerging research suggests that the senolytic regimen of dasatinib + quercetin (D+Q) reduces senescent cells, potentially mitigating age-related health and ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.sciencedirect.com/science/article/pii/S2352396426000058",
+            "title": "Senolytics, dasatanib plus quercetin , reduce kidney inflammation ...",
+            "index": 2
+          },
+          "page_content": "In our pilot clinical trial in patients with DKD, the senolytic combination dasatinib plus quercetin (D + Q) reduced systemic inflammation, senescent cell ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.nature.com/articles/s41467-021-25453-2",
+            "title": "Long-term treatment with senolytic drugs Dasatinib and Quercetin ...",
+            "index": 3
+          },
+          "page_content": "Sep 3, 2021 ... Due to the link between disc degeneration and senescence, we explored the ability of the Dasatinib and Quercetin drug combination (D + Q) to ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://acibademinternational.com/blog/quercetin-and-fisetin-the-senolytic-flavonoids-what-trials-show/",
+            "title": "Quercetin and Fisetin: The Senolytic Flavonoids: What Trials Show",
+            "index": 4
+          },
+          "page_content": "Oct 16, 2026 ... The first human senolytic pilot was published: 14 adults with idiopathic pulmonary fibrosis, a progressive scarring lung disease, received ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9924942/",
+            "title": "Senolytic drugs, dasatinib and quercetin , attenuate adipose tissue ...",
+            "index": 5
+          },
+          "page_content": "Here, we demonstrate that dasatinib and quercetin (D&Q) have senolytic effects, reducing age‐related increase in senescence‐associated β‐galactosidase, ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.vitalsvault.com/blog/senolytic-drugs-dasatinib-quercetin-brain-risks",
+            "title": "Dasatinib + Quercetin Brain Risks: What the New Study Shows",
+            "index": 6
+          },
+          "page_content": "Aug 3, 2026 ... A new study published in PNAS has found that the most popular senolytic drug combination — dasatinib paired with quercetin — causes ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://newsnetwork.mayoclinic.org/discussion/drugs-that-kill-zombie-cells-may-benefit-some-older-women-but-not-all-mayo-clinic-study-finds/",
+            "title": "Drugs that kill \"zombie\" cells may benefit some older women, but not ...",
+            "index": 7
+          },
+          "page_content": "Jul 2, 2024 ... In the 20-week, phase 2 randomized controlled trial , 60 healthy women past menopause intermittently received a senolytic combination composed of ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.empiremedicaltraining.com/antiaging-regenerative-workshops/resources/peptide-therapy/dasatinib-quercetin/",
+            "title": "Dasatinib + Quercetin : The Senolytic Combination",
+            "index": 8
+          },
+          "page_content": "The leading senolytic protocol combines a leukemia chemotherapy drug with a supplement flavonoid. The concept is genuinely important; what patients often miss ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=2467&context=som_pub",
+            "title": "Evaluation of Exploratory Fluid Biomarker Results from a Phase 1 ...",
+            "index": 9
+          },
+          "page_content": "Mar 8, 2024 ... from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney ... Senolytic drugs, dasatinib and quercetin ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.thelancet.com/article/S2352-3964(19)30591-2/fulltext",
+            "title": "Senolytics decrease senescent cells in humans - The Lancet",
+            "index": 10
+          },
+          "page_content": "Sep 18, 2019 ... Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://clinicaltrials.gov/study/NCT04313634",
+            "title": "NCT04313634 | Targeting Cellular Senescence With Senolytics to ...",
+            "index": 11
+          },
+          "page_content": "... clinical research studies and information about their results . The ... Subjects will receive Dasatinib (D; 100 mg for two days) plus Quercetin (Q ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://onlinelibrary.wiley.com/doi/full/10.1111/acel.14361",
+            "title": "Senolytic therapy combining Dasatinib and Quercetin restores the ...",
+            "index": 12
+          },
+          "page_content": "Oct 14, 2024 ... Senolytic therapy combining Dasatinib and Quercetin restores the chondrogenic phenotype of human osteoarthritic chondrocytes by the release of ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.researchsquare.com/article/rs-123815/latest.pdf",
+            "title": "Long-term treatment with senolytic drugs Dasatinib and Quercetin ...",
+            "index": 13
+          },
+          "page_content": "Jan 21, 2021 ... In recent human clinical trials, D + Q reduced the number of senescent cells and improved physical performance27,28. Cognizant of these results , ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1748788/full",
+            "title": "Dasatinib and quercetin mitigate radiation-induced lung injury by ...",
+            "index": 14
+          },
+          "page_content": "At the cellular and molecular levels, our data further elucidate the mechanisms underlying DQ's efficacy. DQ treatment markedly reduced the burden of senescent ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.neurotherapeuticsjournal.org/article/S1878-7479(25)00069-8/fulltext",
+            "title": "Evaluation of exploratory fluid biomarkers from a phase 1 senolytic ...",
+            "index": 15
+          },
+          "page_content": "Senolytics decrease senescent cells in humans: preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease.",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.worldofmolecules.com/anti-aging-and-senolytics/dasatinib-and-quercetin-molecules.html",
+            "title": "Quercetin and Dasatinub -- Anti-Aging and Senolytic Properties",
+            "index": 16
+          },
+          "page_content": "... clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease. \"...Senescent cells, which can release factors that cause ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.fightaging.org/archives/2023/09/a-continued-painfully-slow-assessment-of-the-dasatinib-and-quercetin-senolytic-treatment-in-human-trials/",
+            "title": "A Continued Painfully Slow Assessment of the Dasatinib and ...",
+            "index": 17
+          },
+          "page_content": "Sep 14, 2023 ... A Continued Painfully Slow Assessment of the Dasatinib and Quercetin Senolytic Treatment in Human Trials ... A single course of treatment with the ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.livenowlongevity.com/senolytics-evidence-grades",
+            "title": "Senolytics & Senolytic Supplements: Evidence Grades (2026)",
+            "index": 18
+          },
+          "page_content": "Oct 30, 2026 ... Of the major candidates, only the dasatinib + quercetin combination has completed small human clinical data (Hickson 2019), and no senolytic is ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8514064/",
+            "title": "Senolytic Combination of Dasatinib and Quercetin Alleviates ... - PMC",
+            "index": 19
+          },
+          "page_content": "Senescent cells accumulate in multiple tissues with aging and at etiological sites of multiple chronic disorders. The senolytic drug combination, Dasatinib plus ...",
+          "type": "Document"
+        },
+        {
+          "id": null,
+          "metadata": {
+            "source": "https://www.mdpi.com/2079-9721/12/12/317",
+            "title": "Dasatinib and Quercetin as Senolytic Drugs Improve Fat Deposition ...",
+            "index": 20
+          },
+          "page_content": "Dec 4, 2024 ... Recently, dasatinib , an antitumor agent, and quercetin , a dietary supplement, were combined as a senolytic drug to eliminate senescent cells.",
+          "type": "Document"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12120425/",
+      "title": "Protocol for a pilot clinical trial of the senolytic drug combination ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12120425/",
+      "snippet": "Emerging research suggests that the senolytic regimen of dasatinib + quercetin (D+Q) reduces senescent cells, potentially mitigating age-related health and ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "1",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.sciencedirect.com/science/article/pii/S2352396426000058",
+      "title": "Senolytics, dasatanib plus quercetin , reduce kidney inflammation ...",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352396426000058",
+      "snippet": "In our pilot clinical trial in patients with DKD, the senolytic combination dasatinib plus quercetin (D + Q) reduced systemic inflammation, senescent cell ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "2",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.nature.com/articles/s41467-021-25453-2",
+      "title": "Long-term treatment with senolytic drugs Dasatinib and Quercetin ...",
+      "link": "https://www.nature.com/articles/s41467-021-25453-2",
+      "snippet": "Sep 3, 2021 ... Due to the link between disc degeneration and senescence, we explored the ability of the Dasatinib and Quercetin drug combination (D + Q) to ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "3",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://acibademinternational.com/blog/quercetin-and-fisetin-the-senolytic-flavonoids-what-trials-show/",
+      "title": "Quercetin and Fisetin: The Senolytic Flavonoids: What Trials Show",
+      "link": "https://acibademinternational.com/blog/quercetin-and-fisetin-the-senolytic-flavonoids-what-trials-show/",
+      "snippet": "Oct 16, 2026 ... The first human senolytic pilot was published: 14 adults with idiopathic pulmonary fibrosis, a progressive scarring lung disease, received ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "4",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9924942/",
+      "title": "Senolytic drugs, dasatinib and quercetin , attenuate adipose tissue ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9924942/",
+      "snippet": "Here, we demonstrate that dasatinib and quercetin (D&Q) have senolytic effects, reducing age‐related increase in senescence‐associated β‐galactosidase, ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "5",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.vitalsvault.com/blog/senolytic-drugs-dasatinib-quercetin-brain-risks",
+      "title": "Dasatinib + Quercetin Brain Risks: What the New Study Shows",
+      "link": "https://www.vitalsvault.com/blog/senolytic-drugs-dasatinib-quercetin-brain-risks",
+      "snippet": "Aug 3, 2026 ... A new study published in PNAS has found that the most popular senolytic drug combination — dasatinib paired with quercetin — causes ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "6",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://newsnetwork.mayoclinic.org/discussion/drugs-that-kill-zombie-cells-may-benefit-some-older-women-but-not-all-mayo-clinic-study-finds/",
+      "title": "Drugs that kill \"zombie\" cells may benefit some older women, but not ...",
+      "link": "https://newsnetwork.mayoclinic.org/discussion/drugs-that-kill-zombie-cells-may-benefit-some-older-women-but-not-all-mayo-clinic-study-finds/",
+      "snippet": "Jul 2, 2024 ... In the 20-week, phase 2 randomized controlled trial , 60 healthy women past menopause intermittently received a senolytic combination composed of ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "7",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.empiremedicaltraining.com/antiaging-regenerative-workshops/resources/peptide-therapy/dasatinib-quercetin/",
+      "title": "Dasatinib + Quercetin : The Senolytic Combination",
+      "link": "https://www.empiremedicaltraining.com/antiaging-regenerative-workshops/resources/peptide-therapy/dasatinib-quercetin/",
+      "snippet": "The leading senolytic protocol combines a leukemia chemotherapy drug with a supplement flavonoid. The concept is genuinely important; what patients often miss ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "8",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=2467&context=som_pub",
+      "title": "Evaluation of Exploratory Fluid Biomarker Results from a Phase 1 ...",
+      "link": "https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=2467&context=som_pub",
+      "snippet": "Mar 8, 2024 ... from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney ... Senolytic drugs, dasatinib and quercetin ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "9",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.thelancet.com/article/S2352-3964(19)30591-2/fulltext",
+      "title": "Senolytics decrease senescent cells in humans - The Lancet",
+      "link": "https://www.thelancet.com/article/S2352-3964(19)30591-2/fulltext",
+      "snippet": "Sep 18, 2019 ... Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "10",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://clinicaltrials.gov/study/NCT04313634",
+      "title": "NCT04313634 | Targeting Cellular Senescence With Senolytics to ...",
+      "link": "https://clinicaltrials.gov/study/NCT04313634",
+      "snippet": "... clinical research studies and information about their results . The ... Subjects will receive Dasatinib (D; 100 mg for two days) plus Quercetin (Q ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "11",
+      "primary_source_class": "clinical_trial"
+    },
+    {
+      "id": "https://onlinelibrary.wiley.com/doi/full/10.1111/acel.14361",
+      "title": "Senolytic therapy combining Dasatinib and Quercetin restores the ...",
+      "link": "https://onlinelibrary.wiley.com/doi/full/10.1111/acel.14361",
+      "snippet": "Oct 14, 2024 ... Senolytic therapy combining Dasatinib and Quercetin restores the chondrogenic phenotype of human osteoarthritic chondrocytes by the release of ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "12",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.researchsquare.com/article/rs-123815/latest.pdf",
+      "title": "Long-term treatment with senolytic drugs Dasatinib and Quercetin ...",
+      "link": "https://www.researchsquare.com/article/rs-123815/latest.pdf",
+      "snippet": "Jan 21, 2021 ... In recent human clinical trials, D + Q reduced the number of senescent cells and improved physical performance27,28. Cognizant of these results , ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "13",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1748788/full",
+      "title": "Dasatinib and quercetin mitigate radiation-induced lung injury by ...",
+      "link": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1748788/full",
+      "snippet": "At the cellular and molecular levels, our data further elucidate the mechanisms underlying DQ's efficacy. DQ treatment markedly reduced the burden of senescent ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "14",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.neurotherapeuticsjournal.org/article/S1878-7479(25)00069-8/fulltext",
+      "title": "Evaluation of exploratory fluid biomarkers from a phase 1 senolytic ...",
+      "link": "https://www.neurotherapeuticsjournal.org/article/S1878-7479(25)00069-8/fulltext",
+      "snippet": "Senolytics decrease senescent cells in humans: preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease.",
+      "engine": "searxng",
+      "category": "general",
+      "index": "15",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.worldofmolecules.com/anti-aging-and-senolytics/dasatinib-and-quercetin-molecules.html",
+      "title": "Quercetin and Dasatinub -- Anti-Aging and Senolytic Properties",
+      "link": "https://www.worldofmolecules.com/anti-aging-and-senolytics/dasatinib-and-quercetin-molecules.html",
+      "snippet": "... clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease. \"...Senescent cells, which can release factors that cause ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "16",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.fightaging.org/archives/2023/09/a-continued-painfully-slow-assessment-of-the-dasatinib-and-quercetin-senolytic-treatment-in-human-trials/",
+      "title": "A Continued Painfully Slow Assessment of the Dasatinib and ...",
+      "link": "https://www.fightaging.org/archives/2023/09/a-continued-painfully-slow-assessment-of-the-dasatinib-and-quercetin-senolytic-treatment-in-human-trials/",
+      "snippet": "Sep 14, 2023 ... A Continued Painfully Slow Assessment of the Dasatinib and Quercetin Senolytic Treatment in Human Trials ... A single course of treatment with the ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "17",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.livenowlongevity.com/senolytics-evidence-grades",
+      "title": "Senolytics & Senolytic Supplements: Evidence Grades (2026)",
+      "link": "https://www.livenowlongevity.com/senolytics-evidence-grades",
+      "snippet": "Oct 30, 2026 ... Of the major candidates, only the dasatinib + quercetin combination has completed small human clinical data (Hickson 2019), and no senolytic is ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "18",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8514064/",
+      "title": "Senolytic Combination of Dasatinib and Quercetin Alleviates ... - PMC",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8514064/",
+      "snippet": "Senescent cells accumulate in multiple tissues with aging and at etiological sites of multiple chronic disorders. The senolytic drug combination, Dasatinib plus ...",
+      "engine": "searxng",
+      "category": "general",
+      "index": "19",
+      "primary_source_class": "none"
+    },
+    {
+      "id": "https://www.mdpi.com/2079-9721/12/12/317",
+      "title": "Dasatinib and Quercetin as Senolytic Drugs Improve Fat Deposition ...",
+      "link": "https://www.mdpi.com/2079-9721/12/12/317",
+      "snippet": "Dec 4, 2024 ... Recently, dasatinib , an antitumor agent, and quercetin , a dietary supplement, were combined as a senolytic drug to eliminate senescent cells.",
+      "engine": "searxng",
+      "category": "general",
+      "index": "20",
+      "primary_source_class": "none"
+    }
+  ],
+  "sources_count": 20,
+  "iterations": 1,
+  "formatted_findings": "Human clinical-trial evidence for dasatinib plus quercetin (D+Q) as a senolytic is limited to small pilot and early-phase studies, but it includes reports that intermittent D+Q can reduce senescent-cell burden or inflammatory/senescence-associated biomarkers and may improve physical-function measures. Specific human trial results reported include:\n\n- A pilot clinical trial in patients with diabetic kidney disease found that D+Q reduced systemic inflammation and markers associated with senescent cells, providing preliminary evidence that senescent cells can be decreased in humans [2], [9], [10], [15], [16].  \n- The first published human senolytic pilot study involved 14 adults with idiopathic pulmonary fibrosis who received dasatinib and quercetin, establishing early human use of the combination [4].  \n- Broader summaries report that recent human clinical trials of D+Q reduced the number of senescent cells and improved physical performance [13].  \n- A 20-week, phase 2 randomized controlled trial enrolled 60 healthy postmenopausal women and intermittently administered a senolytic combination composed of dasatinib and quercetin, indicating more controlled human testing of the regimen [7].  \n- Human clinical studies have described D+Q dosing protocols such as dasatinib 100 mg for two days plus quercetin [11].  \n- Overall, only small completed human clinical data exist for D+Q, and the evidence remains preliminary rather than definitive [1], [17], [18].\n\n[1] Protocol for a pilot clinical trial of the senolytic drug combination ... (source nr: 1)\n   URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12120425\n\n[2] Senolytics, dasatanib plus quercetin , reduce kidney inflammation ... (source nr: 2)\n   URL: https://www.sciencedirect.com/science/article/pii/S2352396426000058\n\n[4] Quercetin and Fisetin: The Senolytic Flavonoids: What Trials Show (source nr: 4)\n   URL: https://acibademinternational.com/blog/quercetin-and-fisetin-the-senolytic-flavonoids-what-trials-show\n\n[7] Drugs that kill \"zombie\" cells may benefit some older women, but not ... (source nr: 7)\n   URL: https://newsnetwork.mayoclinic.org/discussion/drugs-that-kill-zombie-cells-may-benefit-some-older-women-but-not-all-mayo-clinic-study-finds\n\n[9] Evaluation of Exploratory Fluid Biomarker Results from a Phase 1 ... (source nr: 9)\n   URL: https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=2467&context=som_pub\n\n[10] Senolytics decrease senescent cells in humans - The Lancet (source nr: 10)\n   URL: https://www.thelancet.com/article/S2352-3964(19)30591-2/fulltext\n\n[11] NCT04313634 | Targeting Cellular Senescence With Senolytics to ... (source nr: 11)\n   URL: https://clinicaltrials.gov/study/NCT04313634\n\n[13] Long-term treatment with senolytic drugs Dasatinib and Quercetin ... (source nr: 13)\n   URL: https://www.researchsquare.com/article/rs-123815/latest.pdf\n\n[15] Evaluation of exploratory fluid biomarkers from a phase 1 senolytic ... (source nr: 15)\n   URL: https://www.neurotherapeuticsjournal.org/article/S1878-7479(25)00069-8/fulltext\n\n[16] Quercetin and Dasatinub -- Anti-Aging and Senolytic Properties (source nr: 16)\n   URL: https://www.worldofmolecules.com/anti-aging-and-senolytics/dasatinib-and-quercetin-molecules.html\n\n[17] A Continued Painfully Slow Assessment of the Dasatinib and ... (source nr: 17)\n   URL: https://www.fightaging.org/archives/2023/09/a-continued-painfully-slow-assessment-of-the-dasatinib-and-quercetin-senolytic-treatment-in-human-trials\n\n[18] Senolytics & Senolytic Supplements: Evidence Grades (2026) (source nr: 18)\n   URL: https://www.livenowlongevity.com/senolytics-evidence-grades\n\n\n\n\n## SEARCH QUESTIONS BY ITERATION\n\n\n #### Iteration 1:\n1. What clinical trial results exist for dasatinib plus quercetin as a senolytic in humans?\n\n\n\n## DETAILED FINDINGS\n\n\n### Iteration 1\n\n\n### SEARCH QUESTION:\nWhat clinical trial results exist for dasatinib plus quercetin as a senolytic in humans?\n\n\n\nSearched with 1 questions, found 20 results.\n\n________________________________________________________________________________\n\n\n### Final synthesis\n\n\n### SEARCH QUESTION:\nWhat clinical trial results exist for dasatinib plus quercetin as a senolytic in humans?\n\n\n\nHuman clinical-trial evidence for dasatinib plus quercetin (D+Q) as a senolytic is limited to small pilot and early-phase studies, but it includes reports that intermittent D+Q can reduce senescent-cell burden or inflammatory/senescence-associated biomarkers and may improve physical-function measures. Specific human trial results reported include:\n\n- A pilot clinical trial in patients with diabetic kidney disease found that D+Q reduced systemic inflammation and markers associated with senescent cells, providing preliminary evidence that senescent cells can be decreased in humans [2], [9], [10], [15], [16].  \n- The first published human senolytic pilot study involved 14 adults with idiopathic pulmonary fibrosis who received dasatinib and quercetin, establishing early human use of the combination [4].  \n- Broader summaries report that recent human clinical trials of D+Q reduced the number of senescent cells and improved physical performance [13].  \n- A 20-week, phase 2 randomized controlled trial enrolled 60 healthy postmenopausal women and intermittently administered a senolytic combination composed of dasatinib and quercetin, indicating more controlled human testing of the regimen [7].  \n- Human clinical studies have described D+Q dosing protocols such as dasatinib 100 mg for two days plus quercetin [11].  \n- Overall, only small completed human clinical data exist for D+Q, and the evidence remains preliminary rather than definitive [1], [17], [18].\n\n### SOURCES USED IN THIS SECTION:\n[1] Protocol for a pilot clinical trial of the senolytic drug combination ... (source nr: 1)\n   URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12120425\n\n[2] Senolytics, dasatanib plus quercetin , reduce kidney inflammation ... (source nr: 2)\n   URL: https://www.sciencedirect.com/science/article/pii/S2352396426000058\n\n[3] Long-term treatment with senolytic drugs Dasatinib and Quercetin ... (source nr: 3)\n   URL: https://www.nature.com/articles/s41467-021-25453-2\n\n[4] Quercetin and Fisetin: The Senolytic Flavonoids: What Trials Show (source nr: 4)\n   URL: https://acibademinternational.com/blog/quercetin-and-fisetin-the-senolytic-flavonoids-what-trials-show\n\n[5] Senolytic drugs, dasatinib and quercetin , attenuate adipose tissue ... (source nr: 5)\n   URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9924942\n\n[6] Dasatinib + Quercetin Brain Risks: What the New Study Shows (source nr: 6)\n   URL: https://www.vitalsvault.com/blog/senolytic-drugs-dasatinib-quercetin-brain-risks\n\n[7] Drugs that kill \"zombie\" cells may benefit some older women, but not ... (source nr: 7)\n   URL: https://newsnetwork.mayoclinic.org/discussion/drugs-that-kill-zombie-cells-may-benefit-some-older-women-but-not-all-mayo-clinic-study-finds\n\n[8] Dasatinib + Quercetin : The Senolytic Combination (source nr: 8)\n   URL: https://www.empiremedicaltraining.com/antiaging-regenerative-workshops/resources/peptide-therapy/dasatinib-quercetin\n\n[9] Evaluation of Exploratory Fluid Biomarker Results from a Phase 1 ... (source nr: 9)\n   URL: https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=2467&context=som_pub\n\n[10] Senolytics decrease senescent cells in humans - The Lancet (source nr: 10)\n   URL: https://www.thelancet.com/article/S2352-3964(19)30591-2/fulltext\n\n[11] NCT04313634 | Targeting Cellular Senescence With Senolytics to ... (source nr: 11)\n   URL: https://clinicaltrials.gov/study/NCT04313634\n\n[12] Senolytic therapy combining Dasatinib and Quercetin restores the ... (source nr: 12)\n   URL: https://onlinelibrary.wiley.com/doi/full/10.1111/acel.14361\n\n[13] Long-term treatment with senolytic drugs Dasatinib and Quercetin ... (source nr: 13)\n   URL: https://www.researchsquare.com/article/rs-123815/latest.pdf\n\n[14] Dasatinib and quercetin mitigate radiation-induced lung injury by ... (source nr: 14)\n   URL: https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1748788/full\n\n[15] Evaluation of exploratory fluid biomarkers from a phase 1 senolytic ... (source nr: 15)\n   URL: https://www.neurotherapeuticsjournal.org/article/S1878-7479(25)00069-8/fulltext\n\n[16] Quercetin and Dasatinub -- Anti-Aging and Senolytic Properties (source nr: 16)\n   URL: https://www.worldofmolecules.com/anti-aging-and-senolytics/dasatinib-and-quercetin-molecules.html\n\n[17] A Continued Painfully Slow Assessment of the Dasatinib and ... (source nr: 17)\n   URL: https://www.fightaging.org/archives/2023/09/a-continued-painfully-slow-assessment-of-the-dasatinib-and-quercetin-senolytic-treatment-in-human-trials\n\n[18] Senolytics & Senolytic Supplements: Evidence Grades (2026) (source nr: 18)\n   URL: https://www.livenowlongevity.com/senolytics-evidence-grades\n\n[19] Senolytic Combination of Dasatinib and Quercetin Alleviates ... - PMC (source nr: 19)\n   URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8514064\n\n[20] Dasatinib and Quercetin as Senolytic Drugs Improve Fat Deposition ... (source nr: 20)\n   URL: https://www.mdpi.com/2079-9721/12/12/317\n\n\n\n\n________________________________________________________________________________\n\n## ALL SOURCES:\n[1] Protocol for a pilot clinical trial of the senolytic drug combination ... (source nr: 1)\n   URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12120425\n\n[2] Senolytics, dasatanib plus quercetin , reduce kidney inflammation ... (source nr: 2)\n   URL: https://www.sciencedirect.com/science/article/pii/S2352396426000058\n\n[4] Quercetin and Fisetin: The Senolytic Flavonoids: What Trials Show (source nr: 4)\n   URL: https://acibademinternational.com/blog/quercetin-and-fisetin-the-senolytic-flavonoids-what-trials-show\n\n[7] Drugs that kill \"zombie\" cells may benefit some older women, but not ... (source nr: 7)\n   URL: https://newsnetwork.mayoclinic.org/discussion/drugs-that-kill-zombie-cells-may-benefit-some-older-women-but-not-all-mayo-clinic-study-finds\n\n[9] Evaluation of Exploratory Fluid Biomarker Results from a Phase 1 ... (source nr: 9)\n   URL: https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=2467&context=som_pub\n\n[10] Senolytics decrease senescent cells in humans - The Lancet (source nr: 10)\n   URL: https://www.thelancet.com/article/S2352-3964(19)30591-2/fulltext\n\n[11] NCT04313634 | Targeting Cellular Senescence With Senolytics to ... (source nr: 11)\n   URL: https://clinicaltrials.gov/study/NCT04313634\n\n[13] Long-term treatment with senolytic drugs Dasatinib and Quercetin ... (source nr: 13)\n   URL: https://www.researchsquare.com/article/rs-123815/latest.pdf\n\n[15] Evaluation of exploratory fluid biomarkers from a phase 1 senolytic ... (source nr: 15)\n   URL: https://www.neurotherapeuticsjournal.org/article/S1878-7479(25)00069-8/fulltext\n\n[16] Quercetin and Dasatinub -- Anti-Aging and Senolytic Properties (source nr: 16)\n   URL: https://www.worldofmolecules.com/anti-aging-and-senolytics/dasatinib-and-quercetin-molecules.html\n\n[17] A Continued Painfully Slow Assessment of the Dasatinib and ... (source nr: 17)\n   URL: https://www.fightaging.org/archives/2023/09/a-continued-painfully-slow-assessment-of-the-dasatinib-and-quercetin-senolytic-treatment-in-human-trials\n\n[18] Senolytics & Senolytic Supplements: Evidence Grades (2026) (source nr: 18)\n   URL: https://www.livenowlongevity.com/senolytics-evidence-grades\n\n\n"
+}
