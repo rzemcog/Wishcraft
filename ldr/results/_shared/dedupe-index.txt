@@ -1,0 +1,371 @@
+Индекс всех записей кампании. Формат строки: идентификатор | название | адрес.
+Обновляется скриптом _shared/gen_dedupe_index.py; используется подисследователями для дедупликации.
+
+R01-001 | Assessing Confidence with Assurance 2.0 | https://arxiv.org/abs/2205.04522
+R01-002 | Understanding What It Means for Assurance Cases to “Work” | https://ntrs.nasa.gov/api/citations/20170003806/downloads/20170003806.pdf
+R01-003 | Safety Cases: An Impending Crisis? | https://doi.org/10.65391/r1318
+R01-004 | Probative blindness and false assurance about safety | https://doi.org/10.1016/j.ssci.2016.10.005
+R01-005 | How do practitioners gain confidence in assurance cases? | https://doi.org/10.1016/j.infsof.2025.107767
+R01-006 | An Industrial Survey of Safety Evidence Change Impact Analysis Practice | https://doi.org/10.1109/tse.2016.2553032
+R01-007 | Evidence-centric certification maintenance under continuous system change | https://doi.org/10.1038/s41598-026-72663-z
+R01-008 | ISO/IEC/IEEE 15026-2:2022 Systems and software engineering — Systems and software assurance — Part 2: Assurance case | https://www.iso.org/standard/80625.html
+R01-009 | Assurance Case Guidance (Version 1) | https://doi.org/10.65391/r1245
+R01-010 | CAE - Review and Challenge (Build it Secure) | https://www.npsa.gov.uk/security-best-practices/build-it-secure/cae-review-and-challenge
+R01-011 | IV&V Assurance Case Design for Artemis II | https://doi.org/10.1109/aero47225.2020.9172310
+R01-012 | You Cannot Grade Your Own Exam: Why Physical AI Needs Independent Verification | https://doi.org/10.5281/zenodo.23129207
+R01-013 | Aerosafe: A software quality assurance framework for AI-based aerospace systems in ECSS lifecycles | https://doi.org/10.1016/j.jss.2026.113181
+R01-014 | Guidance on the Assurance of Machine Learning in Autonomous Systems (AMLAS) | https://doi.org/10.48550/arXiv.2102.01564
+R01-015 | On the Feasibility of EASA Learning Assurance Objectives for Machine Learning Components | https://hal.science/hal-04575318v1/file/ERTS-paper49-final.pdf
+R01-016 | Addressing uncertainty in the safety assurance of machine-learning | https://doi.org/10.3389/fcomp.2023.1132580
+R01-017 | Obtaining DO-178C Certification Credits by Static Program Analysis | https://openalex.org/W4310430187
+R01-018 | Tool Qualification in Multiple Domains: Status and Perspectives | https://openalex.org/W4298347658
+R01-019 | Assessing a Safety Case: Bottom-up Guidance for Claims and Evidence Evaluation | https://doi.org/10.4271/2026-01-0523
+R01-020 | Examining Proposed Uses of LLMs to Produce or Assess Assurance Arguments | https://ntrs.nasa.gov/api/citations/20250001849/downloads/NASA-TM-20250001849.pdf
+R01-021 | Limitations of explicit modeling of common cause failures within fault trees | https://doi.org/10.1109/rams.2012.6175430
+R01-022 | Conflicts of Interest in Scientific Expert Testimony | https://openalex.org/W1532746530
+R01-023 | The Abuses of Argument: Understanding Fallacies on Toulmin's Layout of Argument | https://doi.org/10.22329/il.v33i4.3900
+R01-024 | Should healthcare providers do safety cases? Lessons from a cross-industry review of safety case practices | https://doi.org/10.1016/j.ssci.2015.12.021
+R01-025 | EASA Concept Paper: Guidance for Level 1 and Level 2 machine learning applications | https://www.easa.europa.eu/en/document-library/general-publications/easa-artificial-intelligence-concept-paper-issue-2
+R02-001 | GRADE: an emerging consensus on rating quality of evidence and strength of recommendations | https://doi.org/10.1136/bmj.39489.470347.ad
+R02-002 | Introduction to the GRADE tool for rating certainty in evidence and recommendations | https://doi.org/10.1016/j.cegh.2023.101484
+R02-003 | The PRISMA 2020 statement: an updated guideline for reporting systematic reviews | https://doi.org/10.1136/bmj.n71
+R02-004 | RoB 2: a revised tool for assessing risk of bias in randomised trials | https://doi.org/10.1136/bmj.l4898
+R02-005 | AMSTAR 2: a critical appraisal tool for systematic reviews that include randomised or non-randomised studies of healthcare interventions, or | https://doi.org/10.1136/bmj.j4008
+R02-006 | The use of GRADE-CERQual in qualitative evidence synthesis: an evaluation of fidelity and reporting | https://doi.org/10.1186/s12961-023-00999-3
+R02-007 | The revised Cochrane risk of bias tool for randomized trials (RoB 2) showed low interrater reliability and challenges in its application | https://doi.org/10.1016/j.jclinepi.2020.06.015
+R02-008 | Risk-of-bias assessment using Cochrane's revised tool for randomized trials (RoB 2) was useful but challenging and resource-intensive: obser | https://doi.org/10.1016/j.jclinepi.2023.06.015
+R02-009 | Exploring the potential of Claude 2 for risk of bias assessment: Using a large language model to assess randomized controlled trials with Ro | https://doi.org/10.1017/rsm.2025.12
+R02-010 | What Constitutes “Good” Evidence for Public Health and Social Policy-making? From Hierarchies to Appropriateness | https://doi.org/10.1080/02691728.2016.1172365
+R02-011 | The epidemiology of systematic review updates: a longitudinal study of updating of Cochrane reviews, 2003 to 2018 | https://doi.org/10.1101/19014134
+R02-012 | Lessons from applying the systematic literature review process within the software engineering domain | https://doi.org/10.1016/j.jss.2006.07.009
+R02-013 | The methodological rigour of systematic reviews in environmental health | https://doi.org/10.1080/10408444.2022.2082917
+R02-014 | On the Reproducibility and Replicability of Deep Learning in Software Engineering | https://doi.org/10.1145/3477535
+R02-015 | Why Most Published Research Findings Are False | https://doi.org/10.1371/journal.pmed.0020124
+R02-016 | Estimating the reproducibility of psychological science | https://doi.org/10.1126/science.aac4716
+R02-017 | The Alleged Crisis and the Illusion of Exact Replication | https://doi.org/10.1177/1745691613514450
+R02-018 | Understanding the Replication Crisis as a Base Rate Fallacy | https://doi.org/10.1093/bjps/axy051
+R02-019 | False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant | https://pubmed.ncbi.nlm.nih.gov/22006061/
+R02-020 | Sensitivity Analysis for Publication Bias in Meta-Analyses | https://doi.org/10.1111/rssc.12440
+R02-021 | The SAFE procedure: a practical stopping heuristic for active learning-based screening in systematic reviews and meta-analyses | https://doi.org/10.1186/s13643-024-02502-7
+R02-022 | Living Systematic Reviews: An Emerging Opportunity to Narrow the Evidence-Practice Gap | https://doi.org/10.1371/journal.pmed.1001603
+R02-023 | When to update systematic literature reviews in software engineering | https://doi.org/10.1016/j.jss.2020.110607
+R02-024 | Preliminary guidelines for empirical research in software engineering | https://doi.org/10.1109/tse.2002.1027796
+R02-025 | A Quality Assessment Instrument for Systematic Literature Reviews in Software Engineering | https://doi.org/10.37190/e-inf230105
+R03-001 | Digital Evidence Chain of Custody: Navigating New Realities of Digital Forensics | https://doi.org/10.1109/tps-isa62245.2024.00012
+R03-002 | Blockchain-Enhanced Event Sourcing for Immutable Audit Trails in Core Banking Systems: A Merkle-Anchored Hybrid Architecture | https://doi.org/10.17762/jidmis.v3.2749
+R03-003 | NovaFabric: Tamper-Evident, Replayable Evidence for Autonomous AI Agent Runs | https://arxiv.org/abs/2609.12582
+R03-004 | The Integrity of Agentic Intelligence: Tamper-Evident Provenance Receipts for Verifiable Multi-Step Reasoning | https://repository.arizona.edu/bitstreams/2d1be529-3c51-428a-89aa-09997d895d7f/download
+R03-005 | Agentic Execution Assurance: Observation-Bounded Certification, Runtime Enforcement, and Tamper-Evident Evidence | https://doi.org/10.5281/zenodo.23119086
+R03-006 | Recording Provenance, Not Weighting It: Commitment-Based Attestation for Customs Administration (CANDID) | https://doi.org/10.3390/info17111161
+R03-007 | SoK: Log Based Transparency Enhancing Technologies | https://arxiv.org/abs/2305.01378
+R03-008 | Accountability in Certificate Transparency and Variants | https://arxiv.org/abs/2609.11552
+R03-009 | Why Johnny Adopts Identity-Based Software Signing: A Usability Study of Sigstore and Certificate-Based Alternatives | https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kalu.pdf
+R03-010 | Analyzing Challenges in Deployment of the SLSA Framework for Software Supply Chain Security | https://arxiv.org/abs/2409.05014
+R03-011 | A Reality Check on SBOM-based Vulnerability Management: An Empirical Study and A Path Forward | https://arxiv.org/abs/2511.20313
+R03-012 | Reproducible Builds: Increasing the Integrity of Software Supply Chains | https://arxiv.org/abs/2104.06020
+R03-013 | "They don't care about this": A Systematic Study of TEE Build Reproducibility in the Wild | https://doi.org/10.1145/3830454.3846792
+R03-014 | Reproducibility is Not Enough: Artifact Verifiability in Decentralized-Build Package Ecosystems | https://arxiv.org/abs/2608.18180
+R03-015 | Does Functional Package Management Enable Reproducible Builds at Scale? Yes. | https://arxiv.org/abs/2501.15919
+R03-016 | It's like flossing your teeth: On the Importance and Challenges of Reproducible Builds for Software Supply Chain Security | https://doi.org/10.1109/sp46215.2023.10179320
+R03-017 | SoK: Analysis of Software Supply Chain Security by Establishing Secure Design Properties | https://arxiv.org/abs/2406.10109
+R03-018 | Authenticated Contradictions from Desynchronized Provenance and Watermarking | https://arxiv.org/abs/2603.02378
+R03-019 | Non-repudiable provenance for clinical decision support systems | https://arxiv.org/abs/2006.11233
+R03-020 | The logic of archival authenticity: ISO 15489 and the varieties of forgeries in archives | https://doi.org/10.1080/01576895.2015.1074085
+R03-021 | Principles, Methods, and Instruments for the Creation, Preservation, and Use of Archival Records in the Digital Environment | https://doi.org/10.17723/aarc.64.2.n88455np210p8j5v
+R03-022 | Virtual authenticity: authenticity of digital records from theory to practice | https://hdl.handle.net/2429/52722
+R03-023 | Consumer Health Information Quality, Credibility, and Trust: An Analysis of Definitions, Measures, and Conceptual Dimensions | https://doi.org/10.1145/3576840.3578331
+R03-024 | C2PA only works if everything is signed | https://www.seangoedecke.com/c2pa-only-works-if-everything-is-signed/
+R03-025 | Vordr: Verifiable, Scalable and Unlinkable Remote Attestation for Confidential Virtual Machines | https://eprint.iacr.org/2026/1472
+R04-001 | RECOVER: Toward Requirements Generation From Stakeholders' Conversations | https://doi.org/10.1109/tse.2025.3572056
+R04-002 | AI-assisted Script Management for Requirements Elicitation Interviews | https://arxiv.org/abs/2608.01640
+R04-003 | Requirements Elicitation Follow-Up Question Generation | https://arxiv.org/abs/2507.02858
+R04-004 | Cognitive Biases in Software Engineering: A Systematic Mapping Study | https://doi.org/10.1109/tse.2018.2877759
+R04-005 | PURE: A Dataset of Public Requirements Documents | https://doi.org/10.1109/re.2017.29
+R04-006 | Natural Language Processing for Requirements Engineering: A Systematic Mapping Study | https://doi.org/10.1145/3444689
+R04-007 | Using Domain-Specific Corpora for Improved Handling of Ambiguity in Requirements | https://doi.org/10.1109/icse43902.2021.00133
+R04-008 | On systematically building a controlled natural language for functional requirements | https://doi.org/10.1007/s10664-021-09956-6
+R04-009 | An Empirical Investigation of Requirements Engineering and Testing Utilizing EARS Notation in PLC Programs | https://doi.org/10.1007/s42979-025-03843-3
+R04-010 | Why don't we trace? A study on the barriers to software traceability in practice | https://doi.org/10.1007/s00766-023-00408-9
+R04-011 | A systematic literature review of pre-requirements specification traceability | https://doi.org/10.1007/s00766-023-00412-z
+R04-012 | Eliciting Tacit Knowledge with a Grammar-targeted Interview Method | https://ses.library.usyd.edu.au/bitstream/2123/1909/2/02whole.pdf
+R04-013 | Tacit Knowledge Elicitation for Shop-floor Workers with an Intelligent Assistant | https://doi.org/10.1145/3544549.3585755
+R04-014 | From Tacit Knowledge to Structured Documents: A Framework for Knowledge Elicitation | https://doi.org/10.34190/eckm.27.2.4875
+R04-015 | Inconsistent use of the critical incident technique in nursing research | https://doi.org/10.1111/j.1365-2648.2008.04811.x
+R04-016 | The Participatory Turn in AI Design: Theoretical Foundations and the Current State of Practice | https://doi.org/10.1145/3617694.3623261
+R04-017 | Mixed-Initiative Interaction | https://dl.acm.org/doi/10.1109/5254.796083
+R04-018 | Humans' ALMANAC: A Human Collaboration Dataset of Action-Level Mental Model ANnotations for Agent Collaboration | https://aclanthology.org/2026.findings-emnlp.2171.pdf
+R04-019 | CLAM: Selective Clarification for Ambiguous Questions with Generative Language Models | https://arxiv.org/abs/2212.07769
+R04-020 | Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions | https://arxiv.org/abs/2607.02294
+R04-021 | How to Elicit Explainability Requirements? A Comparison of Interviews, Focus Groups, and Surveys | https://arxiv.org/abs/2505.23684
+R04-022 | Which Requirements Artifact Quality Defects are Automatically Detectable? A Case Study | https://arxiv.org/abs/2308.15057
+R04-023 | A Study about the Knowledge and Use of Requirements Engineering Standards in Industry | https://arxiv.org/abs/2105.13961
+R04-024 | Software requirements negotiation and renegotiation aids | https://doi.org/10.1145/225014.225037
+R04-025 | Assessing the effectiveness of goal-oriented modeling languages: A family of experiments | https://doi.org/10.1016/j.infsof.2019.08.003
+R05-001 | The Oracle Problem in Software Testing: A Survey | https://doi.org/10.1109/tse.2014.2372785
+R05-002 | Comparing test data adequacy criteria | https://doi.org/10.1145/70739.70742
+R05-003 | What can you verify and enforce at runtime? | https://doi.org/10.1007/s10009-011-0196-8
+R05-004 | Uncertainty in runtime verification: A survey | https://doi.org/10.1016/j.cosrev.2023.100594
+R05-005 | Faster Explicit-Trace Monitoring-Oriented Programming for Runtime Verification of Software Tests | https://doi.org/10.1145/3763183
+R05-006 | SoK: Certified Robustness for Deep Neural Networks | https://doi.org/10.1109/sp46215.2023.10179303
+R05-007 | Mutation Coverage is not Strongly Correlated with Mutation Coverage | https://doi.org/10.1145/3644032.3644442
+R05-008 | Are mutation scores correlated with real fault detection? a large scale empirical study on the relationship between mutants and real faults | https://doi.org/10.1145/3180155.3180183
+R05-009 | Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate with Their Effectiveness? (Replicability Study) | https://doi.org/10.1145/3832093
+R05-010 | N-Version Programming with Coding Agents | https://doi.org/10.48550/arxiv.2606.20158
+R05-011 | galápagos: Automated N-Version Programming with LLMs | https://doi.org/10.1145/3785363
+R05-012 | Understanding flaky tests: the developer's perspective | https://doi.org/10.1145/3338906.3338945
+R05-013 | Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge | https://doi.org/10.18653/v1/2025.ijcnlp-long.18
+R05-014 | Can You Trust LLM Judgments? Reliability of LLM-as-a-Judge | https://doi.org/10.48550/arxiv.2412.12509
+R05-015 | Automated Unit Test Improvement using Large Language Models at Meta | https://doi.org/10.1145/3663529.3663839
+R05-016 | Reducing False Positives in Static Bug Detection with LLMs: An Empirical Study in Industry | https://doi.org/10.1145/3786583.3786910
+R05-017 | Agent-Diff: Benchmarking LLM Agents on Enterprise API Tasks via Code Execution with State-Diff-Based Evaluation | https://doi.org/10.1145/3770855.3817555
+R05-018 | Cross-Context Verification: Hierarchical Detection of Benchmark Contamination through Session-Isolated Analysis | https://doi.org/10.48550/arxiv.2603.21454
+R05-019 | Benchmarking and Studying the LLM-based Agent System in End-to-End Software Development | https://doi.org/10.48550/arxiv.2511.04064
+R05-020 | Strategic Dishonesty Can Undermine AI Safety Evaluations of Frontier LLMs | https://doi.org/10.48550/arxiv.2509.18058
+R05-021 | Jailbroken: How Does LLM Safety Training Fail? | https://doi.org/10.52202/075280-3508
+R05-022 | BenchMarker: An Education-Inspired Toolkit for Highlighting Flaws in Multiple-Choice Benchmarks | https://doi.org/10.18653/v1/2026.acl-long.719
+R05-023 | SVAEval: An Evaluation Framework for LLM-based SVA Property Generators | https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_72
+R05-024 | From Prompts to Properties: Rethinking LLM Code Generation with Property-Based Testing | https://doi.org/10.1145/3696630.3728702
+R05-025 | GenAI and Test Co-Evolution in Software Projects: An Empirical Study | https://doi.org/10.5753/sbes.2026.25856
+R06-001 | Legal Interpretations in LegalRuleML | https://ceur-ws.org/paper2.pdf
+R06-002 | Privacy Law's Indeterminacy | https://techpolicylab.uw.edu/wp-content/uploads/2026/02/Privacy-Laws-Indeterminacy.pdf
+R06-003 | Beyond silos: Bridging the gap between law and software engineering – challenges, successes, and lesson drawing | https://policyreview.info/articles/analysis/bridging-gap-law-and-software-engineering
+R06-004 | The Rule of Law (Stanford Encyclopedia of Philosophy) | https://plato.stanford.edu/entries/rule-of-law/
+R06-005 | Indicators as a Technology of Global Governance | https://doi.org/10.1111/j.1540-5893.2012.00473.x
+R06-006 | How to Formalize Different Types of Norms in Multi-agent Systems: A Methodology Focused on the T-Norm Model | https://pmc.ncbi.nlm.nih.gov/articles/PMC11294265/
+R06-007 | The Logic(s) of International Law (book chapter/PDF) | https://cris.maastrichtuniversity.nl/files/322502639/Waltermann-2025-the-Logic_s_-of_International-Law.pdf
+R06-008 | A LegalRuleML specialisation for reporting obligations (D2) | https://interoperable-europe.ec.europa.eu/sites/default/files/news/2024-07/A%20LegalRuleML%20specialisation.pdf
+R06-009 | Modeling conflicts between legal rules | https://doi.org/10.15439/2016f272
+R06-010 | Perspectives on the Formal Representation of the Interpretation of Norms | https://doi.org/10.3233/978-1-61499-726-9-183
+R07-001 | Complacency and Bias in Human Use of Automation: An Attentional Integration | https://doi.org/10.1177/0018720810376055
+R07-002 | Ironies of automation | https://doi.org/10.1016/0005-1098(83)90046-8
+R07-003 | Performance Consequences of Automation-Induced 'Complacency' | https://doi.org/10.1207/s15327108ijap0301_1
+R07-004 | From Here to Autonomy: Lessons Learned From Human–Automation Research | https://doi.org/10.1177/0018720816681350
+R07-005 | Complacency and Automation Bias in the Use of Imperfect Automation | https://doi.org/10.1177/0018720815581940
+R07-006 | Misuse of automated decision aids: Complacency, automation bias and the impact of training experience | https://doi.org/10.1016/j.ijhcs.2008.06.001
+R07-007 | Out-of-the-loop performance problems and the use of intermediate levels of automation for improved control system functioning and safety | https://doi.org/10.1002/prs.680160304
+R07-008 | The "Out-of-the-Loop" concept in automated driving: proposed definition, measures and implications | https://doi.org/10.1007/s10111-018-0525-8
+R07-009 | Automation Bias: Decision Making and Performance in High-Tech Cockpits | https://doi.org/10.1207/s15327108ijap0801_3
+R07-010 | Aircrews and Automation Bias: The Advantages of Teamwork? | https://doi.org/10.1207/S15327108IJAP1101_1
+R07-011 | "Automation Surprise" in Aviation | https://doi.org/10.1145/2702123.2702521
+R07-012 | Automation Bias in Intelligent Time Critical Decision Support Systems | http://web.mit.edu/aeroastro/labs/halab/papers/CummingsAIAAbias.pdf
+R07-013 | Why Are People's Decisions Sometimes Worse with Computer Support? | http://openaccess.city.ac.uk/384/2/Alberdi-et-alSAFECOMP09.pdf
+R07-014 | Automation bias: a systematic review of frequency, effect mediators, and mitigators | https://doi.org/10.1136/amiajnl-2011-000089
+R07-015 | Automation Bias and Assistive AI: Risk of Harm From AI-Driven Clinical Decision Support | https://doi.org/10.1001/jama.2023.22557
+R07-016 | Automation Bias in AI-Decision Support: Results from an Empirical Study | https://doi.org/10.3233/SHTI240871
+R07-017 | Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system | https://doi.org/10.1186/s12911-017-0430-8
+R07-018 | Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study | https://doi.org/10.1016/S2468-1253(25)00133-5
+R07-019 | Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmati | https://doi.org/10.1055/a-2858-7084
+R07-020 | Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy (correspondence) | https://doi.org/10.1016/S2468-1253(25)00288-2
+R07-021 | Artificial intelligence in medicine: a scoping review of the risk of deskilling and loss of expertise among physicians | https://doi.org/10.1016/j.esmorw.2026.100693
+R07-022 | Habituation at the Gate: Rising Approval and Declining Scrutiny in Human Review of AI Agent Code | https://arxiv.org/abs/2606.22721
+R07-023 | AI Agents Push Humans Out of the Loop | https://arxiv.org/abs/2608.23642
+R07-024 | The Work Behind Delegation: A Framework for Supervising AI Coding Agents | https://arxiv.org/abs/2609.24234
+R07-025 | (Don't) Trust, but (Don't) Verify: Developers' Attention to Security in AI-Generated Code | https://arxiv.org/abs/2609.21020
+R07-026 | Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development | https://arxiv.org/abs/2611.36449
+R07-027 | Epistemological Debt: A Conceptual Framework for AI-Dependent Software Engineering | https://arxiv.org/abs/2604.26855
+R07-028 | PostScore: Measuring Incident Postmortem Quality and Its Relationship to Future Incident Rates | https://arxiv.org/abs/2612.21360
+R07-029 | AI Morbidity and Mortality: A Framework for Clinical AI Failure Review | https://arxiv.org/abs/2609.00076
+R07-030 | Barriers and facilitators to improving patient safety learning systems: a systematic review of qualitative studies and meta-synthesis | https://doi.org/10.1136/bmjoq-2022-002134
+R07-031 | Peer accountability in patient safety: an under-examined determinant of team performance | https://doi.org/10.1093/intqhc/mzag134
+R07-032 | Promoting just culture in nursing education: A systematic integrative review on enhancing patient safety | https://doi.org/10.1016/j.nedt.2025.106776
+R07-033 | Qualitative findings from a pilot stage implementation of a novel organizational learning tool toward operationalizing the Safety-II paradig | https://doi.org/10.1016/j.apergo.2019.102913
+R07-034 | A Safety-II Perspective on Organisational Learning in Healthcare Organisations (Comment on «False Dawns and New Horizons in Patient Safety R | https://doi.org/10.15171/ijhpm.2018.16
+R07-035 | Qualitative Study of Inpatient Hospital Medicine Interruptive Alerts and Clinical Decision Support | https://doi.org/10.1055/a-2955-9555
+R08-001 | Why Do Multi-Agent LLM Systems Fail? | https://arxiv.org/abs/2503.13657
+R08-002 | From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems | https://arxiv.org/abs/2611.31063
+R08-003 | Error-Propagation Modeling for Failure Attribution in LLM-Based Multi-Agent Systems | https://arxiv.org/abs/2610.11600
+R08-004 | Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support | https://arxiv.org/abs/2611.41691
+R08-005 | Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks | https://arxiv.org/abs/2605.11209
+R08-006 | Absorbing State Phase Transitions in Multi-Agent Search | https://arxiv.org/abs/2609.38327
+R08-007 | Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications | https://arxiv.org/abs/2412.05449
+R08-008 | The Shift from Models to Compound AI Systems | https://bair.berkeley.edu/blog/2024-02-18/compound-ai-systems/
+R08-009 | Metastable Failures in the Wild | https://www.usenix.org/system/files/osdi22-huang-lexiang.pdf
+R08-010 | Analyzing Metastable Failures | https://sigops.org/s/conferences/hotos/2025/papers/hotos25-106.pdf
+R08-011 | Google SRE, Embracing Risk (глава 3 книги Site Reliability Engineering) | https://sre.google/sre-book/embracing-risk/
+R08-012 | Google SRE, Addressing Cascading Failures (глава 22) | https://sre.google/sre-book/addressing-cascading-failures/
+R08-013 | Google SRE, Handling Overload (глава 21) | https://sre.google/sre-book/handling-overload/
+R08-014 | Circuit Breaker (bliki, по паттерну Michael Nygard, Release It!) | https://martinfowler.com/bliki/CircuitBreaker.html
+R08-015 | Pattern: Transactional outbox | https://microservices.io/patterns/data/transactional-outbox.html
+R08-016 | SAGAS | https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf
+R08-017 | Life beyond Distributed Transactions: an Apostate's Opinion | https://www.ics.uci.edu/~cs223/papers/cidr07p15.pdf
+R08-018 | Automated Verification of Idempotence for Stateful Serverless Applications | https://www.usenix.org/system/files/osdi23-ding.pdf
+R08-019 | Two Generals' Problem (обзор с историей и доказательством неразрешимости) | https://en.wikipedia.org/wiki/Two_Generals%27_Problem
+R08-020 | CAP theorem (формулировка, доказательство и последующие уточнения) | https://en.wikipedia.org/wiki/CAP_theorem
+R08-021 | Soundness of reset workflow nets | https://arxiv.org/abs/2503.04440
+R08-022 | Correctness Notions for Petri Nets with Identifiers | https://arxiv.org/abs/2212.07363
+R08-023 | Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment | https://arxiv.org/abs/2612.29823
+R08-024 | The Evaluation Context Protocol (ECP): A Portable Contract for AI Agent Evaluation | https://arxiv.org/abs/2608.19263
+R08-025 | Agent Capsules: Quality-Gated Granularity Control for Multi-Agent LLM Pipelines | https://arxiv.org/abs/2605.00410
+R09-001 | Why don't (or do) organizations learn from projects | https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/olkc3/papers/contribution105.pdf
+R09-002 | Why organizations fail to share knowledge: an empirical investigation and opportunities for improvement | https://doi.org/10.1108/itp-02-2019-0058
+R09-003 | Two decades of design research on lessons-learned systems: a systematic review and future research agenda | https://realkm.com/2024/11/13/how-are-lessons-learned-systems-being-used-and-how-can-they-be-improved/
+R09-004 | Lessons (Really) Learned? How To Retain Project Knowledge And Avoid Recurring Nightmares | https://www.pmi.org/learning/library/knowledge-management-lessons-learned-10161
+R09-005 | The problem with incident reporting | https://qualitysafety.bmj.com/content/25/2/71
+R09-006 | Nationwide survey on Japanese residents' experience with and barriers to incident reporting | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0278615
+R09-007 | Identifying Barriers to the Success of a Reporting System | https://www.ncbi.nlm.nih.gov/books/NBK20544/
+R09-008 | Why Clinicians Don't Report Adverse Drug Events: Qualitative Study | https://pubmed.ncbi.nlm.nih.gov/29487041/
+R09-009 | Physicians' and Nurses' Perceptions of and Attitudes Toward Incident Reporting in Palestinian Hospitals | https://pubmed.ncbi.nlm.nih.gov/26101997/
+R09-010 | A meta-analysis of the effectiveness of the after-action review (or debrief) and factors that influence its effectiveness | https://pubmed.ncbi.nlm.nih.gov/32852990/
+R09-011 | After-Action Reviews and Long-Term Performance: An Experimental Examination in the Context of an Emergency Simulation | https://pubmed.ncbi.nlm.nih.gov/33021402/
+R09-012 | Implementing after action review in an Irish tertiary hospital: a mixed-methods evaluation of safety culture and second victim experience an | https://pubmed.ncbi.nlm.nih.gov/42458452/
+R09-014 | Performance Results of CMMI-Based Process Improvement | https://sei.cmu.edu/library/performance-results-of-cmmi-based-process-improvement/
+R09-015 | Exploring the Limitations of Business Process Maturity Models: A Systematic Literature Review | https://www.tandfonline.com/doi/full/10.1080/10580530.2024.2332210
+R09-016 | Organizational forgetting Part I: a review of the literature and future research directions | https://www.sciencedirect.com/science/article/pii/S0969647420000269
+R09-017 | Knowledge loss induced by organizational member turnover: a review of empirical literature, synthesis and future research directions (Part I | https://www.emerald.com/tlo/article/30/2/117/379749/Knowledge-loss-induced-by-organizational-member
+R09-018 | Remembrance of Things Past? The Dynamics of Organizational Forgetting | https://pubsonline.informs.org/doi/10.1287/mnsc.1040.0273
+R09-019 | Organizational unlearning | https://journals.sagepub.com/doi/10.1177/0018726708095710
+R09-020 | The Reification of Absorptive Capacity: A Critical Review and Rejuvenation of the Construct | https://journals.aom.org/doi/10.5465/amr.2006.22527456
+R09-021 | Transactive Memory Systems and Hospital Trauma Team Performance: Shared Experience in Action Teams | https://pubmed.ncbi.nlm.nih.gov/41394270/
+R09-022 | The role of transactive memory systems, psychological safety and interpersonal conflict in hospital team performance | https://pubmed.ncbi.nlm.nih.gov/34839805/
+R09-023 | Human-AI teaming: leveraging transactive memory and speaking up for enhanced team effectiveness | https://pubmed.ncbi.nlm.nih.gov/37599773/
+R09-024 | PostScore: Measuring Incident Postmortem Quality and Its Relationship to Future Incident Rates | https://arxiv.org/abs/2612.21360
+R09-025 | Postmortem Culture: Learning from Failure (Site Reliability Engineering Workbook, ch. 10) | https://sre.google/workbook/postmortem-culture/
+R09-026 | Learning tools used to translate resilience in healthcare into practice: a rapid scoping review | https://bmchealthservres.biomedcentral.com/articles/10.1186/s12913-023-09922-6
+R10-001 | Source monitoring. | https://pubmed.ncbi.nlm.nih.gov/8346328/
+R10-002 | Brain Mechanisms of Reality Monitoring | https://doi.org/10.1016/j.tics.2017.03.012
+R10-003 | Monitoring what is real: The effects of modality and action on accuracy and type of reality monitoring error | https://doi.org/10.1016/j.cortex.2016.06.018
+R10-004 | Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting | https://arxiv.org/abs/2305.04388
+R10-005 | Reasoning Models Don't Always Say What They Think | https://arxiv.org/abs/2505.05410
+R10-006 | LLM Evaluators Recognize and Favor Their Own Generations | https://arxiv.org/abs/2404.13076
+R10-007 | Emergent Introspective Awareness in Large Language Models | https://transformer-circuits.pub/2025/introspection/index.html
+R10-008 | Sleight of Word Benchmark: Can Language Models Notice If Their Own Output Was Tampered With? | https://arxiv.org/abs/2608.29921
+R10-009 | FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | https://arxiv.org/abs/2305.14251
+R10-010 | Enabling Large Language Models to Generate Text with Citations | https://arxiv.org/abs/2305.14627
+R10-011 | MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents | https://arxiv.org/abs/2404.10774
+R10-012 | On the Capacity of Citation Generation by Large Language Models | https://arxiv.org/abs/2410.11217
+R10-013 | Multilingual and Cross-Lingual Citation Needed Detection on Wikipedia for Lower-Resource Languages | https://arxiv.org/abs/2605.31136
+R10-014 | RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models | https://arxiv.org/abs/2401.00396
+R10-015 | Knowledge Conflicts for LLMs: A Survey | https://arxiv.org/abs/2403.08319
+R10-016 | Lost in the Middle: How Language Models Use Long Contexts | https://arxiv.org/abs/2307.03172
+R10-017 | AI models collapse when trained on recursively generated data | https://www.nature.com/articles/s41586-024-07566-y
+R10-018 | Self-Consuming Generative Models Go MAD | https://arxiv.org/abs/2307.01850
+R10-019 | From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents | https://arxiv.org/abs/2606.04329
+R10-020 | Memory poisoning and secure multi-agent systems | https://arxiv.org/abs/2603.20357
+R10-021 | Remembering More, Risking More: Longitudinal Safety Risks in Memory-Equipped LLM Agents | https://arxiv.org/abs/2605.17830
+R10-022 | LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory | https://arxiv.org/abs/2410.10813
+R10-023 | Fabrication and errors in the bibliographic citations generated by ChatGPT | https://www.nature.com/articles/s41598-023-41032-5
+R10-024 | Hallucination or Confabulation? Neuroanatomy as metaphor in Large Language Models | https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000388
+R10-025 | Salami Attack: Stealthy Collusive Memory Poisoning against OpenClaw | https://arxiv.org/abs/2608.01637
+R11-001 | Modern Code Review: A Case Study at Google | https://dl.acm.org/doi/10.1145/3183519.3183525
+R11-002 | An Experiment to Assess the Cost-Benefits of Code Inspections in Large Scale Software Development | https://users.ece.utexas.edu/~perry/education/SE-Intro/porter-tse23.pdf
+R11-003 | 3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse | https://arxiv.org/abs/2607.07980
+R11-004 | Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review | https://arxiv.org/abs/2612.17494
+R11-005 | From Industry Claims to Empirical Reality: An Empirical Study of Code Review Agents in Pull Requests | https://arxiv.org/abs/2604.03196
+R11-006 | Nudge: Accelerating Overdue Pull Requests Towards Completion | https://arxiv.org/abs/2011.12468
+R11-007 | Pull Request Latency Explained: An Empirical Overview | https://arxiv.org/abs/2108.09946
+R11-008 | An empirical study on self-admitted technical debt in modern code review | https://doi.org/10.1016/j.infsof.2022.106855
+R11-009 | How much does AI impact development speed? An enterprise-based randomized controlled trial | https://arxiv.org/abs/2410.12944
+R11-010 | Confirmation bias: A challenge for scalable oversight | https://arxiv.org/abs/2507.19486
+R11-011 | Feeling Easier, Working Harder: Cognitive Load in AI-Assisted Code Comprehension | https://arxiv.org/abs/2611.12019
+R11-012 | A Multilab Preregistered Replication of the Ego-Depletion Effect | https://doi.org/10.1177/1745691616652873
+R11-013 | How AI Coding Agents Communicate: A Study of Pull Request Description Characteristics and Human Review Responses | https://arxiv.org/abs/2602.17084
+R11-014 | How Do Static and Dynamic Test Case Prioritization Techniques Perform on Modern Software Systems? An Extensive Study on GitHub Projects | https://arxiv.org/abs/1806.09774
+R11-015 | The Verification Wall in Microbial Metabolomics | https://arxiv.org/abs/2610.39914
+R11-016 | On the Effect of Information Asymmetry in Human-AI Teams | https://arxiv.org/abs/2205.01467
+R11-017 | Narrowing Action Choices with AI Improves Human Sequential Decisions | https://arxiv.org/abs/2510.16097
+R11-018 | Steerability via constraints: a substrate for scalable oversight of coding agents | https://arxiv.org/abs/2607.02389
+R11-019 | Measuring Progress on Scalable Oversight for Large Language Models | https://arxiv.org/abs/2211.03540
+R11-020 | Quality Gatekeepers: Investigating the Effects of Code Review Bots on Pull Request Activities | https://arxiv.org/abs/2103.13547
+R12-001 | Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting | https://arxiv.org/abs/2305.04388
+R12-002 | Measuring Faithfulness in Chain-of-Thought Reasoning | https://arxiv.org/abs/2307.13702
+R12-003 | Chain-of-Thought Reasoning In The Wild Is Not Always Faithful | https://arxiv.org/abs/2503.08679
+R12-004 | Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization | https://arxiv.org/abs/2512.23032
+R12-005 | Faithful Chain-of-Thought Reasoning | https://arxiv.org/abs/2301.13379
+R12-006 | Language Models (Mostly) Know What They Know | https://arxiv.org/abs/2207.05221
+R12-007 | Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback | https://arxiv.org/abs/2305.14975
+R12-008 | Rethinking Verbalized Confidence for LLM-as-a-Judge: A Compatibility Shift on Post-2025 Proprietary Models | https://arxiv.org/abs/2609.10996
+R12-009 | Detecting hallucinations in large language models using semantic entropy | https://pubmed.ncbi.nlm.nih.gov/38898292/
+R12-010 | Hallucination filtering in radiology vision-language models using discrete semantic entropy | https://pubmed.ncbi.nlm.nih.gov/41720937/
+R12-011 | Alignment faking in large language models | https://arxiv.org/abs/2412.14093
+R12-012 | Why Do Some Language Models Fake Alignment While Others Don't? | https://arxiv.org/abs/2506.18032
+R12-013 | PRISM: Stress-Testing Alignment-Faking Claims | https://arxiv.org/abs/2607.13346
+R12-014 | Evaluation Awareness Scales Predictably in Open-Weights Large Language Models | https://arxiv.org/abs/2509.13333
+R12-015 | Poser: Unmasking Alignment Faking LLMs by Manipulating Their Internals | https://arxiv.org/abs/2405.05466
+R12-016 | Identifying Introspection From the Inside | https://arxiv.org/abs/2610.07186
+R12-017 | Open Problems in Mechanistic Interpretability | https://arxiv.org/abs/2501.16496
+R12-018 | Scaling Laws for Reward Model Overoptimization | https://arxiv.org/abs/2210.10760
+R12-019 | Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision | https://arxiv.org/abs/2312.09390
+R12-020 | Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals | https://arxiv.org/abs/2210.01790
+R12-021 | Unskilled and unaware of it: how difficulties in recognizing one's own incompetence lead to inflated self-assessments | https://pubmed.ncbi.nlm.nih.gov/10626367/
+R12-022 | Video-based interventions to improve self-assessment accuracy among physicians: A systematic review | https://pubmed.ncbi.nlm.nih.gov/37440486/
+R12-023 | Do other-reports of counterproductive work behavior provide an incremental contribution over self-reports? A meta-analytic comparison | https://pubmed.ncbi.nlm.nih.gov/22201245/
+R12-024 | Real time self-rating of decision certainty by clinicians: a systematic review | https://pubmed.ncbi.nlm.nih.gov/31530683/
+R12-025 | HMeta-d: hierarchical Bayesian estimation of metacognitive efficiency from confidence ratings | https://pubmed.ncbi.nlm.nih.gov/29877507/
+R13-001 | Limited assurance vs reasonable assurance (ICAEW Audit & Assurance Faculty, Assurance Sourcebook) | https://www.icaew.com/technical/audit-and-assurance/assurance/process/scoping/assurance-decision/limited-assurance-vs-re
+R13-002 | ISAE 3000 (Revised) — Assurance Engagements Other than Audits or Reviews of Historical Financial Information | https://www.ifac.org/_flysystem/azure-private/publications/files/ISAE%203000%20Revised%20-%20for%20IAASB.pdf
+R13-003 | Limited vs Reasonable Assurance (KPMG UK, Audit insights) | https://kpmg.com/uk/en/insights/audit/limited-vs-reasonable-assurance.html
+R13-004 | Article 43: Conformity Assessment — EU Artificial Intelligence Act | https://artificialintelligenceact.eu/article/43/
+R13-005 | Daubert standard | https://en.wikipedia.org/wiki/Daubert_standard
+R13-006 | Rule 702. Testimony by Expert Witnesses (Federal Rules of Evidence) + Advisory Committee Notes | https://www.law.cornell.edu/rules/fre/rule_702
+R13-007 | Rule 403. Excluding Relevant Evidence for Prejudice, Confusion, Waste of Time, or Other Reasons | https://www.law.cornell.edu/rules/fre/rule_403
+R13-008 | Chain of custody | https://en.wikipedia.org/wiki/Chain_of_custody
+R13-009 | Tampering with evidence / Spoliation of evidence | https://en.wikipedia.org/wiki/Spoliation_of_evidence
+R13-010 | Inquisitorial system | https://en.wikipedia.org/wiki/Inquisitorial_system
+R13-011 | Reasonable doubt (и сопоставление стандартов доказывания) | https://en.wikipedia.org/wiki/Reasonable_doubt
+R13-012 | Frye standard | https://en.wikipedia.org/wiki/Frye_standard
+R13-013 | Audit and feedback: effects on professional practice (Cochrane, 4-я редакция) | https://pubmed.ncbi.nlm.nih.gov/40130784/
+R13-014 | Identifying behaviour change techniques in 287 randomized controlled trials of audit and feedback interventions targeting practice change am | https://pubmed.ncbi.nlm.nih.gov/37990269/
+R13-015 | Audit and feedback to reduce unwarranted clinical variation at scale: a realist study of implementation strategy mechanisms | https://pubmed.ncbi.nlm.nih.gov/38082301/
+R13-016 | Internal audit | https://en.wikipedia.org/wiki/Three_lines_of_defence
+R13-017 | System and organization controls (SOC 1 / SOC 2 / SOC 3) | https://en.wikipedia.org/wiki/SOC_2
+R13-018 | Who Audits the Auditors? Recommendations from a field scan of the algorithmic auditing ecosystem | https://arxiv.org/abs/2310.02521
+R13-019 | Conformity Assessments and Post-market Monitoring: A Guide to the Role of Auditing in the Proposed European AI Regulation | https://arxiv.org/abs/2111.05071
+R13-020 | Ethics-Based Auditing of Automated Decision-Making Systems: Nature, Scope, and Limitations | https://arxiv.org/abs/2110.10980
+R13-021 | A Framework for Assurance Audits of Algorithmic Systems | https://arxiv.org/abs/2401.14908
+R13-022 | Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing | https://arxiv.org/abs/2001.00973
+R13-023 | List of ISO standards 30000–99999 — записи ISO/IEC 42001:2023, 42005:2025, 42006:2025, ISO 30301, ISO 33001 | https://en.wikipedia.org/wiki/List_of_ISO_standards_30000–99999
+R13-024 | Do internal software quality tools measure validated metrics? | https://arxiv.org/abs/1909.09682
+R13-025 | Are Comprehensive Quality Models Necessary for Evaluating Software Quality? | https://arxiv.org/abs/1703.04298
+R13-026 | Knowing versus Showing: Self-Assessment Accuracy on a 60-Task Programming Ladder | https://arxiv.org/abs/2609.38951
+R13-027 | Rejoinder: The ICML 2023 Ranking Experiment: Examining Author Self-Assessment in ML/AI Peer Review | https://arxiv.org/abs/2605.25172
+R13-028 | A Mapping Study on Software Process Self-Assessment Methods | https://arxiv.org/abs/1812.09112
+R14-001 | Proving the Wrong Program: Miscompilations as a Threat to zkVM Guarantees | https://arxiv.org/abs/2611.04701
+R14-002 | Arguzz: Testing zkVMs for Soundness and Completeness Bugs | https://arxiv.org/abs/2509.10819
+R14-003 | Efficient Branch-and-Bound Testing and Verification of zkVMs | https://arxiv.org/abs/2609.15020
+R14-004 | Keel: A Verified In-Kernel Proof Checker for Proof Carrying BPF | https://arxiv.org/abs/2611.11117
+R14-005 | How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries, Ecosystem Audit, and Certificate-Checking Costs | https://arxiv.org/abs/2612.19369
+R14-006 | Zero-Trust Formal Methods: AI Agents Build Verified Checkers for Untrusted Solvers | https://arxiv.org/abs/2611.28704
+R14-007 | Proof-Carrying Agent Actions: Model-Agnostic Runtime Governance for Heterogeneous Agent Systems | https://arxiv.org/abs/2606.04104
+R14-008 | Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements | https://arxiv.org/abs/2612.18116
+R14-009 | A Survey of Published Attacks on Intel SGX | https://arxiv.org/abs/2006.13598
+R14-010 | The Real Menace of Cloning Attacks on SGX Applications | https://arxiv.org/abs/2601.09273
+R14-011 | GuaranTEE: Introducing Control-Flow Attestation for Trusted Execution Environments | https://arxiv.org/abs/2202.07380
+R14-012 | CCxTrust: Confidential Computing Platform Based on TEE and TPM Collaborative Trust | https://arxiv.org/abs/2412.03842
+R14-013 | On the Design and Security of Collective Remote Attestation Protocols | https://arxiv.org/abs/2407.09203
+R14-014 | Formally-verified Security against Forgery of Remote Attestation using SSProve | https://arxiv.org/abs/2502.17653v2
+R14-015 | On Cryptographic Mechanisms for the Selective Disclosure of Verifiable Credentials | https://arxiv.org/abs/2401.08196
+R14-016 | Credential Disclosure in (EU) Digital Identity Wallets: Privacy Risks and Practical Mitigations | https://arxiv.org/abs/2606.06354
+R14-017 | Ecosystem Trust Profiles | https://arxiv.org/abs/2603.05521
+R14-018 | Coded Merkle Tree: Solving Data Availability Attacks in Blockchains | https://arxiv.org/abs/1910.01247
+R14-019 | Bitcoin Transaction Malleability and MtGox | https://arxiv.org/abs/1403.6676
+R14-020 | A Comparative Analysis of zk-SNARKs and zk-STARKs: Theory and Practice | https://arxiv.org/abs/2512.10020
+R14-021 | Evaluating Compiler Optimization Impacts on zkVM Performance | https://arxiv.org/abs/2508.17518
+R14-022 | Lite-PoT: Practical Powers-of-Tau Setup Ceremony | https://arxiv.org/abs/2503.04549
+R14-023 | Evaluating Cryptographic API Misuse Detectors for Go | https://arxiv.org/abs/2604.24085
+R14-024 | A proof complexity perspective on effectively zero-knowledge proofs | https://arxiv.org/abs/2607.13540
+R14-025 | zkLLM: Zero Knowledge Proofs for Large Language Models | https://arxiv.org/abs/2404.16109
+R15-001 | Jury Theorems | https://plato.stanford.edu/entries/jury-theorems/
+R15-002 | The Condorcet Jury Theorem, Free Speech, and Correlated Votes | https://www.jstor.org/stable/2111584
+R15-003 | The Condorcet Jury Theorem Under Ambiguity | https://journals.publishing.umich.edu/ergo/article/id/9868/
+R15-004 | Examining Independence in Ensemble Sentiment Analysis: A Study on the Limits of Large Language Models Using the Condorcet Jury Theorem | https://arxiv.org/abs/2409.00094
+R15-005 | Minority Sentinel: When to Overturn Majority Voting in Multi-Agent LLM Debates | https://arxiv.org/abs/2606.29270
+R15-006 | Why Do Multi-Agent LLM Systems Fail? | https://arxiv.org/abs/2503.13657
+R15-007 | SoK: When Safe Agents Fail Together: The Security of Multi Agent LLM Systems | https://arxiv.org/abs/2609.00595
+R15-008 | Silo-Bench: A Scalable Environment for Evaluating Distributed Coordination in Multi-Agent LLM Systems | https://arxiv.org/abs/2603.01045
+R15-009 | Self-serving incentives impair collective decisions by increasing conformity | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224725
+R15-010 | How social influence can undermine the wisdom of crowd effect | https://www.pnas.org/doi/10.1073/pnas.1100377108
+R15-011 | Twenty-Five Years of Hidden Profiles in Group Decision Making: A Meta-Analysis | https://journals.sagepub.com/doi/abs/10.1177/1088868311417243
+R15-012 | Measuring Team Hierarchy During High-Stakes Clinical Decision Making: Development and Validation of a New Behavioral Observation Method | https://pubmed.ncbi.nlm.nih.gov/36598467/
+R15-013 | Collective Intelligence Increases Diagnostic Accuracy in a General Practice Setting | https://pubmed.ncbi.nlm.nih.gov/38606597/
+R15-014 | Predicting 1-Year Mortality in Outpatients With Heart Failure: Do Empiric Models Outperform Physician Intuitive Estimates? | https://pubmed.ncbi.nlm.nih.gov/37337896/
+R15-015 | The effect of cognitive debiasing training among family medicine residents | https://pubmed.ncbi.nlm.nih.gov/29540027/
+R15-016 | Cognitive debiasing 2: impediments to and strategies for change | https://pubmed.ncbi.nlm.nih.gov/23996094/
+R15-017 | The “analysis of competing hypotheses” in intelligence analysis | https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/acp.3550
+R15-018 | Why do reviewers disagree? Evidence from four funders and 134,000 reviews | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356108
+R15-019 | Identifying and Cultivating Superforecasters as a Method of Improving Probabilistic Predicting | https://pubmed.ncbi.nlm.nih.gov/25987508/
+R15-020 | Superforecasting reality check: Evidence from a small pool of experts | https://www.sciencedirect.com/science/article/abs/pii/S0377221720306007
+R15-021 | Conditions for intuitive expertise: A failure to disagree | https://doi.org/10.1037/a0016755
+R15-022 | Doctrinal paradox (discursive dilemma) | https://en.wikipedia.org/wiki/Doctrinal_paradox
+R15-023 | Use of Delphi in health sciences research: A narrative review | https://pmc.ncbi.nlm.nih.gov/articles/PMC9936053/
+R15-024 | On the round number bias and wisdom of crowds in different response formats for numerical estimation | https://www.nature.com/articles/s41598-022-11900-7
+R15-025 | Who Speaks for the Patient? Co-present Digital Twins, Testimonial Injustice, and the Limits of AI Care | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7450018
