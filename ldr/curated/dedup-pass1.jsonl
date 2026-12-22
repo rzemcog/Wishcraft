@@ -1,0 +1,8 @@
+{"from":"EVD-05","to":"ASS-04","relation":"merge_candidate","reason":"Same operational mechanism; retain source-specific scope and limitations","status":"provisional","source_records":["R02-006","R01-005","R01-019"]}
+{"from":"INT-18","to":"ASS-04","relation":"merge_candidate","reason":"Same operational mechanism; retain source-specific scope and limitations","status":"provisional","source_records":["R04-015","R04-023","R01-005","R01-019"]}
+{"from":"PRO-10","to":"EVD-07","relation":"merge_candidate","reason":"Same operational mechanism; retain source-specific scope and limitations","status":"provisional","source_records":["R03-010","R02-008"]}
+{"from":"VER-04","to":"PRO-05","relation":"merge_candidate","reason":"Same operational mechanism; retain source-specific scope and limitations","status":"provisional","source_records":["R05-004","R03-005"]}
+{"from":"LRN-08","to":"HUM-19","relation":"merge_candidate","reason":"Same operational mechanism; retain source-specific scope and limitations","status":"provisional","source_records":["R09-007","R09-009","R07-032"]}
+{"from":"LRN-18","to":"HUM-15","relation":"merge_candidate","reason":"Same operational mechanism; retain source-specific scope and limitations","status":"provisional","source_records":["R09-024","R07-028"]}
+{"from":"COL-04","to":"SYS-01","relation":"merge_candidate","reason":"Same operational mechanism; retain source-specific scope and limitations","status":"provisional","source_records":["R15-006","R08-001"]}
+{"from":"CAL-01","to":"MEM-02","relation":"merge_candidate","reason":"Same operational mechanism; retain source-specific scope and limitations","status":"provisional","source_records":["R12-001","R12-003","R12-004","R10-004","R10-005","R10-007"]}
