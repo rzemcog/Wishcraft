@@ -1,0 +1,212 @@
+[
+  {
+    "block": "05-human-factors-systems",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "HUM-12",
+        "reference": "D-010"
+      },
+      {
+        "id": "HUM-18",
+        "reference": "D-004"
+      }
+    ]
+  },
+  {
+    "block": "06-systems-learning",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "SYS-07",
+        "reference": "D-015"
+      },
+      {
+        "id": "SYS-09",
+        "reference": "D-014"
+      },
+      {
+        "id": "SYS-12",
+        "reference": "D-005"
+      },
+      {
+        "id": "SYS-24",
+        "reference": "D-005"
+      },
+      {
+        "id": "LRN-03",
+        "reference": "D-015"
+      }
+    ]
+  },
+  {
+    "block": "07-learning-memory",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "LRN-11",
+        "reference": "D-007"
+      },
+      {
+        "id": "LRN-14",
+        "reference": "D-010"
+      },
+      {
+        "id": "LRN-19",
+        "reference": "D-005"
+      },
+      {
+        "id": "LRN-20",
+        "reference": "D-004"
+      },
+      {
+        "id": "MEM-01",
+        "reference": "D-015"
+      },
+      {
+        "id": "MEM-02",
+        "reference": "D-004"
+      },
+      {
+        "id": "MEM-06",
+        "reference": "D-015"
+      },
+      {
+        "id": "MEM-10",
+        "reference": "D-015"
+      }
+    ]
+  },
+  {
+    "block": "08-memory-review-economics",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "MEM-13",
+        "reference": "D-015"
+      },
+      {
+        "id": "MEM-18",
+        "reference": "D-015"
+      },
+      {
+        "id": "ECO-04",
+        "reference": "D-006"
+      },
+      {
+        "id": "ECO-16",
+        "reference": "D-004"
+      }
+    ]
+  },
+  {
+    "block": "09-calibration-assurance",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "ECO-18",
+        "reference": "D-005"
+      },
+      {
+        "id": "ECO-19",
+        "reference": "D-004"
+      },
+      {
+        "id": "CAL-03",
+        "reference": "D-005"
+      },
+      {
+        "id": "CAL-13",
+        "reference": "D-004"
+      },
+      {
+        "id": "AUD-01",
+        "reference": "D-003"
+      },
+      {
+        "id": "AUD-01",
+        "reference": "D-006"
+      },
+      {
+        "id": "AUD-03",
+        "reference": "D-004"
+      },
+      {
+        "id": "AUD-04",
+        "reference": "D-004"
+      }
+    ]
+  },
+  {
+    "block": "10-audit-trust",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "AUD-12",
+        "reference": "D-015"
+      },
+      {
+        "id": "AUD-13",
+        "reference": "D-004"
+      },
+      {
+        "id": "AUD-17",
+        "reference": "D-006"
+      },
+      {
+        "id": "TRU-04",
+        "reference": "D-005"
+      },
+      {
+        "id": "TRU-06",
+        "reference": "D-006"
+      },
+      {
+        "id": "TRU-08",
+        "reference": "D-004"
+      },
+      {
+        "id": "TRU-11",
+        "reference": "D-004"
+      }
+    ]
+  },
+  {
+    "block": "11-trust-collective-intent",
+    "rows": 39,
+    "unresolved": [
+      {
+        "id": "TRU-18",
+        "reference": "D-005"
+      },
+      {
+        "id": "COL-01",
+        "reference": "D-004"
+      },
+      {
+        "id": "COL-02",
+        "reference": "D-006"
+      },
+      {
+        "id": "COL-07",
+        "reference": "D-004"
+      },
+      {
+        "id": "COL-21",
+        "reference": "D-010"
+      },
+      {
+        "id": "INTX-01",
+        "reference": "D-012"
+      },
+      {
+        "id": "INTX-02",
+        "reference": "D-008"
+      },
+      {
+        "id": "INTX-05",
+        "reference": "D-010"
+      }
+    ]
+  }
+]
