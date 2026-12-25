@@ -16,7 +16,19 @@
     },
     {
       "reference": "P-002",
-      "found": false
+      "found": true,
+      "path": "docs/our-composition.md",
+      "blob": "513cd5e4863b9fb93e129a0bd027e15715dd40619df2f50f12ec09cb7077c909",
+      "matches": [
+        {
+          "line": 74,
+          "text": "### P-002. Проверяемые промежуточные модели intent и architecture — Architect First"
+        },
+        {
+          "line": 92,
+          "text": "**Возможная связь с P-001:** P-001 помогает исследовать альтернативные концепции; P-002 позволяет структурировать и предварительно проверить выбранную архитектурную гипотезу. Эти механизмы могут использоваться независимо."
+        }
+      ]
     },
     {
       "reference": "D-014",
@@ -78,11 +90,6 @@
       "heading": "## D-008. Сохранение первоначального намерения и прослеживаемость"
     }
   ],
-  "missing": [
-    {
-      "reference": "P-002",
-      "found": false
-    }
-  ],
+  "missing": [],
   "scope": "identifier existence only; semantic relevance not verified"
 }
