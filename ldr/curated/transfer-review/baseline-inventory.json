@@ -1,0 +1,1741 @@
+{
+  "sha": "e687aeeb8f895288f9d65f09c40a7b07cfcdea5cb26a11b2d1923ac30fdf6082",
+  "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/e687aeeb8f895288f9d65f09c40a7b07cfcdea5cb26a11b2d1923ac30fdf6082",
+  "tree": [
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b25f8f1da473b01a73c5e230bc69cd46e106badc134993c410746986d277f9dd",
+      "size": 8579,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/b25f8f1da473b01a73c5e230bc69cd46e106badc134993c410746986d277f9dd"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a00bf2566948ca3b501af5a0f0aed48dcd9c53f42f73a84976db3eb753ec219",
+      "size": 1060,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/3a00bf2566948ca3b501af5a0f0aed48dcd9c53f42f73a84976db3eb753ec219"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b14a6033df5057f105812a4c2ff212a1a4254e3a75775881fc784dd372da54c",
+      "size": 15007,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/6b14a6033df5057f105812a4c2ff212a1a4254e3a75775881fc784dd372da54c"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9e604e281c0c756e0793aa8dd86e23af65fed8a88bd12129acd4f1defe358fcb",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/9e604e281c0c756e0793aa8dd86e23af65fed8a88bd12129acd4f1defe358fcb"
+    },
+    {
+      "path": "docs/configuration-boundaries.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90cbc548176b34be2ca0a36fc253c47d6a23503de06496fc7fa49c95cdd533c1",
+      "size": 16661,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/90cbc548176b34be2ca0a36fc253c47d6a23503de06496fc7fa49c95cdd533c1"
+    },
+    {
+      "path": "docs/decisions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f110f1abd0f0bba8646c2f53dfcffb949292402a34cf8efdb64edf69dc0759f3",
+      "size": 66667,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/f110f1abd0f0bba8646c2f53dfcffb949292402a34cf8efdb64edf69dc0759f3"
+    },
+    {
+      "path": "docs/glossary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfe488d28561cfe8b84765e61f57e53f64a136fbc93bee2a50e7a63fbff84a62",
+      "size": 3402,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/cfe488d28561cfe8b84765e61f57e53f64a136fbc93bee2a50e7a63fbff84a62"
+    },
+    {
+      "path": "docs/our-composition.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "513cd5e4863b9fb93e129a0bd027e15715dd40619df2f50f12ec09cb7077c909",
+      "size": 20572,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/513cd5e4863b9fb93e129a0bd027e15715dd40619df2f50f12ec09cb7077c909"
+    },
+    {
+      "path": "docs/project-state.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ca77792fb516c40758b95883d93207666b54ed48c000bc6fafb872267106fd9",
+      "size": 91463,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/1ca77792fb516c40758b95883d93207666b54ed48c000bc6fafb872267106fd9"
+    },
+    {
+      "path": "docs/project-state.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36287ecd741c387522ba3cc3c56912b97b17842a674c98fe4663c76208df4c22",
+      "size": 96339,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/36287ecd741c387522ba3cc3c56912b97b17842a674c98fe4663c76208df4c22"
+    },
+    {
+      "path": "docs/research",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f666a604461682fc7aa073e50a72d44c8c3a45000be975d72a1ec42988359498",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/f666a604461682fc7aa073e50a72d44c8c3a45000be975d72a1ec42988359498"
+    },
+    {
+      "path": "docs/research/2026-12-03-efe-evolution-and-research-traceability-draft.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77447c5867f5219b33ec6833b88b3a8aa22741e8966af05029d138a70c43558a",
+      "size": 22688,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/77447c5867f5219b33ec6833b88b3a8aa22741e8966af05029d138a70c43558a"
+    },
+    {
+      "path": "docs/research/2026-12-11-concept-crosswalk.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9463c844ef2519e6b4acc0b6e2471768e00ddb47512b9628235f88670b497db9",
+      "size": 110831,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/9463c844ef2519e6b4acc0b6e2471768e00ddb47512b9628235f88670b497db9"
+    },
+    {
+      "path": "docs/research/2026-12-11-cross-context-candidates.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5882ebf9b031aac4e87d4e8bc195b027fcad1bd798427357ec0fd63edf911dc6",
+      "size": 39541,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/5882ebf9b031aac4e87d4e8bc195b027fcad1bd798427357ec0fd63edf911dc6"
+    },
+    {
+      "path": "docs/research/2026-12-11-evidence-preserving-memory.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3577c77d1be03958bd563ef5db82c93452997dc6c7fca3aa3e7fd34e059c238f",
+      "size": 13731,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/3577c77d1be03958bd563ef5db82c93452997dc6c7fca3aa3e7fd34e059c238f"
+    },
+    {
+      "path": "docs/research/2026-12-11-evidence-preserving-memory.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77c95d3128558357818041762746d0041e41feea0649f3209fa40d0c65d781dd",
+      "size": 12778,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/77c95d3128558357818041762746d0041e41feea0649f3209fa40d0c65d781dd"
+    },
+    {
+      "path": "docs/research/2026-12-11-intent-reconciliation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44f29452d078f25736e20d925bfc6b573aa9f9580a1d06d75d24f436ba79377e",
+      "size": 34649,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/44f29452d078f25736e20d925bfc6b573aa9f9580a1d06d75d24f436ba79377e"
+    },
+    {
+      "path": "docs/research/2026-12-11-structured-knowledge-and-policy-verification-draft.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfe9751d80df10a1e9fb6fd334c6a649886b3cf4f12e8e120a5dca570fe5f19a",
+      "size": 14127,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/cfe9751d80df10a1e9fb6fd334c6a649886b3cf4f12e8e120a5dca570fe5f19a"
+    },
+    {
+      "path": "docs/research/2026-12-12-contextual-autonomy.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "362d9b51f3c38eb456d1292d85e26d53827220f0161b9187656d8600f4560f7a",
+      "size": 27350,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/362d9b51f3c38eb456d1292d85e26d53827220f0161b9187656d8600f4560f7a"
+    },
+    {
+      "path": "docs/research/2026-12-14-anneal.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "557c8184e2cced8ea1ae0d7a4de260cb86b2884f0c37c7628e724d15accf668d",
+      "size": 11733,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/557c8184e2cced8ea1ae0d7a4de260cb86b2884f0c37c7628e724d15accf668d"
+    },
+    {
+      "path": "docs/research/2026-12-14-anneal.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f20a6ab7503a9fb0552188316a98a322899fda63f655f56a2921b95905a65fa5",
+      "size": 7978,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/f20a6ab7503a9fb0552188316a98a322899fda63f655f56a2921b95905a65fa5"
+    },
+    {
+      "path": "docs/research/2026-12-14-sgr-agent-evaluation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e43e4d6e8573e26405be6b29b84a9ff4f13be2b42df424d2d57d60f1d84666d5",
+      "size": 11051,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/e43e4d6e8573e26405be6b29b84a9ff4f13be2b42df424d2d57d60f1d84666d5"
+    },
+    {
+      "path": "docs/research/2026-12-14-sgr-agent-evaluation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce7c1af3269e36591a2a5f183fb763b45d39d74a5ae5ece3cae4cf333b3a1817",
+      "size": 10746,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/ce7c1af3269e36591a2a5f183fb763b45d39d74a5ae5ece3cae4cf333b3a1817"
+    },
+    {
+      "path": "docs/research/2026-12-19-rattle.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37a0d55ff78eb9b188e79ff726fc4a6af9f636559a6b4d50a09b75dc8dc51495",
+      "size": 73929,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/37a0d55ff78eb9b188e79ff726fc4a6af9f636559a6b4d50a09b75dc8dc51495"
+    },
+    {
+      "path": "docs/research/2026-12-19-rattle.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e7c9ef01b760234c78da5cc95bb080678215749214c540d73ac08a9af3ab1de",
+      "size": 26652,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/7e7c9ef01b760234c78da5cc95bb080678215749214c540d73ac08a9af3ab1de"
+    },
+    {
+      "path": "docs/research/2026-12-20-code-proof.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f882baef66e76a66d5fc9312289bfd2a1820b235b739c52dcc598c439206a46",
+      "size": 9441,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/0f882baef66e76a66d5fc9312289bfd2a1820b235b739c52dcc598c439206a46"
+    },
+    {
+      "path": "docs/research/2026-12-20-code-proof.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c44d448c22cc8051f9a76b8df54ead628c85ca73fa0f96c84f71b2baa681ef6b",
+      "size": 6806,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/c44d448c22cc8051f9a76b8df54ead628c85ca73fa0f96c84f71b2baa681ef6b"
+    },
+    {
+      "path": "docs/research/2026-12-20-efer-visual-first-ui-research.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c5a67063d7f5fda2e4e429ddfa20f63b5c9421151a757048727e3a7e3c47a2f",
+      "size": 29692,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/7c5a67063d7f5fda2e4e429ddfa20f63b5c9421151a757048727e3a7e3c47a2f"
+    },
+    {
+      "path": "docs/research/2026-12-20-methodology-purpose-and-principles-draft.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06bf6d1fbf65344afae1d0b5939b895a5e9082b8d107ecdc49b4571029510e46",
+      "size": 8307,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/06bf6d1fbf65344afae1d0b5939b895a5e9082b8d107ecdc49b4571029510e46"
+    },
+    {
+      "path": "docs/research/2026-12-25-grace-agent-planning.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d3c74da7247cd8786fd31c5f21328d0aeff353e84c5389dea150bf11d27926e",
+      "size": 5757,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/5d3c74da7247cd8786fd31c5f21328d0aeff353e84c5389dea150bf11d27926e"
+    },
+    {
+      "path": "docs/research/2026-12-25-grace-agent-planning.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5acfcc7a36ea2029aff5477a4a39f7a1683b94784d5e5fca00bf956e7c2b6a0",
+      "size": 6496,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/b5acfcc7a36ea2029aff5477a4a39f7a1683b94784d5e5fca00bf956e7c2b6a0"
+    },
+    {
+      "path": "docs/research/architecture",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "36fa84c5d5a349c570fba7ff00b1806236143c89d39b349f33355e9aaa64e1cd",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/36fa84c5d5a349c570fba7ff00b1806236143c89d39b349f33355e9aaa64e1cd"
+    },
+    {
+      "path": "docs/research/architecture/2026-11-22-architect-first.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "381e3b6fec75bae512e11ca8ac0dc636b937932baaeb6decfb8925f6663c4130",
+      "size": 21417,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/381e3b6fec75bae512e11ca8ac0dc636b937932baaeb6decfb8925f6663c4130"
+    },
+    {
+      "path": "docs/research/grace-history",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0bb59033c665602d620d58289d5a7dc56ceed370318cfed631b06e25384b283f",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/0bb59033c665602d620d58289d5a7dc56ceed370318cfed631b06e25384b283f"
+    },
+    {
+      "path": "docs/research/grace-history/progress.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f3e8a419eaaee559f04111a97a4ac70d365446c076f330a1a952951f1cc1cd7",
+      "size": 806,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/5f3e8a419eaaee559f04111a97a4ac70d365446c076f330a1a952951f1cc1cd7"
+    },
+    {
+      "path": "docs/research/ideation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2f47d86ed3ee49564831e45d839337af76315704e0f486b7587b46dd12f786d3",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/2f47d86ed3ee49564831e45d839337af76315704e0f486b7587b46dd12f786d3"
+    },
+    {
+      "path": "docs/research/ideation/2026-11-22-idea-generator-2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "235465790adbfcdcce17a2336e3e21962c1ba832554980d2fad46049234d12f6",
+      "size": 11418,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/235465790adbfcdcce17a2336e3e21962c1ba832554980d2fad46049234d12f6"
+    },
+    {
+      "path": "docs/research/requirements-management",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d32e00e0c949be2cd7f0302c4d3b59b40af5b1416d5801de0a3b33e256951214",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/d32e00e0c949be2cd7f0302c4d3b59b40af5b1416d5801de0a3b33e256951214"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-11-12-comparison.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0809b2029a82ab769c4a2ccd8613b0b0db53a372ab40d3789f3f18487fc94609",
+      "size": 19288,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/0809b2029a82ab769c4a2ccd8613b0b0db53a372ab40d3789f3f18487fc94609"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-11-12-grace-requirements.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f20d9b9d1a64fcad41be8f80f2f7e11b3e773a86ad4f2a81769718104ad63c18",
+      "size": 9976,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/f20d9b9d1a64fcad41be8f80f2f7e11b3e773a86ad4f2a81769718104ad63c18"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-11-12-research-methodology.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "628460eac993491b6c1dc78e1e5968968f62dccbecab94af42789559c9c9c6cb",
+      "size": 5761,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/628460eac993491b6c1dc78e1e5968968f62dccbecab94af42789559c9c9c6cb"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-11-22-findings-and-proposals.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "595b24fa6725d7fb07f9bab93a7787e8aa4aba80ab1a81c035c579d640af2bdb",
+      "size": 6257,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/595b24fa6725d7fb07f9bab93a7787e8aa4aba80ab1a81c035c579d640af2bdb"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-11-22-grace-source-audit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53e7093843727a3781fa34012a2320f90b25ef2f523c833f5513a798e182b804",
+      "size": 16190,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/53e7093843727a3781fa34012a2320f90b25ef2f523c833f5513a798e182b804"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-11-22-openspec-source-first-pass.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b53a820014a59238fd1310e10154f57f958b8a8592df4d0eaa7474fa5a0b79b",
+      "size": 10171,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/3b53a820014a59238fd1310e10154f57f958b8a8592df4d0eaa7474fa5a0b79b"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-01-grace-author-search-followup.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5557d21c13e7314fb8ab380ed945dbeaf0a1eb9179c30a9627d468b63fb5ddf3",
+      "size": 5180,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/5557d21c13e7314fb8ab380ed945dbeaf0a1eb9179c30a9627d468b63fb5ddf3"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-01-grace-provenance.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6f7174a0ca926a72133d881543b5ad5aaa100bfd183aedea9ed375ac7ce0bbb",
+      "size": 4683,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/c6f7174a0ca926a72133d881543b5ad5aaa100bfd183aedea9ed375ac7ce0bbb"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-01-vector-grace-registry-first-pass.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "508de7d6c8237ab0d356c3250a30966375baec62c318459f457b18111c925cf3",
+      "size": 9560,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/508de7d6c8237ab0d356c3250a30966375baec62c318459f457b18111c925cf3"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-02-efer-logical-model.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "867fefd213ea9355a9ab1b54c8b7a2458503cc633a3746582e866383c865daf3",
+      "size": 8714,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/867fefd213ea9355a9ab1b54c8b7a2458503cc633a3746582e866383c865daf3"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-05-efer-regression-audit-triage.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e00cf6936458d7b361c25c9865c3b7085d7357c9e4a41b461f74f8043cb2ce41",
+      "size": 12671,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/e00cf6936458d7b361c25c9865c3b7085d7357c9e4a41b461f74f8043cb2ce41"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-05-efer-regression-audit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd99aa698b38ed5d3f982dacf78915cf8bb64b20ec15297a5f5e38c5cdc5e26a",
+      "size": 41229,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/fd99aa698b38ed5d3f982dacf78915cf8bb64b20ec15297a5f5e38c5cdc5e26a"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-07-scope-ui-contract-and-self-intents.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f96578920dc494246bfd32f85b63819410baa2edd35077606943374812df3d72",
+      "size": 18374,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/f96578920dc494246bfd32f85b63819410baa2edd35077606943374812df3d72"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-11-consolidation-parity-gate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8758cb5091c355db1f29c56b2b5ad3bda89c93a7cfc5d837aa2e541b39a54bca",
+      "size": 7540,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/8758cb5091c355db1f29c56b2b5ad3bda89c93a7cfc5d837aa2e541b39a54bca"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-11-grace-7-original.atoms.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d3878865dcfacd02881d95ca3a40bea3ae7221b6c5861adab7095de00fee383",
+      "size": 71528,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/0d3878865dcfacd02881d95ca3a40bea3ae7221b6c5861adab7095de00fee383"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-11-grace-7-original.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b262519f5e0e8ea50fd9f16c8f419016f126dc966b25f3621e52492cf23e250d",
+      "size": 48144,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/b262519f5e0e8ea50fd9f16c8f419016f126dc966b25f3621e52492cf23e250d"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-12-grace-evolution.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f9adc68600f95e781fc58efda6985ff06802f5aec5a7d780571ae005a9fd9bc",
+      "size": 18453,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/6f9adc68600f95e781fc58efda6985ff06802f5aec5a7d780571ae005a9fd9bc"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-12-grace-evolution.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2fe457edef61afff29fc2217642e318d65a41aa31042740abf9d8f5d36f2abe",
+      "size": 12571,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/a2fe457edef61afff29fc2217642e318d65a41aa31042740abf9d8f5d36f2abe"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-13-specfirst-intent-prototyping.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47c8f5810269978d40d303416700208ffd1a4ffa231723aaa569556e21191ad2",
+      "size": 13154,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/47c8f5810269978d40d303416700208ffd1a4ffa231723aaa569556e21191ad2"
+    },
+    {
+      "path": "docs/research/requirements-management/2026-12-13-specfirst-intent-prototyping.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98f38f4a03e33045c64f7dc2d326b5e1a3895dc9ee2925c1aa355c1153403443",
+      "size": 10365,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/98f38f4a03e33045c64f7dc2d326b5e1a3895dc9ee2925c1aa355c1153403443"
+    },
+    {
+      "path": "docs/research/requirements-management/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ae766cfe9bca41f38631e461eefaa81b5bb5b05cf713c34e57d38865852b7d7",
+      "size": 8333,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/8ae766cfe9bca41f38631e461eefaa81b5bb5b05cf713c34e57d38865852b7d7"
+    },
+    {
+      "path": "docs/research/requirements-management/experiments-plan.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b40bdc3d7c0e058b34993f1a696b099584d52c3ff8189f49a13486ee1762dfb0",
+      "size": 8579,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/b40bdc3d7c0e058b34993f1a696b099584d52c3ff8189f49a13486ee1762dfb0"
+    },
+    {
+      "path": "docs/research/research-atom-catalog.schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ab4dbd587119386c86f80dedc6e5770eba421260e047dc1a2c6a646b70ba62b",
+      "size": 7383,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/6ab4dbd587119386c86f80dedc6e5770eba421260e047dc1a2c6a646b70ba62b"
+    },
+    {
+      "path": "docs/research/ui-ux",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "553fc8993391b33c9743104de7342400ec532d99c222f0df0ce8409fb79daea2",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/553fc8993391b33c9743104de7342400ec532d99c222f0df0ce8409fb79daea2"
+    },
+    {
+      "path": "docs/research/ui-ux/2026-12-03-efer-ui-ux.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d15728e079de3e51072810ad6bc9e747ec787d8fbcbf327456ca18279242219e",
+      "size": 16970,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/d15728e079de3e51072810ad6bc9e747ec787d8fbcbf327456ca18279242219e"
+    },
+    {
+      "path": "docs/reuse-candidates.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93ae685db2562082f77ff3418884807431b418d34e78a6f563ee01944ad972dd",
+      "size": 16315,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/93ae685db2562082f77ff3418884807431b418d34e78a6f563ee01944ad972dd"
+    },
+    {
+      "path": "docs/universal-options.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a4224b6b1d775d46dd8aa114a7701b8125840afb334a3e6a8837cce5fdedcbc",
+      "size": 6706,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/6a4224b6b1d775d46dd8aa114a7701b8125840afb334a3e6a8837cce5fdedcbc"
+    },
+    {
+      "path": "efer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a3a68f3a98813a0dfbe501aef82162059e4af31453236d5ba3baada30c1b5115",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/a3a68f3a98813a0dfbe501aef82162059e4af31453236d5ba3baada30c1b5115"
+    },
+    {
+      "path": "efer/.dockerignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee206f13bcaf1e348485ff8a49e60416d03865c46b3b7c499cb1b14b8ba5a51e",
+      "size": 78,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/ee206f13bcaf1e348485ff8a49e60416d03865c46b3b7c499cb1b14b8ba5a51e"
+    },
+    {
+      "path": "efer/.gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57eefdfaae834035288ffa0de60b9aa022517a068c81fce8ae970a03045a7664",
+      "size": 17,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/57eefdfaae834035288ffa0de60b9aa022517a068c81fce8ae970a03045a7664"
+    },
+    {
+      "path": "efer/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8ec3f0c836903f48e14af6b182599a1f04b492de13f58baedcc5625f401b8bb",
+      "size": 88,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/d8ec3f0c836903f48e14af6b182599a1f04b492de13f58baedcc5625f401b8bb"
+    },
+    {
+      "path": "efer/Dockerfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ce62e64dc6be29564ebb7ff14225c314d639df5d48ab2f5af535fea04fd71ab",
+      "size": 453,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/9ce62e64dc6be29564ebb7ff14225c314d639df5d48ab2f5af535fea04fd71ab"
+    },
+    {
+      "path": "efer/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8c4598f1158fc9a2b89ac736eb7a322b6f0dc76d1c4d88954e2455b12acecb9",
+      "size": 8489,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/c8c4598f1158fc9a2b89ac736eb7a322b6f0dc76d1c4d88954e2455b12acecb9"
+    },
+    {
+      "path": "efer/app.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7cc51b220ea40f98c08433dc5cbb5dab298d75fc0159a9e789cf21cf269ff39",
+      "size": 95518,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/f7cc51b220ea40f98c08433dc5cbb5dab298d75fc0159a9e789cf21cf269ff39"
+    },
+    {
+      "path": "efer/compose.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "611e9a97dc4505edb2233d34895da16cc7d3771e6d8d903b55ca79da083f8661",
+      "size": 1204,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/611e9a97dc4505edb2233d34895da16cc7d3771e6d8d903b55ca79da083f8661"
+    },
+    {
+      "path": "efer/ears_validator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "faf9608e21c3396e1b2a1974e979d4774fbc167f343a695566af34497dedff42",
+      "size": 28078,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/faf9608e21c3396e1b2a1974e979d4774fbc167f343a695566af34497dedff42"
+    },
+    {
+      "path": "efer/init-db.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c03a7b396f5a7f230feb50c6bb477c7571abac1b87ec2b3d6f8803cbb43d6416",
+      "size": 299,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/c03a7b396f5a7f230feb50c6bb477c7571abac1b87ec2b3d6f8803cbb43d6416"
+    },
+    {
+      "path": "efer/mcp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4eb145f9d306d167280e2cc0eb648246c1c675e92eaefca09d50f06a6ebe0483",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/4eb145f9d306d167280e2cc0eb648246c1c675e92eaefca09d50f06a6ebe0483"
+    },
+    {
+      "path": "efer/mcp/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e0e36e8df51fd04626aa39bfa8d4273d2586b1a8c7cc8851f51d86d1d9c77f7",
+      "size": 26,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/2e0e36e8df51fd04626aa39bfa8d4273d2586b1a8c7cc8851f51d86d1d9c77f7"
+    },
+    {
+      "path": "efer/mcp/server.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca62cf224b30649732390a9f308b0d5ec5501859f671472e4eeda1dd63c53163",
+      "size": 7496,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/ca62cf224b30649732390a9f308b0d5ec5501859f671472e4eeda1dd63c53163"
+    },
+    {
+      "path": "efer/mcp/test_integration.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "130780debe49144a0b93f93080556c19fb742efb4a0192a83fe29ae5468551d0",
+      "size": 8077,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/130780debe49144a0b93f93080556c19fb742efb4a0192a83fe29ae5468551d0"
+    },
+    {
+      "path": "efer/migrations",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "70a85c43cde0f1d06a7f3daffcdb771ca2a4b16a01fb0105ac0e90b485407e74",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/70a85c43cde0f1d06a7f3daffcdb771ca2a4b16a01fb0105ac0e90b485407e74"
+    },
+    {
+      "path": "efer/migrations/001_add_decision_and_task_kinds.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b623fcf80d96fedbd2599e409ca058c65691d9acc52b4db5193e8616ea367cd4",
+      "size": 818,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/b623fcf80d96fedbd2599e409ca058c65691d9acc52b4db5193e8616ea367cd4"
+    },
+    {
+      "path": "efer/migrations/002_authority_subjects_mandates_attestations.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1536c0bd6ff28a0d1da2f321bdcbd47da33f9504b25d9528b1cd3de9b0a413f",
+      "size": 8747,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/a1536c0bd6ff28a0d1da2f321bdcbd47da33f9504b25d9528b1cd3de9b0a413f"
+    },
+    {
+      "path": "efer/migrations/003_owner_password_auth.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfeb1390961eb9d8af66a12e1623b59b247baf6bc8756ccae73d46fc6c39a666",
+      "size": 1276,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/bfeb1390961eb9d8af66a12e1623b59b247baf6bc8756ccae73d46fc6c39a666"
+    },
+    {
+      "path": "efer/migrations/004_tasks_provenance_policies_obligations.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1425ba795418a0acf1793d888bf663b894b88f8b0760d4fa09be6c817a832300",
+      "size": 4187,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/1425ba795418a0acf1793d888bf663b894b88f8b0760d4fa09be6c817a832300"
+    },
+    {
+      "path": "efer/migrations/005_trace_impact_withdraw_ideas.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee6e41b8b03b0eedd1a1a466256326de4648878917c2f6fa3798d1f5f6399efb",
+      "size": 2964,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/ee6e41b8b03b0eedd1a1a466256326de4648878917c2f6fa3798d1f5f6399efb"
+    },
+    {
+      "path": "efer/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9157eec44815cc06ec1a13710955fa573ed0510a05943846b6c4f50c2793dfa0",
+      "size": 59,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/9157eec44815cc06ec1a13710955fa573ed0510a05943846b6c4f50c2793dfa0"
+    },
+    {
+      "path": "efer/schema.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1658f9ca7d63a1e4abdd4d98958e1e075c90f8c7ae2b86026f48ddb3972fcce",
+      "size": 13252,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/d1658f9ca7d63a1e4abdd4d98958e1e075c90f8c7ae2b86026f48ddb3972fcce"
+    },
+    {
+      "path": "efer/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b47d35c9a033304af264d1d56b03bc9b721adc46b904e1876f21e0d6b1b37cb5",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/b47d35c9a033304af264d1d56b03bc9b721adc46b904e1876f21e0d6b1b37cb5"
+    },
+    {
+      "path": "efer/tests/integration.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aacfbf2d7a51802e0b795a1d49af807c449097ea076a726859899a5babc1558d",
+      "size": 54108,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/aacfbf2d7a51802e0b795a1d49af807c449097ea076a726859899a5babc1558d"
+    },
+    {
+      "path": "efer/ui",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "037e936d987d8e04cde0053c808307ac32f46c969a21dfe8a0b141b694db42fc",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/037e936d987d8e04cde0053c808307ac32f46c969a21dfe8a0b141b694db42fc"
+    },
+    {
+      "path": "efer/ui/DESIGN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05dcc8e1730c0d1b5b70d4ce51118e50c67c80aed9fedea9acada64f3f8f8c39",
+      "size": 1265,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/05dcc8e1730c0d1b5b70d4ce51118e50c67c80aed9fedea9acada64f3f8f8c39"
+    },
+    {
+      "path": "efer/ui/components.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02e3dd18636a526238bd2e854fee7cd75b56888dcaf4a4b0ead4240bf5a22e35",
+      "size": 515,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/02e3dd18636a526238bd2e854fee7cd75b56888dcaf4a4b0ead4240bf5a22e35"
+    },
+    {
+      "path": "efer/ui/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06fd49ac4f3fcae3b8dd5b7bd4913b7c3ffe82bb77b4bb8a78bffa38b7466b0b",
+      "size": 256,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/06fd49ac4f3fcae3b8dd5b7bd4913b7c3ffe82bb77b4bb8a78bffa38b7466b0b"
+    },
+    {
+      "path": "efer/ui/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3a853397910d048044d6e72d16a384c30a8f7418dbe083a034436c092c326c3",
+      "size": 166438,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/a3a853397910d048044d6e72d16a384c30a8f7418dbe083a034436c092c326c3"
+    },
+    {
+      "path": "efer/ui/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "343db4959acbf559300723874ccdf057da9abbe75d058f7e371be2964a5d490c",
+      "size": 668,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/343db4959acbf559300723874ccdf057da9abbe75d058f7e371be2964a5d490c"
+    },
+    {
+      "path": "efer/ui/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7af4e36a3e35694c36bf0c9642e3ebf0820794f76786219204b38917ed56ca65",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/7af4e36a3e35694c36bf0c9642e3ebf0820794f76786219204b38917ed56ca65"
+    },
+    {
+      "path": "efer/ui/src/DiffText.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ef10c16a935f46aa63cc0f859f03e327b498301f004c6ab8fe55f7c7b4b6bcf",
+      "size": 5890,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/8ef10c16a935f46aa63cc0f859f03e327b498301f004c6ab8fe55f7c7b4b6bcf"
+    },
+    {
+      "path": "efer/ui/src/StructuredFields.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "243b8d01cc20cd3c83c467ea2335cbd08ce4bcb66e336f5bd2ae7ae888c13266",
+      "size": 5418,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/243b8d01cc20cd3c83c467ea2335cbd08ce4bcb66e336f5bd2ae7ae888c13266"
+    },
+    {
+      "path": "efer/ui/src/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e38a5251b6dc568b89c5faa34c38e41d362f4ca350a4088338f467ab8e78c010",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/e38a5251b6dc568b89c5faa34c38e41d362f4ca350a4088338f467ab8e78c010"
+    },
+    {
+      "path": "efer/ui/src/components/EntityGraph.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "166171df67c003c78fe5ac193655b89dc1c0914fe767f64349935001a687c47f",
+      "size": 23647,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/166171df67c003c78fe5ac193655b89dc1c0914fe767f64349935001a687c47f"
+    },
+    {
+      "path": "efer/ui/src/components/OverviewVisuals.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d54d546f822eaf1c6ab51c6f8f9a1715b92a44d2502300f84f2f9939d8d00c68",
+      "size": 23297,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/d54d546f822eaf1c6ab51c6f8f9a1715b92a44d2502300f84f2f9939d8d00c68"
+    },
+    {
+      "path": "efer/ui/src/components/QuickSearch.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b85036170658880a39ffa69f8ce18d7e364adfe956e169a00478a84917913c23",
+      "size": 24973,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/b85036170658880a39ffa69f8ce18d7e364adfe956e169a00478a84917913c23"
+    },
+    {
+      "path": "efer/ui/src/components/TechnicalInspector.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24048178755f6129a81f798b31c718871dd2ce80c4aff413012b24379b3f7b0f",
+      "size": 11149,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/24048178755f6129a81f798b31c718871dd2ce80c4aff413012b24379b3f7b0f"
+    },
+    {
+      "path": "efer/ui/src/components/ui",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b86299d567f03c6a94db7824dd35b85339f0166d43927465339257d30fe6e018",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/b86299d567f03c6a94db7824dd35b85339f0166d43927465339257d30fe6e018"
+    },
+    {
+      "path": "efer/ui/src/components/ui/input.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39249beacc6ce8e84dabf195727ce5ff791f6dcfe41e55a5208f38f0549ee4c4",
+      "size": 1030,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/39249beacc6ce8e84dabf195727ce5ff791f6dcfe41e55a5208f38f0549ee4c4"
+    },
+    {
+      "path": "efer/ui/src/index.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ede72f5da1b77a4c691fd65d521dfca3b4443970986c5c8663458cdcdb41071",
+      "size": 4527,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/4ede72f5da1b77a4c691fd65d521dfca3b4443970986c5c8663458cdcdb41071"
+    },
+    {
+      "path": "efer/ui/src/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3f2b3388682148726584dffdbc83b3e8e9220d4a98adf2e08e6a7b4196e06f55",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/3f2b3388682148726584dffdbc83b3e8e9220d4a98adf2e08e6a7b4196e06f55"
+    },
+    {
+      "path": "efer/ui/src/lib/utils.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08f7e8a212837628355b052e72bd8a6d2651019473ebf5fb525fc5e355123c09",
+      "size": 24,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/08f7e8a212837628355b052e72bd8a6d2651019473ebf5fb525fc5e355123c09"
+    },
+    {
+      "path": "efer/ui/src/main.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "243aedd4cf39a6b2f966dedcf4fe838b8db03170e6c1cfe14564ae73d31650bd",
+      "size": 109717,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/243aedd4cf39a6b2f966dedcf4fe838b8db03170e6c1cfe14564ae73d31650bd"
+    },
+    {
+      "path": "efer/ui/src/preferences.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c38e29490d429385ae7ddbd5fdbac73bd8fa8fce2d8792f73b6a22637c85a3e8",
+      "size": 1903,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/c38e29490d429385ae7ddbd5fdbac73bd8fa8fce2d8792f73b6a22637c85a3e8"
+    },
+    {
+      "path": "efer/ui/src/style.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2c2434ef6c38a6c5fc621e4e6a658232f131a855069bea385afc6445a09d3c9",
+      "size": 22047,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/a2c2434ef6c38a6c5fc621e4e6a658232f131a855069bea385afc6445a09d3c9"
+    },
+    {
+      "path": "efer/ui/src/vite-env.d.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd257047e72248678c28d1314dfbb44c9768d2104ffd11783ea189634878cbb0",
+      "size": 38,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/dd257047e72248678c28d1314dfbb44c9768d2104ffd11783ea189634878cbb0"
+    },
+    {
+      "path": "efer/ui/tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cad58c722e7d0d7385e9de97e848c39cb0878f35c15fd3195141153c64bb2b54",
+      "size": 944,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/cad58c722e7d0d7385e9de97e848c39cb0878f35c15fd3195141153c64bb2b54"
+    },
+    {
+      "path": "efer/ui/vite.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66352c2a3c4f24f45346d7d2f1db11cd697034a9620648c69cb4d55d717f11ca",
+      "size": 327,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/66352c2a3c4f24f45346d7d2f1db11cd697034a9620648c69cb4d55d717f11ca"
+    },
+    {
+      "path": "foundations",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c3d4a6bdb97f8b2b9e7185de37936cf47297f3de05edc08f6583a1ac36504e7b",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/c3d4a6bdb97f8b2b9e7185de37936cf47297f3de05edc08f6583a1ac36504e7b"
+    },
+    {
+      "path": "foundations/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4072220e091891ac98c71d8e82b1361d8a42cd77fd66f173cadc94c005db1615",
+      "size": 7926,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/4072220e091891ac98c71d8e82b1361d8a42cd77fd66f173cadc94c005db1615"
+    },
+    {
+      "path": "foundations/normative-transition-draft.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9342a6175701e6584b0c722e29f7f1b9dbf6aba5385e534fff87e0ef664bf06c",
+      "size": 10971,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/9342a6175701e6584b0c722e29f7f1b9dbf6aba5385e534fff87e0ef664bf06c"
+    },
+    {
+      "path": "sources",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4707a22b0ff079efa0abc9ada88aad621a7165d2ce14eb0aac57f0d4241c23b0",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/4707a22b0ff079efa0abc9ada88aad621a7165d2ce14eb0aac57f0d4241c23b0"
+    },
+    {
+      "path": "sources/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27f7b67f888c1ab4e28dc675d120625d74b06ea0391abcc957b3cf8780396edf",
+      "size": 5828,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/27f7b67f888c1ab4e28dc675d120625d74b06ea0391abcc957b3cf8780396edf"
+    },
+    {
+      "path": "sources/inventory.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99039b6612931dc3cbae2103bbac410dc7502edbfb6e846997f64a9e0a72d8b0",
+      "size": 18907,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/99039b6612931dc3cbae2103bbac410dc7502edbfb6e846997f64a9e0a72d8b0"
+    },
+    {
+      "path": "sources/papers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0ca8d705129b36174c09feafdfbd2d238dfd85e93fcb7fdc148484948593d721",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/0ca8d705129b36174c09feafdfbd2d238dfd85e93fcb7fdc148484948593d721"
+    },
+    {
+      "path": "sources/papers/arxiv-2605.15184v1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b741e05794468a43ea16467c04fb42953878d01468fb6aaa1dc74da875c70096",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/b741e05794468a43ea16467c04fb42953878d01468fb6aaa1dc74da875c70096"
+    },
+    {
+      "path": "sources/papers/arxiv-2605.15184v1/README.source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fe24b1fd29e4beca681c126bb0d62fb1a4a06876fb6b4d991fdb921f362fa41",
+      "size": 1493,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/4fe24b1fd29e4beca681c126bb0d62fb1a4a06876fb6b4d991fdb921f362fa41"
+    },
+    {
+      "path": "sources/publications",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f71eeeb400ff46b7a958eaa242f0cf04bd3a6b1ebb3819bd16c11102af493ee7",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/f71eeeb400ff46b7a958eaa242f0cf04bd3a6b1ebb3819bd16c11102af493ee7"
+    },
+    {
+      "path": "sources/publications/grace-7-original",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "942c5d905bb8bfee0ca1cd954732bcf82bce7a359eb8bb14005773a953b9ea9a",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/942c5d905bb8bfee0ca1cd954732bcf82bce7a359eb8bb14005773a953b9ea9a"
+    },
+    {
+      "path": "sources/publications/grace-7-original/2026-12-11",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ab177055e14c1f5bdcfb0358ec5d7a1cc9e830dd7268bd1bb3890a1396d4cd91",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/ab177055e14c1f5bdcfb0358ec5d7a1cc9e830dd7268bd1bb3890a1396d4cd91"
+    },
+    {
+      "path": "sources/publications/grace-7-original/2026-12-11/README.source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3a5d5f427831bfb0f4572b773bba221a929d574d12f7add1fc609748ab730f7",
+      "size": 2210,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/a3a5d5f427831bfb0f4572b773bba221a929d574d12f7add1fc609748ab730f7"
+    },
+    {
+      "path": "sources/publications/vibe-ppm-v1.0",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3d54bb524009770811897c6a60d26c64dab8993c00ab84f06d2edaa098a72ed9",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/3d54bb524009770811897c6a60d26c64dab8993c00ab84f06d2edaa098a72ed9"
+    },
+    {
+      "path": "sources/publications/vibe-ppm-v1.0/README.source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "558fc2ac1ce0a746ba0353165710722e6273df6a6b9c2fe5f3c48aac0b5f91d0",
+      "size": 2331,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/558fc2ac1ce0a746ba0353165710722e6273df6a6b9c2fe5f3c48aac0b5f91d0"
+    },
+    {
+      "path": "sources/repositories",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0826887b4111ca84ab09b243d6d6f2eb3498153553ca93b0635526bc6c788750",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/0826887b4111ca84ab09b243d6d6f2eb3498153553ca93b0635526bc6c788750"
+    },
+    {
+      "path": "sources/repositories/Fission-AI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9913c36d9550b93179e0b19b91a82734a44cc28bd1d32998dd346a05d3e00722",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/9913c36d9550b93179e0b19b91a82734a44cc28bd1d32998dd346a05d3e00722"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bef379cfdb83f9b14dcc04bb53721fb21e7398b5591c6e7bcd3b6a485619315f",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/bef379cfdb83f9b14dcc04bb53721fb21e7398b5591c6e7bcd3b6a485619315f"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "da9ab0c636188dffb569bb7196f0091e8ee4fdef0786b7aef58c9cba430fd468",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/da9ab0c636188dffb569bb7196f0091e8ee4fdef0786b7aef58c9cba430fd468"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bd73f074d2a546eb0bbf9bcd3bb4fe8987690baeae1d74047d23c8b1f1d15d3",
+      "size": 1072,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/8bd73f074d2a546eb0bbf9bcd3bb4fe8987690baeae1d74047d23c8b1f1d15d3"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/README.source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "157091987d9dbfe0a8161e1eba8afe2f42897b8692d0bf5a86491f7f2c2f2c19",
+      "size": 2946,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/157091987d9dbfe0a8161e1eba8afe2f42897b8692d0bf5a86491f7f2c2f2c19"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ec03d4f786d2d5f0adc18a3ba112ae508517ea2248cb6c40848bea77901850ce",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/ec03d4f786d2d5f0adc18a3ba112ae508517ea2248cb6c40848bea77901850ce"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-propose",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b21b2e22c4e29442f425de852ce13d9a25f94af549e31671d966b320de8a432d",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/b21b2e22c4e29442f425de852ce13d9a25f94af549e31671d966b320de8a432d"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-propose/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bb0d9fe90b2220b2112e9b7976da881db8c6387355c2f5629c81ddf215369c4",
+      "size": 16637,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/8bb0d9fe90b2220b2112e9b7976da881db8c6387355c2f5629c81ddf215369c4"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-sync-specs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ec861d0a1709a921409fba2967ae0793840a205cd4e757a52f3bd0edd6734f1a",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/ec861d0a1709a921409fba2967ae0793840a205cd4e757a52f3bd0edd6734f1a"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-sync-specs/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ce7c3e19b3d63762fb23346ad7b70a49365d7484f14a7465270edb124d28349",
+      "size": 15761,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/7ce7c3e19b3d63762fb23346ad7b70a49365d7484f14a7465270edb124d28349"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-update-change",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "47e9050e419b29073f41b37d08319dae83c364c96cff94f707c9c07e4324e95a",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/47e9050e419b29073f41b37d08319dae83c364c96cff94f707c9c07e4324e95a"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-update-change/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53cfb85f10085eecd6bb5a6f4f216eeca3455275670c54e837a37f4a1887464f",
+      "size": 11249,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/53cfb85f10085eecd6bb5a6f4f216eeca3455275670c54e837a37f4a1887464f"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8c994c94898cbddcf33b507d286ffc74ad3e67ac1e712c2da8b7cd2091c8522",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/e8c994c94898cbddcf33b507d286ffc74ad3e67ac1e712c2da8b7cd2091c8522"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/src/core",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4b6114d0c7fe6aa36e6175827372b8572e474c7cd1923c32672ab446ea58b960",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/4b6114d0c7fe6aa36e6175827372b8572e474c7cd1923c32672ab446ea58b960"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/src/core/archive.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e7f11995b6685c89d73da69c4b3c1006dfdc394d5dff620490e3b81fea8ad24",
+      "size": 100320,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/4e7f11995b6685c89d73da69c4b3c1006dfdc394d5dff620490e3b81fea8ad24"
+    },
+    {
+      "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/src/core/specs-apply.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb7a4c6f78c7c685cad005eba5ef8afede9d86989ca657d952fa5147f42551bf",
+      "size": 63899,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/cb7a4c6f78c7c685cad005eba5ef8afede9d86989ca657d952fa5147f42551bf"
+    },
+    {
+      "path": "sources/repositories/anthropics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "22e90f0d03295e1d1dabde886f09542a735f6f68ff588d3823ee304726b61f2a",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/22e90f0d03295e1d1dabde886f09542a735f6f68ff588d3823ee304726b61f2a"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c76c314c071c88bfbb914e11f93169555966194a91a2344f395960997c33c914",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/c76c314c071c88bfbb914e11f93169555966194a91a2344f395960997c33c914"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d78ebd4f19131d35a4505db347ab43fec6604746486263d64beab445d3a78d18",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/d78ebd4f19131d35a4505db347ab43fec6604746486263d64beab445d3a78d18"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ed9b023a92996f5cd8add1242b53b1c76d88af2f46b953a26055ed72e54cd7c",
+      "size": 10847,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/3ed9b023a92996f5cd8add1242b53b1c76d88af2f46b953a26055ed72e54cd7c"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/NOTICE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04183214b0b124c5c8767f035f18e66cee4ed340e31f7d09c6add234375ef172",
+      "size": 438,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/04183214b0b124c5c8767f035f18e66cee4ed340e31f7d09c6add234375ef172"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "120b4da6a0effc7e1b4d46507e2e9c4da2c3cab196b9e34c4e41808e73efd24c",
+      "size": 11658,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/120b4da6a0effc7e1b4d46507e2e9c4da2c3cab196b9e34c4e41808e73efd24c"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb547b9c8eef084e29622cf7a0e49b174e10de579fbdd4b5e39ec78e157024ba",
+      "size": 2343,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/cb547b9c8eef084e29622cf7a0e49b174e10de579fbdd4b5e39ec78e157024ba"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f428cb622eb1986ea98bb83fbf95e4c2b066ddf1cd46bac789fecdb6a5cfd314",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/f428cb622eb1986ea98bb83fbf95e4c2b066ddf1cd46bac789fecdb6a5cfd314"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "256a4057a8db4bb52605181dac0a6d9b62f43b708290a54b0ff2f8dbf5178434",
+      "size": 7067,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/256a4057a8db4bb52605181dac0a6d9b62f43b708290a54b0ff2f8dbf5178434"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9302b1612befd24b46624de0a707428c1caa7e30c586b73c94fbb80d5b6152e9",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/9302b1612befd24b46624de0a707428c1caa7e30c586b73c94fbb80d5b6152e9"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0e05386a6350310f01a739ffff670af67f221c3b0a03ea36939060dbdd891fc0",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/0e05386a6350310f01a739ffff670af67f221c3b0a03ea36939060dbdd891fc0"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a813645dfb4435a80cde4a579ab65c503d7947bbb49947ac09dc8e58e40c4a2",
+      "size": 7683,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/1a813645dfb4435a80cde4a579ab65c503d7947bbb49947ac09dc8e58e40c4a2"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0bf7308b5e87a203462f28f4b10248b0eda5595fe43d21ca8a3a248d265331f1",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/0bf7308b5e87a203462f28f4b10248b0eda5595fe43d21ca8a3a248d265331f1"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/antt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "85615a3d180788b68e17f9746b7b9958426b1a798ea2d421c977277d55c46b57",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/85615a3d180788b68e17f9746b7b9958426b1a798ea2d421c977277d55c46b57"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/antt/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3497a542666b9c3f0db19002f0d60fd961a447f60ce3f72609bcf3faa7a0717",
+      "size": 15793,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/e3497a542666b9c3f0db19002f0d60fd961a447f60ce3f72609bcf3faa7a0717"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "153cc083d001fc511d6b00927d75362d8f65279e4d042e886479dbe669d6b646",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/153cc083d001fc511d6b00927d75362d8f65279e4d042e886479dbe669d6b646"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b8e38dbd2a3a2caf9803a3919685633b48d7573c3e9707f9dc30d31d4e64c64",
+      "size": 15928,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/7b8e38dbd2a3a2caf9803a3919685633b48d7573c3e9707f9dc30d31d4e64c64"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d6d11319ff0870b1647b52f87e27559f96b78164fa51db949a3f788e6492efdb",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/d6d11319ff0870b1647b52f87e27559f96b78164fa51db949a3f788e6492efdb"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/references/errors.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "425f9212805af883106470185b2427399cadc5e4712292e66a0cdad6d3fb4c07",
+      "size": 11836,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/425f9212805af883106470185b2427399cadc5e4712292e66a0cdad6d3fb4c07"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/references/large.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70c941fdf4e133fc3da5006a8d456a9224ec2f6bb538e91febcac2bdaa14da5e",
+      "size": 3397,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/70c941fdf4e133fc3da5006a8d456a9224ec2f6bb538e91febcac2bdaa14da5e"
+    },
+    {
+      "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/references/lemmas.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "387bfb7e45956e582654536cd2f0c953a36b116409b314f52d02308486d0f26e",
+      "size": 12692,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/387bfb7e45956e582654536cd2f0c953a36b116409b314f52d02308486d0f26e"
+    },
+    {
+      "path": "sources/repositories/facebookresearch",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "76882140d57413ad25380e63a35a673f4b53aa0df96f5103cc28def46aeddc1b",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/76882140d57413ad25380e63a35a673f4b53aa0df96f5103cc28def46aeddc1b"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4baa928e820e6ade665d11eee86ef424b2d9ffaff689e2a0b8d7d4ad79f85fdc",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/4baa928e820e6ade665d11eee86ef424b2d9ffaff689e2a0b8d7d4ad79f85fdc"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7d0ed17f961a2480d322cbafe4aa29c790a9e06419517ba871fbc3a8cd556119",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/7d0ed17f961a2480d322cbafe4aa29c790a9e06419517ba871fbc3a8cd556119"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74debc0e57ec2c3506532bf63b4fabfe275a31c971421814fe3fd1732494457a",
+      "size": 11464,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/74debc0e57ec2c3506532bf63b4fabfe275a31c971421814fe3fd1732494457a"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d34712ff2d19fe0e2f7787fb209f3977d73940fce4000005c5b0951e4d360a9",
+      "size": 10244,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/9d34712ff2d19fe0e2f7787fb209f3977d73940fce4000005c5b0951e4d360a9"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/README.source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f711c4446f201fd3a73cc0696a4c2af018ca63e18153df46c3d4cd6eabca4fdb",
+      "size": 892,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/f711c4446f201fd3a73cc0696a4c2af018ca63e18153df46c3d4cd6eabca4fdb"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "22d4639054977698e20fdaace6890e7c3eb59d2e09a4a2fb2ec212b0c29919f8",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/22d4639054977698e20fdaace6890e7c3eb59d2e09a4a2fb2ec212b0c29919f8"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/skills/code-proof",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "219f7dbb8d4e70d6f9a2d7a0177f0e31872458a5d01f11cce54e37ed2e3b6ab7",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/219f7dbb8d4e70d6f9a2d7a0177f0e31872458a5d01f11cce54e37ed2e3b6ab7"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/skills/code-proof/PINS.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6df7c3eb3e0a6bac19c7f00687f46856449c1d1ac559faf3801c63d071aa769d",
+      "size": 1102,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/6df7c3eb3e0a6bac19c7f00687f46856449c1d1ac559faf3801c63d071aa769d"
+    },
+    {
+      "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/skills/code-proof/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36fd005f0593c4a181fb7aab65f227a978697245e9639333c23f806ef7a595fd",
+      "size": 11570,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/36fd005f0593c4a181fb7aab65f227a978697245e9639333c23f806ef7a595fd"
+    },
+    {
+      "path": "sources/repositories/google",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "97ba38763ff98e99dafde76d241ab277847d6c008180154fbced6293169e759b",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/97ba38763ff98e99dafde76d241ab277847d6c008180154fbced6293169e759b"
+    },
+    {
+      "path": "sources/repositories/google/anneal",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9547adcaaa02e99e005989cb9860498dd71517d01c56e997d0ea27efc29eab60",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/9547adcaaa02e99e005989cb9860498dd71517d01c56e997d0ea27efc29eab60"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8cdfbf1874ef55402adf95bf319ff1679381c186cc6613b77c2af528a4147ec7",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/8cdfbf1874ef55402adf95bf319ff1679381c186cc6613b77c2af528a4147ec7"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/LICENSE-MIT",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "858fb991cb4bd55cec5bb84953ff136d2c9c18f282aae1d18b7100aeef79ae48",
+      "size": 1059,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/858fb991cb4bd55cec5bb84953ff136d2c9c18f282aae1d18b7100aeef79ae48"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/PRINCIPLES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "083c7b77f061e90101ba16ba65dd6bebf9cc25af5d92a4e6b5992213db46d0c2",
+      "size": 6229,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/083c7b77f061e90101ba16ba65dd6bebf9cc25af5d92a4e6b5992213db46d0c2"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "730a32fc8bfd2f1e4494399bcf95744727e1265edafea279de731dc256f32296",
+      "size": 12663,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/730a32fc8bfd2f1e4494399bcf95744727e1265edafea279de731dc256f32296"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/README.source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc7bae49d41f7ee6395efce26a02f9fc71e37c8f66f3a08b2d5d3c3d9002b9eb",
+      "size": 1809,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/fc7bae49d41f7ee6395efce26a02f9fc71e37c8f66f3a08b2d5d3c3d9002b9eb"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/THREAT_MODEL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d2e319af4b3b93cc0e275d2cb3e7c2b1abac29b1ac5d3e45ee403d2bf3e8af0",
+      "size": 20296,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/9d2e319af4b3b93cc0e275d2cb3e7c2b1abac29b1ac5d3e45ee403d2bf3e8af0"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "978ff5597c779a13c84065e1edd1150d84a785f2860171100523227890667b06",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/978ff5597c779a13c84065e1edd1150d84a785f2860171100523227890667b06"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/docs/alpha.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "473b3628944371664fe502747f9ec7abf44abedfd30882777c53449820c31ea2",
+      "size": 84896,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/473b3628944371664fe502747f9ec7abf44abedfd30882777c53449820c31ea2"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/trusted",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "de2eee1e2f94055ab7124451a53dedfe408f5350df3f6c4eb2768383f8f12eb8",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/de2eee1e2f94055ab7124451a53dedfe408f5350df3f6c4eb2768383f8f12eb8"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/trusted/cargo-anneal",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "65fcb9fb82e6ddf91fb075c9d56cbd25b5a84aed95dff9ed6feefb33d13b4d1f",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/65fcb9fb82e6ddf91fb075c9d56cbd25b5a84aed95dff9ed6feefb33d13b4d1f"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/trusted/cargo-anneal/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e73e8f999fe8455fbfc8c125cc88cad422ba08c6cbb44fb41e8d43926269b0d6",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/e73e8f999fe8455fbfc8c125cc88cad422ba08c6cbb44fb41e8d43926269b0d6"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/trusted/cargo-anneal/skills/cargo-anneal",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6d7f65b078f42c27368ef48f3e92bb8e27dfadfbc5805e6702d602da1c769a25",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/6d7f65b078f42c27368ef48f3e92bb8e27dfadfbc5805e6702d602da1c769a25"
+    },
+    {
+      "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/trusted/cargo-anneal/skills/cargo-anneal/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed4066aa2f7473ced58ccd710e7e5b8873360dda1beb5084a6c84a3e3433cacd",
+      "size": 19134,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/ed4066aa2f7473ced58ccd710e7e5b8873360dda1beb5084a6c84a3e3433cacd"
+    },
+    {
+      "path": "sources/repositories/osovv",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5145aada22874998b39da03a80f01cafaad003f16f06b057963c8c153de8d33d",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/5145aada22874998b39da03a80f01cafaad003f16f06b057963c8c153de8d33d"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eb14168336f95d9804c91977302c9078e5353114a33a0458b085fdcb86191881",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/eb14168336f95d9804c91977302c9078e5353114a33a0458b085fdcb86191881"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9d25e5c2e1e4dcbcc8a3555ad943192e15a92e3005951bcb21a63f818ee3b142",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/9d25e5c2e1e4dcbcc8a3555ad943192e15a92e3005951bcb21a63f818ee3b142"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ad917fe4086efe4842a64cd6580c2fe1a72958a748208c608156d4500ce5185",
+      "size": 1085,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/8ad917fe4086efe4842a64cd6580c2fe1a72958a748208c608156d4500ce5185"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/README.source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2557d9c388a120abbc54cc4b2d920c48bd7745efa8ce710536fd12d24c484662",
+      "size": 6428,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/2557d9c388a120abbc54cc4b2d920c48bd7745efa8ce710536fd12d24c484662"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dea85380e7b8ce894b534f00dd91aaab9497780e46f345601f9bcade10c96be4",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/dea85380e7b8ce894b534f00dd91aaab9497780e46f345601f9bcade10c96be4"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f7a7d00b0e01e3d0794dfe5aa727e56487516938266d287272306c44e122b5ad",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/f7a7d00b0e01e3d0794dfe5aa727e56487516938266d287272306c44e122b5ad"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-init",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7ce42a2bf7c27e026436b82dfcf6f353a5ce03d05bdd157c631050226009c1d4",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/7ce42a2bf7c27e026436b82dfcf6f353a5ce03d05bdd157c631050226009c1d4"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-init/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6e6a36c22d4ef9bcc0d80b01be9935e209b60256d1aba174e8b85bfeedc8e26d",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/6e6a36c22d4ef9bcc0d80b01be9935e209b60256d1aba174e8b85bfeedc8e26d"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-init/assets/.grace",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b9890d4dd1906e4c1105065a9ecccd01ed2bd617a262ca8a0166afecf29c5cda",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/b9890d4dd1906e4c1105065a9ecccd01ed2bd617a262ca8a0166afecf29c5cda"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-init/assets/.grace/context",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aac53cc9b1582d6404d72c4ffa441ab4b1b9f4aa7c8e75af3d42d4fe9b96b69a",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/aac53cc9b1582d6404d72c4ffa441ab4b1b9f4aa7c8e75af3d42d4fe9b96b69a"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-init/assets/.grace/context/requirements.xml.template",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e58cb800960a0c8f4533174034b403be2f2552ef66feed1536637b6fca974a92",
+      "size": 411,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/e58cb800960a0c8f4533174034b403be2f2552ef66feed1536637b6fca974a92"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-plan",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c1fb0ef6ac248af6003ce26daddfe4295bdbe7835fba212a8f7949064f964458",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/c1fb0ef6ac248af6003ce26daddfe4295bdbe7835fba212a8f7949064f964458"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-plan/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3ea271ec589d2fabf283ff9797d37cf9eb0aff9720ae55683189af2d4dcf388c",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/3ea271ec589d2fabf283ff9797d37cf9eb0aff9720ae55683189af2d4dcf388c"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-plan/references/change-plan-template.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17fdfe4a4f36766af8e85430ac27cc5d2ae233beee3e18e7ad3da69807bc8636",
+      "size": 1411,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/17fdfe4a4f36766af8e85430ac27cc5d2ae233beee3e18e7ad3da69807bc8636"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-refresh",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e58d83227a64a711a27b104ee307ef9e8ab9983e1f80eb09bc8f563a7c9ff5ff",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/e58d83227a64a711a27b104ee307ef9e8ab9983e1f80eb09bc8f563a7c9ff5ff"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-refresh/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1c5acd99f1c216739ea838761e262b611f4ecb33dcf2ba9d1e31256e5e9e78d",
+      "size": 1137,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/b1c5acd99f1c216739ea838761e262b611f4ecb33dcf2ba9d1e31256e5e9e78d"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-spec",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd1f0d21923dce0e3f4b9e09f605abf3cf4a68c64752da091c4f7e2e866bf2f6",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/bd1f0d21923dce0e3f4b9e09f605abf3cf4a68c64752da091c4f7e2e866bf2f6"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-spec/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31454dad65f106eb050f498f084dc95f5887764300634e324752ed5bf3532fba",
+      "size": 2185,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/31454dad65f106eb050f498f084dc95f5887764300634e324752ed5bf3532fba"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-spec/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "02cc0d5b91592cfce9381478771545f69080c932dbaf88794de2578c3f1b7cf7",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/02cc0d5b91592cfce9381478771545f69080c932dbaf88794de2578c3f1b7cf7"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-spec/references/change-spec-template.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f4879c9f20e873fc5ae75eb1a9a5914ee520c6bd94483d21964451d6d06205c",
+      "size": 787,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/5f4879c9f20e873fc5ae75eb1a9a5914ee520c6bd94483d21964451d6d06205c"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6e3b86576f2c68861d172874ea0b8bd87bc67786d4daf34fddb4136f1ee78726",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/6e3b86576f2c68861d172874ea0b8bd87bc67786d4daf34fddb4136f1ee78726"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace-status.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9a39f9dfa446864477cf056b66bcce80bba8993d823b94849a7f2614ad67f2f",
+      "size": 25263,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/a9a39f9dfa446864477cf056b66bcce80bba8993d823b94849a7f2614ad67f2f"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5093ae4bb3b3bca228b1e9dd3d7e826259c078dd68442b0962904aa018490f83",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/5093ae4bb3b3bca228b1e9dd3d7e826259c078dd68442b0962904aa018490f83"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/assertions.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da5b62210b00044084435d4b44af1341dbff141d4154e3af3d352649fb136b36",
+      "size": 22417,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/da5b62210b00044084435d4b44af1341dbff141d4154e3af3d352649fb136b36"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/command-runner.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0e4ef239fa3b16b3817d9d1217cdcc182d8db5de916723004ed3a4f91ba3ea9",
+      "size": 16863,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/f0e4ef239fa3b16b3817d9d1217cdcc182d8db5de916723004ed3a4f91ba3ea9"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/grammar.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "390a84cc697a61dde1dd41a60fbb55fef63d37ad39d8d3f58c52486c6220089b",
+      "size": 27500,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/390a84cc697a61dde1dd41a60fbb55fef63d37ad39d8d3f58c52486c6220089b"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/grammar.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b85e7544f1c91ec14ef7c3afdb2f3e44b1a2c9b34ade4f852c41af5abeb2e30",
+      "size": 39982,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/8b85e7544f1c91ec14ef7c3afdb2f3e44b1a2c9b34ade4f852c41af5abeb2e30"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/projections.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eef08796a44f30a95f21c3c757a903fc7b281de68e25d635bcc7c2265e616173",
+      "size": 19708,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/eef08796a44f30a95f21c3c757a903fc7b281de68e25d635bcc7c2265e616173"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/run-log-store.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0aa9a8be3f156b86693ab9beb2ac5fc0226243314be3212548c65b4acff22e8d",
+      "size": 10188,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/0aa9a8be3f156b86693ab9beb2ac5fc0226243314be3212548c65b4acff22e8d"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/scope.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c06745f6d887994c15e781be1ca2b6492b7bdb999c08b955426779cd8320266",
+      "size": 26768,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/1c06745f6d887994c15e781be1ca2b6492b7bdb999c08b955426779cd8320266"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/types.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5fd89548196a131f991c29d04123982fcb233d1ad8c8b8aa241dbe68f8c8bc6",
+      "size": 3234,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/f5fd89548196a131f991c29d04123982fcb233d1ad8c8b8aa241dbe68f8c8bc6"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/lint",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "38439cd154235cac5318261ec55299b0f8833a3987d77c4de02abfded50d101b",
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/trees/38439cd154235cac5318261ec55299b0f8833a3987d77c4de02abfded50d101b"
+    },
+    {
+      "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/lint/core.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05fc9e6a266bbb70441abe94c25f4c404eabb866711a1b623f6bc466a063beab",
+      "size": 16787,
+      "url": "https://api.github.com/repos/rzemcog/Wishcraft/git/blobs/05fc9e6a266bbb70441abe94c25f4c404eabb866711a1b623f6bc466a063beab"
+    }
+  ],
+  "truncated": false
+}
