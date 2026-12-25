@@ -1,0 +1,17 @@
+{
+  "canonical": 289,
+  "canonicalUnique": 289,
+  "review": 289,
+  "reviewUnique": 289,
+  "missing": [],
+  "extra": [],
+  "orderedMatch": true,
+  "allProvisional": true,
+  "counts": {
+    "ENRICH": 176,
+    "NEW": 104,
+    "CORROBORATE": 8,
+    "CHALLENGE": 1
+  },
+  "scope": "coverage and classification counts only; baseline references and semantic validity not checked"
+}
