@@ -1,0 +1,602 @@
+[
+  {
+    "block": "01-assurance-evidence",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "ASS-01",
+        "reference": "D-006"
+      },
+      {
+        "id": "ASS-01",
+        "reference": "D-015"
+      },
+      {
+        "id": "ASS-02",
+        "reference": "D-015"
+      },
+      {
+        "id": "ASS-03",
+        "reference": "D-015"
+      },
+      {
+        "id": "ASS-03",
+        "reference": "P-002"
+      },
+      {
+        "id": "ASS-04",
+        "reference": "D-014"
+      },
+      {
+        "id": "ASS-04",
+        "reference": "D-006"
+      },
+      {
+        "id": "ASS-05",
+        "reference": "D-015"
+      },
+      {
+        "id": "ASS-06",
+        "reference": "D-013"
+      },
+      {
+        "id": "ASS-06",
+        "reference": "D-015"
+      },
+      {
+        "id": "ASS-07",
+        "reference": "D-015"
+      },
+      {
+        "id": "ASS-08",
+        "reference": "D-004"
+      },
+      {
+        "id": "ASS-09",
+        "reference": "D-006"
+      },
+      {
+        "id": "ASS-10",
+        "reference": "D-005"
+      },
+      {
+        "id": "ASS-10",
+        "reference": "D-013"
+      },
+      {
+        "id": "ASS-11",
+        "reference": "D-005"
+      },
+      {
+        "id": "ASS-11",
+        "reference": "D-006"
+      },
+      {
+        "id": "ASS-12",
+        "reference": "D-015"
+      },
+      {
+        "id": "ASS-12",
+        "reference": "P-002"
+      },
+      {
+        "id": "ASS-13",
+        "reference": "D-005"
+      },
+      {
+        "id": "ASS-14",
+        "reference": "D-004"
+      },
+      {
+        "id": "ASS-15",
+        "reference": "D-014"
+      },
+      {
+        "id": "ASS-15",
+        "reference": "D-004"
+      },
+      {
+        "id": "ASS-16",
+        "reference": "D-004"
+      },
+      {
+        "id": "ASS-16",
+        "reference": "docs/configuration-boundaries.md"
+      },
+      {
+        "id": "ASS-17",
+        "reference": "D-013"
+      },
+      {
+        "id": "ASS-17",
+        "reference": "D-014"
+      },
+      {
+        "id": "ASS-18",
+        "reference": "D-005"
+      },
+      {
+        "id": "ASS-18",
+        "reference": "D-006"
+      },
+      {
+        "id": "EVD-01",
+        "reference": "D-006"
+      },
+      {
+        "id": "EVD-01",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-02",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-03",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-04",
+        "reference": "D-014"
+      },
+      {
+        "id": "EVD-04",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-06",
+        "reference": "D-014"
+      },
+      {
+        "id": "EVD-07",
+        "reference": "D-005"
+      },
+      {
+        "id": "EVD-07",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-08",
+        "reference": "D-015"
+      }
+    ]
+  },
+  {
+    "block": "02-evidence-provenance",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "EVD-09",
+        "reference": "D-005"
+      },
+      {
+        "id": "EVD-10",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-11",
+        "reference": "D-013"
+      },
+      {
+        "id": "EVD-11",
+        "reference": "D-014"
+      },
+      {
+        "id": "EVD-12",
+        "reference": "D-006"
+      },
+      {
+        "id": "EVD-12",
+        "reference": "D-010"
+      },
+      {
+        "id": "EVD-13",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-14",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-15",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-16",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-17",
+        "reference": "D-006"
+      },
+      {
+        "id": "EVD-17",
+        "reference": "D-015"
+      },
+      {
+        "id": "EVD-18",
+        "reference": "D-004"
+      },
+      {
+        "id": "EVD-18",
+        "reference": "D-006"
+      },
+      {
+        "id": "EVD-19",
+        "reference": "D-014"
+      },
+      {
+        "id": "PRO-01",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-02",
+        "reference": "D-004"
+      },
+      {
+        "id": "PRO-02",
+        "reference": "P-002"
+      },
+      {
+        "id": "PRO-03",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-03",
+        "reference": "D-013"
+      },
+      {
+        "id": "PRO-04",
+        "reference": "D-004"
+      },
+      {
+        "id": "PRO-04",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-05",
+        "reference": "D-006"
+      },
+      {
+        "id": "PRO-06",
+        "reference": "D-004"
+      },
+      {
+        "id": "PRO-06",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-07",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-08",
+        "reference": "D-004"
+      },
+      {
+        "id": "PRO-09",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-11",
+        "reference": "D-005"
+      },
+      {
+        "id": "PRO-12",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-13",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-14",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-15",
+        "reference": "D-015"
+      }
+    ]
+  },
+  {
+    "block": "03-provenance-intent-verification",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "PRO-16",
+        "reference": "D-004"
+      },
+      {
+        "id": "PRO-16",
+        "reference": "D-015"
+      },
+      {
+        "id": "PRO-17",
+        "reference": "D-004"
+      },
+      {
+        "id": "PRO-18",
+        "reference": "D-015"
+      },
+      {
+        "id": "INT-01",
+        "reference": "D-010"
+      },
+      {
+        "id": "INT-02",
+        "reference": "D-012"
+      },
+      {
+        "id": "INT-03",
+        "reference": "D-012"
+      },
+      {
+        "id": "INT-03",
+        "reference": "D-013"
+      },
+      {
+        "id": "INT-04",
+        "reference": "D-012"
+      },
+      {
+        "id": "INT-05",
+        "reference": "D-014"
+      },
+      {
+        "id": "INT-06",
+        "reference": "D-012"
+      },
+      {
+        "id": "INT-07",
+        "reference": "D-005"
+      },
+      {
+        "id": "INT-08",
+        "reference": "D-010"
+      },
+      {
+        "id": "INT-09",
+        "reference": "D-012"
+      },
+      {
+        "id": "INT-10",
+        "reference": "D-012"
+      },
+      {
+        "id": "INT-11",
+        "reference": "D-004"
+      },
+      {
+        "id": "INT-11",
+        "reference": "D-012"
+      },
+      {
+        "id": "INT-12",
+        "reference": "D-006"
+      },
+      {
+        "id": "INT-12",
+        "reference": "D-010"
+      },
+      {
+        "id": "INT-13",
+        "reference": "D-006"
+      },
+      {
+        "id": "INT-13",
+        "reference": "D-013"
+      },
+      {
+        "id": "INT-14",
+        "reference": "D-013"
+      },
+      {
+        "id": "INT-15",
+        "reference": "D-006"
+      },
+      {
+        "id": "INT-16",
+        "reference": "D-005"
+      },
+      {
+        "id": "INT-16",
+        "reference": "D-014"
+      },
+      {
+        "id": "INT-17",
+        "reference": "D-010"
+      },
+      {
+        "id": "INT-17",
+        "reference": "D-012"
+      },
+      {
+        "id": "VER-01a",
+        "reference": "D-004"
+      },
+      {
+        "id": "VER-01a",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-01b",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-02",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-02",
+        "reference": "D-014"
+      },
+      {
+        "id": "VER-03",
+        "reference": "D-003"
+      },
+      {
+        "id": "VER-03",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-05",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-05",
+        "reference": "D-015"
+      }
+    ]
+  },
+  {
+    "block": "04-verification-normative",
+    "rows": 25,
+    "unresolved": [
+      {
+        "id": "VER-06",
+        "reference": "D-003"
+      },
+      {
+        "id": "VER-06",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-07",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-07",
+        "reference": "D-014"
+      },
+      {
+        "id": "VER-08",
+        "reference": "D-004"
+      },
+      {
+        "id": "VER-11",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-11",
+        "reference": "D-007"
+      },
+      {
+        "id": "VER-12",
+        "reference": "D-006"
+      },
+      {
+        "id": "VER-12",
+        "reference": "D-007"
+      },
+      {
+        "id": "VER-13",
+        "reference": "D-004"
+      },
+      {
+        "id": "VER-14",
+        "reference": "D-004"
+      },
+      {
+        "id": "VER-15",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-15",
+        "reference": "D-006"
+      },
+      {
+        "id": "VER-16",
+        "reference": "D-004"
+      },
+      {
+        "id": "VER-16",
+        "reference": "D-005"
+      },
+      {
+        "id": "VER-17",
+        "reference": "D-012"
+      },
+      {
+        "id": "VER-17",
+        "reference": "D-014"
+      },
+      {
+        "id": "VER-18",
+        "reference": "D-005"
+      },
+      {
+        "id": "NOR-01",
+        "reference": "D-010"
+      },
+      {
+        "id": "NOR-01",
+        "reference": "D-012"
+      },
+      {
+        "id": "NOR-02",
+        "reference": "D-006"
+      },
+      {
+        "id": "NOR-02",
+        "reference": "D-010"
+      },
+      {
+        "id": "NOR-03",
+        "reference": "D-005"
+      },
+      {
+        "id": "NOR-03",
+        "reference": "D-010"
+      },
+      {
+        "id": "NOR-04a",
+        "reference": "D-009"
+      },
+      {
+        "id": "NOR-04b",
+        "reference": "D-012"
+      },
+      {
+        "id": "NOR-04c",
+        "reference": "D-010"
+      },
+      {
+        "id": "NOR-04d",
+        "reference": "D-010"
+      },
+      {
+        "id": "NOR-04e",
+        "reference": "D-009"
+      },
+      {
+        "id": "NOR-05",
+        "reference": "D-006"
+      },
+      {
+        "id": "NOR-05",
+        "reference": "D-010"
+      },
+      {
+        "id": "NOR-06",
+        "reference": "D-005"
+      },
+      {
+        "id": "NOR-06",
+        "reference": "D-009"
+      },
+      {
+        "id": "NOR-08",
+        "reference": "D-001"
+      },
+      {
+        "id": "NOR-08",
+        "reference": "D-005"
+      },
+      {
+        "id": "NOR-09",
+        "reference": "D-009"
+      }
+    ]
+  }
+]
