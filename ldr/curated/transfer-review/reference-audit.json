@@ -1,0 +1,88 @@
+{
+  "rows": 289,
+  "decisionBlob": "f110f1abd0f0bba8646c2f53dfcffb949292402a34cf8efdb64edf69dc0759f3",
+  "baselineTree": "e687aeeb8f895288f9d65f09c40a7b07cfcdea5cb26a11b2d1923ac30fdf6082",
+  "decisionBlobMatchesInventory": true,
+  "references": [
+    {
+      "reference": "D-006",
+      "found": true,
+      "heading": "## D-006. Приёмка, достаточность усилий и полномочия"
+    },
+    {
+      "reference": "D-015",
+      "found": true,
+      "heading": "## D-015. Методология как основа эволюционирующей инженерной экосистемы"
+    },
+    {
+      "reference": "P-002",
+      "found": false
+    },
+    {
+      "reference": "D-014",
+      "found": true,
+      "heading": "## D-014. Метод исследования: код и первоисточники вместо поведенческих прогонов агентов"
+    },
+    {
+      "reference": "D-013",
+      "found": true,
+      "heading": "## D-013. Двунаправленная эволюция требований и исследования решений"
+    },
+    {
+      "reference": "D-004",
+      "found": true,
+      "heading": "## D-004. Смысл независимой проверки"
+    },
+    {
+      "reference": "D-005",
+      "found": true,
+      "heading": "## D-005. Уровень формализации по умолчанию"
+    },
+    {
+      "reference": "docs/configuration-boundaries.md",
+      "found": true
+    },
+    {
+      "reference": "D-010",
+      "found": true,
+      "heading": "## D-010. Разделение изменения требований и архитектурных решений"
+    },
+    {
+      "reference": "D-012",
+      "found": true,
+      "heading": "## D-012. Проактивный анализ пробелов требований"
+    },
+    {
+      "reference": "D-003",
+      "found": true,
+      "heading": "## D-003. Общая модель доказательности"
+    },
+    {
+      "reference": "D-007",
+      "found": true,
+      "heading": "## D-007. Конфигурируемое управление усилиями и бюджетами"
+    },
+    {
+      "reference": "D-009",
+      "found": true,
+      "heading": "## D-009. Разграничение инвариантов и настраиваемых политик"
+    },
+    {
+      "reference": "D-001",
+      "found": true,
+      "heading": "## D-001. Название и архитектурная независимость"
+    },
+    {
+      "reference": "D-008",
+      "found": true,
+      "heading": "## D-008. Сохранение первоначального намерения и прослеживаемость"
+    }
+  ],
+  "missing": [
+    {
+      "reference": "P-002",
+      "found": false
+    }
+  ],
+  "scope": "identifier existence only; semantic relevance not verified"
+}
