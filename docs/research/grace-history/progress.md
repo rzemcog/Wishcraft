@@ -8,7 +8,10 @@ Scope: ascending ID, extract transferable concepts and historical changes, disti
 ## Progress
 
 - Text/caption screening: IDs 1–100, 79 records, 21 absent IDs.
-- Next ID: 101.
+- Text/caption screening: IDs 101–200, 78 records, 22 absent IDs.
+- Cumulative: IDs 1–200, 157 records, 43 absent IDs, 11 candidates.
+- Next ID: 201.
+- [Batch 002](batch-002.md): six new candidates and two additional provenance links.
 - [Batch 001](batch-001.md): five candidate concepts and historical leads.
 - Full media coverage not established; media-only records and linked works remain unreviewed.
 - Previous web access blocker resolved by supplied archive.
