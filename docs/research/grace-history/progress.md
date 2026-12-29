@@ -12,7 +12,10 @@ Scope: ascending ID, extract transferable concepts and historical changes, disti
 - Cumulative: IDs 1–200, 157 records, 43 absent IDs, 11 candidates.
 - Text/caption screening: IDs 201–300, 95 records, 5 absent IDs.
 - Cumulative: IDs 1–300, 252 records, 48 absent IDs, 19 candidates.
-- Next ID: 301.
+- Text/caption screening: IDs 301–400, 98 records, 2 absent IDs.
+- Cumulative: IDs 1–400, 350 records, 50 absent IDs, 23 candidates.
+- Next ID: 401.
+- [Batch 004](batch-004.md): four candidates and additional provenance.
 - [Batch 003](batch-003.md): eight candidates and follow-up leads.
 - [Batch 002](batch-002.md): six new candidates and two additional provenance links.
 - [Batch 001](batch-001.md): five candidate concepts and historical leads.
