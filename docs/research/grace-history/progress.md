@@ -1,13 +1,15 @@
 # GRACE: chronological channel research
 
 Source: https://t.me/s/turboproject
+Archive: ChatExport_2026-12-25.zip / result.json. 5676 records, IDs 1–5923, 2020-11-25 to 2026-12-25.
 
-Scope: all accessible posts, ascending message ID from 1. Extract relevant atomic concepts, dated methodological changes, explicit links and inferred relationships separately. Preserve source URLs and distinguish inaccessible posts from reviewed irrelevant posts. Do not treat search samples as coverage.
+Scope: ascending ID, extract transferable concepts and historical changes, distinguish observations from inferred links. Review relevant media and external works separately when text is insufficient.
 
 ## Progress
 
-- Last fully reviewed ID: none.
-- Next ID: 1.
-- Attempted range: 1–20; archive request https://t.me/s/turboproject?before=21 inaccessible via web tool. Individual ID 1 also inaccessible. No posts reviewed in this range.
-- Prior search samples around IDs 2568–5910 are provisional findings, not chronological coverage.
-- Resume with earliest unreviewed ID using accessible archive or Telegram JSON export.
+- Text/caption screening: IDs 1–100, 79 records, 21 absent IDs.
+- Next ID: 101.
+- [Batch 001](batch-001.md): five candidate concepts and historical leads.
+- Full media coverage not established; media-only records and linked works remain unreviewed.
+- Previous web access blocker resolved by supplied archive.
+- Prior search samples around IDs 2568–5910 remain provisional, not sequential coverage.
