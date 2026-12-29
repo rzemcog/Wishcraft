@@ -17,7 +17,8 @@ Scope: ascending ID, extract transferable concepts and historical changes, disti
 - Text/caption screening: IDs 401–500, 100 records, 0 absent IDs.
 - Cumulative: IDs 1–500, 450 records, 50 absent IDs, 31 candidates.
 - Legacy text screening next ID: 501 (paused).
-- Historical reconstruction v2 next ID: 201; text/caption re-screening IDs 1–200 (157 records); media/external review pending.
+- Historical reconstruction v2 next ID: 301; text/caption re-screening IDs 1–300 (252 records); media/external review pending.
+- [Historical 003](historical-003.md): product/project debate, Google management alternatives and sector-specific methodology; no established causal lineage.
 - [Historical 002](historical-002.md): human flow series and recurring project-management themes; no established causal lineage.
 - [Historical 001](historical-001.md): contemporary baseline and provenance correction; no established lineage.
 - Batches 001–005 and 31 candidates retained as provisional transfer hypotheses, not historical lineage evidence.
