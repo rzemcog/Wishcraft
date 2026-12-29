@@ -16,7 +16,10 @@ Scope: ascending ID, extract transferable concepts and historical changes, disti
 - Cumulative: IDs 1–400, 350 records, 50 absent IDs, 23 candidates.
 - Text/caption screening: IDs 401–500, 100 records, 0 absent IDs.
 - Cumulative: IDs 1–500, 450 records, 50 absent IDs, 31 candidates.
-- Next ID: 501.
+- Legacy text screening next ID: 501 (paused).
+- Historical reconstruction v2 next ID: 1; validated coverage: none.
+- Batches 001–005 and 31 candidates retained as provisional transfer hypotheses, not historical lineage evidence.
+- [Corrected protocol v2](protocol.md): re-review IDs 1–500 before continuing.
 - [Batch 005](batch-005.md): eight candidates and historical leads.
 - [Batch 004](batch-004.md): four candidates and additional provenance.
 - [Batch 003](batch-003.md): eight candidates and follow-up leads.
