@@ -17,9 +17,10 @@ Scope: ascending ID, extract transferable concepts and historical changes, disti
 - Text/caption screening: IDs 401–500, 100 records, 0 absent IDs.
 - Cumulative: IDs 1–500, 450 records, 50 absent IDs, 31 candidates.
 - Legacy v1 screening ended at ID 500; superseded by v2 for subsequent screening.
-- Historical reconstruction v2 next ID: 701; text/caption screening IDs 1–700 (630 records); media/external review pending.
+- Historical reconstruction v2 next ID: 801; text/caption screening IDs 1–800 (729 records); images screened IDs 701–800 (55 available, 3 unavailable); earlier images pending.
+- [Historical 008](historical-008.md): artifacts, resource leveling, stage diagnostics, structured compression; GH-036–039 provisional.
 - [Historical 007](historical-007.md): explicit author development link 646→662 and LATS connection 671; four provisional transfer candidates GH-032–035.
-- Cumulative provisional candidates: 35 (31 legacy, 4 v2); missing IDs: 70. Priority video follow-up: 646/662, 671, 672.
+- Cumulative provisional candidates: 39 (31 legacy, 8 v2); missing IDs: 71. Videos excluded from mandatory review by user decision; 646/662, 671, 672 remain unreviewed. Continue posts and available images; earlier image backlog tracked separately.
 - [Historical 006](historical-006.md): direct author account of bot curation and promotional experiments; recurring methodology debates.
 - [Historical 005](historical-005.md): implementation experience, requirements/documentation, tool integration and energy investment; no established causal lineage.
 - Legacy text re-screening complete; continue sequentially under v2.
