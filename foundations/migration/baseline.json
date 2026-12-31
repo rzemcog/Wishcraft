@@ -1,0 +1,1262 @@
+{
+  "status": "inventory_only_not_semantic_coverage",
+  "repositories": [
+    {
+      "repository": "rzemcog/Wishcraft",
+      "revision": "92fa6afb4b46597c85300019732d73b1813490488342c53ba948018110089de3",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "oid": "b25f8f1da473b01a73c5e230bc69cd46e106badc134993c410746986d277f9dd",
+          "bytes": 8579,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "LICENSE",
+          "oid": "3a00bf2566948ca3b501af5a0f0aed48dcd9c53f42f73a84976db3eb753ec219",
+          "bytes": 1060,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "README.md",
+          "oid": "6b14a6033df5057f105812a4c2ff212a1a4254e3a75775881fc784dd372da54c",
+          "bytes": 15007,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/configuration-boundaries.md",
+          "oid": "90cbc548176b34be2ca0a36fc253c47d6a23503de06496fc7fa49c95cdd533c1",
+          "bytes": 16661,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/decisions.md",
+          "oid": "f110f1abd0f0bba8646c2f53dfcffb949292402a34cf8efdb64edf69dc0759f3",
+          "bytes": 66667,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/glossary.json",
+          "oid": "cfe488d28561cfe8b84765e61f57e53f64a136fbc93bee2a50e7a63fbff84a62",
+          "bytes": 3402,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/our-composition.md",
+          "oid": "513cd5e4863b9fb93e129a0bd027e15715dd40619df2f50f12ec09cb7077c909",
+          "bytes": 20572,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/project-state.json",
+          "oid": "1ca77792fb516c40758b95883d93207666b54ed48c000bc6fafb872267106fd9",
+          "bytes": 91463,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/project-state.md",
+          "oid": "36287ecd741c387522ba3cc3c56912b97b17842a674c98fe4663c76208df4c22",
+          "bytes": 96339,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-03-efe-evolution-and-research-traceability-draft.md",
+          "oid": "77447c5867f5219b33ec6833b88b3a8aa22741e8966af05029d138a70c43558a",
+          "bytes": 22688,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-11-concept-crosswalk.json",
+          "oid": "9463c844ef2519e6b4acc0b6e2471768e00ddb47512b9628235f88670b497db9",
+          "bytes": 110831,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-11-cross-context-candidates.json",
+          "oid": "5882ebf9b031aac4e87d4e8bc195b027fcad1bd798427357ec0fd63edf911dc6",
+          "bytes": 39541,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-11-evidence-preserving-memory.json",
+          "oid": "3577c77d1be03958bd563ef5db82c93452997dc6c7fca3aa3e7fd34e059c238f",
+          "bytes": 13731,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-11-evidence-preserving-memory.md",
+          "oid": "77c95d3128558357818041762746d0041e41feea0649f3209fa40d0c65d781dd",
+          "bytes": 12778,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-11-intent-reconciliation.json",
+          "oid": "44f29452d078f25736e20d925bfc6b573aa9f9580a1d06d75d24f436ba79377e",
+          "bytes": 34649,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-11-structured-knowledge-and-policy-verification-draft.md",
+          "oid": "cfe9751d80df10a1e9fb6fd334c6a649886b3cf4f12e8e120a5dca570fe5f19a",
+          "bytes": 14127,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-12-contextual-autonomy.json",
+          "oid": "362d9b51f3c38eb456d1292d85e26d53827220f0161b9187656d8600f4560f7a",
+          "bytes": 27350,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-14-anneal.json",
+          "oid": "557c8184e2cced8ea1ae0d7a4de260cb86b2884f0c37c7628e724d15accf668d",
+          "bytes": 11733,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-14-anneal.md",
+          "oid": "f20a6ab7503a9fb0552188316a98a322899fda63f655f56a2921b95905a65fa5",
+          "bytes": 7978,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-14-sgr-agent-evaluation.json",
+          "oid": "e43e4d6e8573e26405be6b29b84a9ff4f13be2b42df424d2d57d60f1d84666d5",
+          "bytes": 11051,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-14-sgr-agent-evaluation.md",
+          "oid": "ce7c1af3269e36591a2a5f183fb763b45d39d74a5ae5ece3cae4cf333b3a1817",
+          "bytes": 10746,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-19-rattle.json",
+          "oid": "37a0d55ff78eb9b188e79ff726fc4a6af9f636559a6b4d50a09b75dc8dc51495",
+          "bytes": 73929,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-19-rattle.md",
+          "oid": "7e7c9ef01b760234c78da5cc95bb080678215749214c540d73ac08a9af3ab1de",
+          "bytes": 26652,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-20-code-proof.json",
+          "oid": "0f882baef66e76a66d5fc9312289bfd2a1820b235b739c52dcc598c439206a46",
+          "bytes": 9441,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-20-code-proof.md",
+          "oid": "c44d448c22cc8051f9a76b8df54ead628c85ca73fa0f96c84f71b2baa681ef6b",
+          "bytes": 6806,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-20-efer-visual-first-ui-research.md",
+          "oid": "7c5a67063d7f5fda2e4e429ddfa20f63b5c9421151a757048727e3a7e3c47a2f",
+          "bytes": 29692,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-20-methodology-purpose-and-principles-draft.md",
+          "oid": "06bf6d1fbf65344afae1d0b5939b895a5e9082b8d107ecdc49b4571029510e46",
+          "bytes": 8307,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-25-grace-agent-planning.jsonl",
+          "oid": "5d3c74da7247cd8786fd31c5f21328d0aeff353e84c5389dea150bf11d27926e",
+          "bytes": 5757,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/2026-12-25-grace-agent-planning.md",
+          "oid": "b5acfcc7a36ea2029aff5477a4a39f7a1683b94784d5e5fca00bf956e7c2b6a0",
+          "bytes": 6496,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/architecture/2026-11-22-architect-first.md",
+          "oid": "381e3b6fec75bae512e11ca8ac0dc636b937932baaeb6decfb8925f6663c4130",
+          "bytes": 21417,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/batch-001.md",
+          "oid": "57702f406a4082f653f98424f9fece0100c0badbed91d4702099303fb7c7e281",
+          "bytes": 2307,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/batch-002.md",
+          "oid": "e16df8f7188707b00cd66f614df80373a00f42a0ff0eecae25e160c471f8c688",
+          "bytes": 2192,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/batch-003.md",
+          "oid": "3a310c2b2203b780e05bd92dc1692fafef5d00458ee77083551cce2b14e2031a",
+          "bytes": 2510,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/batch-004.md",
+          "oid": "f222cd0c21007217013a7d3c385bf311629e19123eedfdf4c87e31492310b98b",
+          "bytes": 2250,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/batch-005.md",
+          "oid": "ace010641fe4f2eacbbac6220c298c39362f589eac8299ff654a5db128905254",
+          "bytes": 2632,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-001.md",
+          "oid": "cd25a96c374ea9e62754253dd6053beaab66917002980f7d2cfd6e0e2f3350eb",
+          "bytes": 2902,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-002.md",
+          "oid": "033f602bffc1dbefc016e80ce531d639c66475dd561ed00019a27f39ddd8ae80",
+          "bytes": 2868,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-003.md",
+          "oid": "cb59d85215ef8079f6912a8e28f7fbad8eec82c8147d7fe4ef7d4ce0a0fe6746",
+          "bytes": 2709,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-004.md",
+          "oid": "2643793f6450facb0e5aba7441e32d7fddba7145db4a62518d008ca0ad1b39e6",
+          "bytes": 2696,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-005.md",
+          "oid": "a383ec7ee65891b53a4fb4dcaea6dca6306f4326ba15938fa587d8e96754f1e4",
+          "bytes": 3227,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-006.md",
+          "oid": "646005f9771ad82888d3200bc518551cfd83029399918ff56ceb1cd60c314b6c",
+          "bytes": 3344,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-007.md",
+          "oid": "0a0f5658b9ad817c922393aa4b3ccbf4355b9cb86bc287e8b688d21b74a09f33",
+          "bytes": 3936,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-008.md",
+          "oid": "a9b081736f814b930d05f144a7d4046b4214eb45151c6da85857f833db248831",
+          "bytes": 4500,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/historical-009.md",
+          "oid": "ca08bb848905352bd8948ac85bdcce6b74da921133c01f0470ab8ff1872b283b",
+          "bytes": 3752,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/progress.md",
+          "oid": "aa82c928ce43d11828d55b062fa8d9ebea4e31e7778a65a72b1cd54e791e9be2",
+          "bytes": 3661,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/grace-history/protocol.md",
+          "oid": "367b6d7e6dd69aa6d9f9e0dee1333dabdc4d778787e56741b9fca03f979a8888",
+          "bytes": 2157,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/ideation/2026-11-22-idea-generator-2.md",
+          "oid": "235465790adbfcdcce17a2336e3e21962c1ba832554980d2fad46049234d12f6",
+          "bytes": 11418,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-11-12-comparison.md",
+          "oid": "0809b2029a82ab769c4a2ccd8613b0b0db53a372ab40d3789f3f18487fc94609",
+          "bytes": 19288,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-11-12-grace-requirements.md",
+          "oid": "f20d9b9d1a64fcad41be8f80f2f7e11b3e773a86ad4f2a81769718104ad63c18",
+          "bytes": 9976,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-11-12-research-methodology.md",
+          "oid": "628460eac993491b6c1dc78e1e5968968f62dccbecab94af42789559c9c9c6cb",
+          "bytes": 5761,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-11-22-findings-and-proposals.md",
+          "oid": "595b24fa6725d7fb07f9bab93a7787e8aa4aba80ab1a81c035c579d640af2bdb",
+          "bytes": 6257,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-11-22-grace-source-audit.md",
+          "oid": "53e7093843727a3781fa34012a2320f90b25ef2f523c833f5513a798e182b804",
+          "bytes": 16190,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-11-22-openspec-source-first-pass.md",
+          "oid": "3b53a820014a59238fd1310e10154f57f958b8a8592df4d0eaa7474fa5a0b79b",
+          "bytes": 10171,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-01-grace-author-search-followup.md",
+          "oid": "5557d21c13e7314fb8ab380ed945dbeaf0a1eb9179c30a9627d468b63fb5ddf3",
+          "bytes": 5180,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-01-grace-provenance.md",
+          "oid": "c6f7174a0ca926a72133d881543b5ad5aaa100bfd183aedea9ed375ac7ce0bbb",
+          "bytes": 4683,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-01-vector-grace-registry-first-pass.md",
+          "oid": "508de7d6c8237ab0d356c3250a30966375baec62c318459f457b18111c925cf3",
+          "bytes": 9560,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-02-efer-logical-model.md",
+          "oid": "867fefd213ea9355a9ab1b54c8b7a2458503cc633a3746582e866383c865daf3",
+          "bytes": 8714,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-05-efer-regression-audit-triage.md",
+          "oid": "e00cf6936458d7b361c25c9865c3b7085d7357c9e4a41b461f74f8043cb2ce41",
+          "bytes": 12671,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-05-efer-regression-audit.md",
+          "oid": "fd99aa698b38ed5d3f982dacf78915cf8bb64b20ec15297a5f5e38c5cdc5e26a",
+          "bytes": 41229,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-07-scope-ui-contract-and-self-intents.md",
+          "oid": "f96578920dc494246bfd32f85b63819410baa2edd35077606943374812df3d72",
+          "bytes": 18374,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-11-consolidation-parity-gate.md",
+          "oid": "8758cb5091c355db1f29c56b2b5ad3bda89c93a7cfc5d837aa2e541b39a54bca",
+          "bytes": 7540,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-11-grace-7-original.atoms.json",
+          "oid": "0d3878865dcfacd02881d95ca3a40bea3ae7221b6c5861adab7095de00fee383",
+          "bytes": 71528,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-11-grace-7-original.md",
+          "oid": "b262519f5e0e8ea50fd9f16c8f419016f126dc966b25f3621e52492cf23e250d",
+          "bytes": 48144,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-12-grace-evolution.json",
+          "oid": "6f9adc68600f95e781fc58efda6985ff06802f5aec5a7d780571ae005a9fd9bc",
+          "bytes": 18453,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-12-grace-evolution.md",
+          "oid": "a2fe457edef61afff29fc2217642e318d65a41aa31042740abf9d8f5d36f2abe",
+          "bytes": 12571,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-13-specfirst-intent-prototyping.json",
+          "oid": "47c8f5810269978d40d303416700208ffd1a4ffa231723aaa569556e21191ad2",
+          "bytes": 13154,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/2026-12-13-specfirst-intent-prototyping.md",
+          "oid": "98f38f4a03e33045c64f7dc2d326b5e1a3895dc9ee2925c1aa355c1153403443",
+          "bytes": 10365,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/README.md",
+          "oid": "8ae766cfe9bca41f38631e461eefaa81b5bb5b05cf713c34e57d38865852b7d7",
+          "bytes": 8333,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/requirements-management/experiments-plan.md",
+          "oid": "b40bdc3d7c0e058b34993f1a696b099584d52c3ff8189f49a13486ee1762dfb0",
+          "bytes": 8579,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/research-atom-catalog.schema.json",
+          "oid": "6ab4dbd587119386c86f80dedc6e5770eba421260e047dc1a2c6a646b70ba62b",
+          "bytes": 7383,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/research/ui-ux/2026-12-03-efer-ui-ux.md",
+          "oid": "d15728e079de3e51072810ad6bc9e747ec787d8fbcbf327456ca18279242219e",
+          "bytes": 16970,
+          "group": "research",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/reuse-candidates.md",
+          "oid": "93ae685db2562082f77ff3418884807431b418d34e78a6f563ee01944ad972dd",
+          "bytes": 16315,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "docs/universal-options.md",
+          "oid": "6a4224b6b1d775d46dd8aa114a7701b8125840afb334a3e6a8837cce5fdedcbc",
+          "bytes": 6706,
+          "group": "project_document",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/.dockerignore",
+          "oid": "ee206f13bcaf1e348485ff8a49e60416d03865c46b3b7c499cb1b14b8ba5a51e",
+          "bytes": 78,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/.gitattributes",
+          "oid": "57eefdfaae834035288ffa0de60b9aa022517a068c81fce8ae970a03045a7664",
+          "bytes": 17,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/.gitignore",
+          "oid": "d8ec3f0c836903f48e14af6b182599a1f04b492de13f58baedcc5625f401b8bb",
+          "bytes": 88,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/Dockerfile",
+          "oid": "4c4c863e877f6055b6a8d4af5c96dd0bb8f456fe491ca731f9a57f3fcd2320cd",
+          "bytes": 453,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/README.md",
+          "oid": "c8c4598f1158fc9a2b89ac736eb7a322b6f0dc76d1c4d88954e2455b12acecb9",
+          "bytes": 8489,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/app.py",
+          "oid": "f7cc51b220ea40f98c08433dc5cbb5dab298d75fc0159a9e789cf21cf269ff39",
+          "bytes": 95518,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/compose.yaml",
+          "oid": "005a82752419bd1235ea8a0e3e4e570e769ac44621a47e36f30024105af743a8",
+          "bytes": 1199,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ears_validator.py",
+          "oid": "faf9608e21c3396e1b2a1974e979d4774fbc167f343a695566af34497dedff42",
+          "bytes": 28078,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/init-db.sh",
+          "oid": "c03a7b396f5a7f230feb50c6bb477c7571abac1b87ec2b3d6f8803cbb43d6416",
+          "bytes": 299,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/mcp/requirements.txt",
+          "oid": "2e0e36e8df51fd04626aa39bfa8d4273d2586b1a8c7cc8851f51d86d1d9c77f7",
+          "bytes": 26,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/mcp/server.py",
+          "oid": "ca62cf224b30649732390a9f308b0d5ec5501859f671472e4eeda1dd63c53163",
+          "bytes": 7496,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/mcp/test_integration.py",
+          "oid": "130780debe49144a0b93f93080556c19fb742efb4a0192a83fe29ae5468551d0",
+          "bytes": 8077,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/migrations/001_add_decision_and_task_kinds.sql",
+          "oid": "b623fcf80d96fedbd2599e409ca058c65691d9acc52b4db5193e8616ea367cd4",
+          "bytes": 818,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/migrations/002_authority_subjects_mandates_attestations.sql",
+          "oid": "a1536c0bd6ff28a0d1da2f321bdcbd47da33f9504b25d9528b1cd3de9b0a413f",
+          "bytes": 8747,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/migrations/003_owner_password_auth.sql",
+          "oid": "bfeb1390961eb9d8af66a12e1623b59b247baf6bc8756ccae73d46fc6c39a666",
+          "bytes": 1276,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/migrations/004_tasks_provenance_policies_obligations.sql",
+          "oid": "1425ba795418a0acf1793d888bf663b894b88f8b0760d4fa09be6c817a832300",
+          "bytes": 4187,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/migrations/005_trace_impact_withdraw_ideas.sql",
+          "oid": "ee6e41b8b03b0eedd1a1a466256326de4648878917c2f6fa3798d1f5f6399efb",
+          "bytes": 2964,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/requirements.txt",
+          "oid": "9157eec44815cc06ec1a13710955fa573ed0510a05943846b6c4f50c2793dfa0",
+          "bytes": 59,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/schema.sql",
+          "oid": "d1658f9ca7d63a1e4abdd4d98958e1e075c90f8c7ae2b86026f48ddb3972fcce",
+          "bytes": 13252,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/tests/integration.py",
+          "oid": "aacfbf2d7a51802e0b795a1d49af807c449097ea076a726859899a5babc1558d",
+          "bytes": 54108,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/DESIGN.md",
+          "oid": "05dcc8e1730c0d1b5b70d4ce51118e50c67c80aed9fedea9acada64f3f8f8c39",
+          "bytes": 1265,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/components.json",
+          "oid": "02e3dd18636a526238bd2e854fee7cd75b56888dcaf4a4b0ead4240bf5a22e35",
+          "bytes": 515,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/index.html",
+          "oid": "06fd49ac4f3fcae3b8dd5b7bd4913b7c3ffe82bb77b4bb8a78bffa38b7466b0b",
+          "bytes": 256,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/package-lock.json",
+          "oid": "39311067222dc371bb4ef776f2a5c1dc702adbaa697507fb9f91079ca53fb22f",
+          "bytes": 169993,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/package.json",
+          "oid": "343db4959acbf559300723874ccdf057da9abbe75d058f7e371be2964a5d490c",
+          "bytes": 668,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/DiffText.tsx",
+          "oid": "8ef10c16a935f46aa63cc0f859f03e327b498301f004c6ab8fe55f7c7b4b6bcf",
+          "bytes": 5890,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/StructuredFields.tsx",
+          "oid": "243b8d01cc20cd3c83c467ea2335cbd08ce4bcb66e336f5bd2ae7ae888c13266",
+          "bytes": 5418,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/components/EntityGraph.tsx",
+          "oid": "166171df67c003c78fe5ac193655b89dc1c0914fe767f64349935001a687c47f",
+          "bytes": 23647,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/components/OverviewVisuals.tsx",
+          "oid": "d54d546f822eaf1c6ab51c6f8f9a1715b92a44d2502300f84f2f9939d8d00c68",
+          "bytes": 23297,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/components/QuickSearch.tsx",
+          "oid": "b85036170658880a39ffa69f8ce18d7e364adfe956e169a00478a84917913c23",
+          "bytes": 24973,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/components/TechnicalInspector.tsx",
+          "oid": "24048178755f6129a81f798b31c718871dd2ce80c4aff413012b24379b3f7b0f",
+          "bytes": 11149,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/components/ui/input.tsx",
+          "oid": "39249beacc6ce8e84dabf195727ce5ff791f6dcfe41e55a5208f38f0549ee4c4",
+          "bytes": 1030,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/index.css",
+          "oid": "4ede72f5da1b77a4c691fd65d521dfca3b4443970986c5c8663458cdcdb41071",
+          "bytes": 4527,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/lib/utils.ts",
+          "oid": "08f7e8a212837628355b052e72bd8a6d2651019473ebf5fb525fc5e355123c09",
+          "bytes": 24,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/main.tsx",
+          "oid": "243aedd4cf39a6b2f966dedcf4fe838b8db03170e6c1cfe14564ae73d31650bd",
+          "bytes": 109717,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/preferences.tsx",
+          "oid": "c38e29490d429385ae7ddbd5fdbac73bd8fa8fce2d8792f73b6a22637c85a3e8",
+          "bytes": 1903,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/style.css",
+          "oid": "a2c2434ef6c38a6c5fc621e4e6a658232f131a855069bea385afc6445a09d3c9",
+          "bytes": 22047,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/src/vite-env.d.ts",
+          "oid": "dd257047e72248678c28d1314dfbb44c9768d2104ffd11783ea189634878cbb0",
+          "bytes": 38,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/tsconfig.json",
+          "oid": "cad58c722e7d0d7385e9de97e848c39cb0878f35c15fd3195141153c64bb2b54",
+          "bytes": 944,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "efer/ui/vite.config.ts",
+          "oid": "66352c2a3c4f24f45346d7d2f1db11cd697034a9620648c69cb4d55d717f11ca",
+          "bytes": 327,
+          "group": "implementation",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "foundations/README.md",
+          "oid": "4072220e091891ac98c71d8e82b1361d8a42cd77fd66f173cadc94c005db1615",
+          "bytes": 7926,
+          "group": "transition_draft",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "foundations/normative-transition-draft.md",
+          "oid": "9342a6175701e6584b0c722e29f7f1b9dbf6aba5385e534fff87e0ef664bf06c",
+          "bytes": 10971,
+          "group": "transition_draft",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/README.md",
+          "oid": "27f7b67f888c1ab4e28dc675d120625d74b06ea0391abcc957b3cf8780396edf",
+          "bytes": 5828,
+          "group": "source",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/inventory.md",
+          "oid": "99039b6612931dc3cbae2103bbac410dc7502edbfb6e846997f64a9e0a72d8b0",
+          "bytes": 18907,
+          "group": "source",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/papers/arxiv-2605.15184v1/README.source.md",
+          "oid": "4fe24b1fd29e4beca681c126bb0d62fb1a4a06876fb6b4d991fdb921f362fa41",
+          "bytes": 1493,
+          "group": "source",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/publications/grace-7-original/2026-12-11/README.source.md",
+          "oid": "a3a5d5f427831bfb0f4572b773bba221a929d574d12f7add1fc609748ab730f7",
+          "bytes": 2210,
+          "group": "source",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/publications/vibe-ppm-v1.0/README.source.md",
+          "oid": "558fc2ac1ce0a746ba0353165710722e6273df6a6b9c2fe5f3c48aac0b5f91d0",
+          "bytes": 2331,
+          "group": "source",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/LICENSE",
+          "oid": "8bd73f074d2a546eb0bbf9bcd3bb4fe8987690baeae1d74047d23c8b1f1d15d3",
+          "bytes": 1072,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/README.source.md",
+          "oid": "157091987d9dbfe0a8161e1eba8afe2f42897b8692d0bf5a86491f7f2c2f2c19",
+          "bytes": 2946,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-propose/SKILL.md",
+          "oid": "8bb0d9fe90b2220b2112e9b7976da881db8c6387355c2f5629c81ddf215369c4",
+          "bytes": 16637,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-sync-specs/SKILL.md",
+          "oid": "7ce7c3e19b3d63762fb23346ad7b70a49365d7484f14a7465270edb124d28349",
+          "bytes": 15761,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/skills/openspec-update-change/SKILL.md",
+          "oid": "53cfb85f10085eecd6bb5a6f4f216eeca3455275670c54e837a37f4a1887464f",
+          "bytes": 11249,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/src/core/archive.ts",
+          "oid": "4e7f11995b6685c89d73da69c4b3c1006dfdc394d5dff620490e3b81fea8ad24",
+          "bytes": 100320,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/src/core/specs-apply.ts",
+          "oid": "cb7a4c6f78c7c685cad005eba5ef8afede9d86989ca657d952fa5147f42551bf",
+          "bytes": 63899,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/LICENSE",
+          "oid": "3ed9b023a92996f5cd8add1242b53b1c76d88af2f46b953a26055ed72e54cd7c",
+          "bytes": 10847,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/NOTICE",
+          "oid": "04183214b0b124c5c8767f035f18e66cee4ed340e31f7d09c6add234375ef172",
+          "bytes": 438,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md",
+          "oid": "120b4da6a0effc7e1b4d46507e2e9c4da2c3cab196b9e34c4e41808e73efd24c",
+          "bytes": 11658,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.source.md",
+          "oid": "cb547b9c8eef084e29622cf7a0e49b174e10de579fbdd4b5e39ec78e157024ba",
+          "bytes": 2343,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/README.md",
+          "oid": "256a4057a8db4bb52605181dac0a6d9b62f43b708290a54b0ff2f8dbf5178434",
+          "bytes": 7067,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md",
+          "oid": "1a813645dfb4435a80cde4a579ab65c503d7947bbb49947ac09dc8e58e40c4a2",
+          "bytes": 7683,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/antt/SKILL.md",
+          "oid": "e3497a542666b9c3f0db19002f0d60fd961a447f60ce3f72609bcf3faa7a0717",
+          "bytes": 15793,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/SKILL.md",
+          "oid": "7b8e38dbd2a3a2caf9803a3919685633b48d7573c3e9707f9dc30d31d4e64c64",
+          "bytes": 15928,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/references/errors.md",
+          "oid": "425f9212805af883106470185b2427399cadc5e4712292e66a0cdad6d3fb4c07",
+          "bytes": 11836,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/references/large.md",
+          "oid": "70c941fdf4e133fc3da5006a8d456a9224ec2f6bb538e91febcac2bdaa14da5e",
+          "bytes": 3397,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/references/lemmas.md",
+          "oid": "387bfb7e45956e582654536cd2f0c953a36b116409b314f52d02308486d0f26e",
+          "bytes": 12692,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/LICENSE",
+          "oid": "74debc0e57ec2c3506532bf63b4fabfe275a31c971421814fe3fd1732494457a",
+          "bytes": 11464,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/README.md",
+          "oid": "9d34712ff2d19fe0e2f7787fb209f3977d73940fce4000005c5b0951e4d360a9",
+          "bytes": 10244,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/README.source.md",
+          "oid": "f711c4446f201fd3a73cc0696a4c2af018ca63e18153df46c3d4cd6eabca4fdb",
+          "bytes": 892,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/skills/code-proof/PINS.toml",
+          "oid": "6df7c3eb3e0a6bac19c7f00687f46856449c1d1ac559faf3801c63d071aa769d",
+          "bytes": 1102,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/facebookresearch/code-proof/a9855841611852b50c570ee90a2f27e60556946c/skills/code-proof/SKILL.md",
+          "oid": "36fd005f0593c4a181fb7aab65f227a978697245e9639333c23f806ef7a595fd",
+          "bytes": 11570,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/LICENSE-MIT",
+          "oid": "858fb991cb4bd55cec5bb84953ff136d2c9c18f282aae1d18b7100aeef79ae48",
+          "bytes": 1059,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/PRINCIPLES.md",
+          "oid": "083c7b77f061e90101ba16ba65dd6bebf9cc25af5d92a4e6b5992213db46d0c2",
+          "bytes": 6229,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/README.md",
+          "oid": "730a32fc8bfd2f1e4494399bcf95744727e1265edafea279de731dc256f32296",
+          "bytes": 12663,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/README.source.md",
+          "oid": "fc7bae49d41f7ee6395efce26a02f9fc71e37c8f66f3a08b2d5d3c3d9002b9eb",
+          "bytes": 1809,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/THREAT_MODEL.md",
+          "oid": "9d2e319af4b3b93cc0e275d2cb3e7c2b1abac29b1ac5d3e45ee403d2bf3e8af0",
+          "bytes": 20296,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/docs/alpha.md",
+          "oid": "473b3628944371664fe502747f9ec7abf44abedfd30882777c53449820c31ea2",
+          "bytes": 84896,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/google/anneal/87cb54cd0f2642075770d65b665d30957d0032d6/trusted/cargo-anneal/skills/cargo-anneal/SKILL.md",
+          "oid": "ed4066aa2f7473ced58ccd710e7e5b8873360dda1beb5084a6c84a3e3433cacd",
+          "bytes": 19134,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/LICENSE",
+          "oid": "8ad917fe4086efe4842a64cd6580c2fe1a72958a748208c608156d4500ce5185",
+          "bytes": 1085,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/README.source.md",
+          "oid": "2557d9c388a120abbc54cc4b2d920c48bd7745efa8ce710536fd12d24c484662",
+          "bytes": 6428,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-init/assets/.grace/context/requirements.xml.template",
+          "oid": "e58cb800960a0c8f4533174034b403be2f2552ef66feed1536637b6fca974a92",
+          "bytes": 411,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-plan/references/change-plan-template.xml",
+          "oid": "17fdfe4a4f36766af8e85430ac27cc5d2ae233beee3e18e7ad3da69807bc8636",
+          "bytes": 1411,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-refresh/SKILL.md",
+          "oid": "b1c5acd99f1c216739ea838761e262b611f4ecb33dcf2ba9d1e31256e5e9e78d",
+          "bytes": 1137,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-spec/SKILL.md",
+          "oid": "31454dad65f106eb050f498f084dc95f5887764300634e324752ed5bf3532fba",
+          "bytes": 2185,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/skills/grace/grace-spec/references/change-spec-template.xml",
+          "oid": "5f4879c9f20e873fc5ae75eb1a9a5914ee520c6bd94483d21964451d6d06205c",
+          "bytes": 787,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace-status.ts",
+          "oid": "a9a39f9dfa446864477cf056b66bcce80bba8993d823b94849a7f2614ad67f2f",
+          "bytes": 25263,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/assertions.ts",
+          "oid": "da5b62210b00044084435d4b44af1341dbff141d4154e3af3d352649fb136b36",
+          "bytes": 22417,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/command-runner.ts",
+          "oid": "f0e4ef239fa3b16b3817d9d1217cdcc182d8db5de916723004ed3a4f91ba3ea9",
+          "bytes": 16863,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/grammar.test.ts",
+          "oid": "390a84cc697a61dde1dd41a60fbb55fef63d37ad39d8d3f58c52486c6220089b",
+          "bytes": 27500,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/grammar.ts",
+          "oid": "8b85e7544f1c91ec14ef7c3afdb2f3e44b1a2c9b34ade4f852c41af5abeb2e30",
+          "bytes": 39982,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/projections.ts",
+          "oid": "eef08796a44f30a95f21c3c757a903fc7b281de68e25d635bcc7c2265e616173",
+          "bytes": 19708,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/run-log-store.ts",
+          "oid": "0aa9a8be3f156b86693ab9beb2ac5fc0226243314be3212548c65b4acff22e8d",
+          "bytes": 10188,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/scope.ts",
+          "oid": "1c06745f6d887994c15e781be1ca2b6492b7bdb999c08b955426779cd8320266",
+          "bytes": 26768,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/grace4/types.ts",
+          "oid": "f5fd89548196a131f991c29d04123982fcb233d1ad8c8b8aa241dbe68f8c8bc6",
+          "bytes": 3234,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        },
+        {
+          "path": "sources/repositories/osovv/grace-marketplace/70f5ec4305bb2cc6ed82dea9470a3b810603874b/src/lint/core.ts",
+          "oid": "05fc9e6a266bbb70441abe94c25f4c404eabb866711a1b623f6bc466a063beab",
+          "bytes": 16787,
+          "group": "upstream_snapshot",
+          "semantic_review": "pending"
+        }
+      ]
+    },
+    {
+      "repository": "rzemcog/wishcraft-for-human",
+      "revision": "bcb194a4938175dcbd92bf7b48dc0fbda2ac3ed5b178131261a29b2e377464c2",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "oid": "f9cdc752ca28997aff0237ecdf292fdbb67ac5f92cff3acdff616b1f57763616",
+          "bytes": 7611,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "LEARNING.md",
+          "oid": "e7e6490e4608ab0c0d1936d0b17abe2254e216153b54b454fb92e613393b3e39",
+          "bytes": 10386,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "README.md",
+          "oid": "53b82488a9d28c392fadcc5f7b9251df23a123fb6b5d7deefc43a6f1e1b17303",
+          "bytes": 2341,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/coverage.md",
+          "oid": "23c70214d8d25b28b3fee9b87f1dd2acfffcfca337ac30ed5c4ebf6b69e1825e",
+          "bytes": 6457,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/history.md",
+          "oid": "a02dce4e3b077b1fab9d815a84b81e75af30343772a32641f39a855869333952",
+          "bytes": 9211,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/materials/2026-12-13-specfirst-prototyping.md",
+          "oid": "15abd4111e1ed671e5d70a2dc4e46d5d1866f0234b68afaaf15c5ee8ffab0beb",
+          "bytes": 13473,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/materials/2026-12-14-anneal.md",
+          "oid": "d65c655550480d35388d0fc8356c80e0ce96b41ce530d1c8a0019aad1b68a6f8",
+          "bytes": 5736,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/materials/2026-12-14-sgr-agent-evaluation.md",
+          "oid": "a61a23ec3e00c0853149aa4a53ab5951eecfb9fddcaff9eae6a54569c858f6db",
+          "bytes": 6135,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/materials/2026-12-19-rattle.md",
+          "oid": "d0bc677aa744236272c6d877b3ba6f77f00c4c87633de0cab28e5584847fe141",
+          "bytes": 9052,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/materials/2026-12-20-code-proof.md",
+          "oid": "d35c006e88b5ed237f179ebee733c52e6a4da53fabf4456070ccf5d30f7b50ef",
+          "bytes": 2423,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/materials/2026-12-20-methodology-purpose.md",
+          "oid": "b3bd7acf2da6a0de7883cfa33fd0bb58c6bff5e618c37897db03394076ec2faf",
+          "bytes": 2127,
+          "semantic_review": "pending"
+        },
+        {
+          "path": "learning/topics.json",
+          "oid": "536f9dff0d14f35da535802244a3c3127eb033d8eaa3a120769c9d2e39d0959f",
+          "bytes": 78214,
+          "semantic_review": "pending"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Local-only and historical discussion content not inventoried.",
+    "File presence does not establish semantic coverage or functional parity."
+  ]
+}
