@@ -315,13 +315,21 @@ def conflicts():
             "provenance": {"synthetic": True}, "normative_status": normative,
             "links": links or []}, 201)
 
-    missing = create("Missing resolution", normative="approved")
+    # GOV-01: forged authority normative_status labels must be rejected at the REST write boundary
+    for forged in ("approved", "withdrawn", "revoked", "superseded", "normative"):
+        call(f"/projects/{a}/entities", {
+            "kind": "requirement", "base_rev": 0,
+            "content": {"title": f"Forged {forged}", "category": "conflict"},
+            "provenance": {"synthetic": True}, "normative_status": forged,
+            "links": []}, 422)
+
+    missing = create("Missing resolution", normative="draft")
     approve(a, missing, token=owner_cli_token)
     unknown = create("Unknown resolution", "unknown")
     retired = create("Retired conflict", normative="retired")
-    superseded = create("Superseded conflict", normative="superseded")
+    superseded = create("Superseded conflict", normative="draft")
     draft = create("Unapproved closure", "resolved")
-    asserted = create("Status without approval", "resolved", "approved")
+    asserted = create("Status without approval", "resolved", "draft")
     linked = create("Link-only conflict", category=False, links=[link(target, "conflicts_with")])
     closed = create("Confirmed closure", "not_a_conflict")
     approve(a, closed, expected=409, digest="0" * 64, token=owner_cli_token)
@@ -1171,6 +1179,149 @@ def trace_impact_withdraw_ideas():
     print("TRACE_IMPACT_WITHDRAW_IDEAS_PASS")
 
 
+def gov01_normative_projection():
+    """GOV-01: canonical server normative projection parity + reserved write labels."""
+    _, owner_cli_token = create_subject("human_owner", "GOV-01 Owner CLI", "owner_cli")
+    project = new_project("GOV-01 normative projection")
+
+    # (b) Forged authority labels rejected on POST /entities
+    for forged in ("approved", "withdrawn", "revoked", "superseded", "normative"):
+        call(f"/projects/{project}/entities", {
+            "kind": "requirement",
+            "base_rev": 0,
+            "content": {"title": f"Forged {forged}"},
+            "provenance": {"synthetic": True},
+            "normative_status": forged,
+            "links": [],
+        }, 422)
+
+    # (a) approved v1 + draft v2 -> list and detail must agree identically
+    req_v1 = call(f"/projects/{project}/entities", {
+        "kind": "requirement",
+        "base_rev": 0,
+        "content": {"title": "Canonical req"},
+        "provenance": {"synthetic": True},
+        "normative_status": "draft",
+        "links": [],
+    }, 201)
+    eid = req_v1["entity_id"]
+    app_ev = approve(project, req_v1, expected=201, token=owner_cli_token)
+
+    # Forged authority labels also rejected on POST /revisions
+    for forged in ("approved", "withdrawn", "revoked", "superseded", "normative"):
+        call(f"/projects/{project}/entities/{eid}/revisions", {
+            "base_rev": 1,
+            "content": {"title": f"Forged rev {forged}"},
+            "provenance": {"synthetic": True},
+            "normative_status": forged,
+            "links": [],
+        }, 422)
+
+    req_v2 = call(f"/projects/{project}/entities/{eid}/revisions", {
+        "base_rev": 1,
+        "content": {"title": "Canonical req v2 draft"},
+        "provenance": {"synthetic": True},
+        "normative_status": "draft",
+        "links": [],
+    }, 201)
+
+    list_item = next(x for x in call(f"/projects/{project}/entities") if x["id"] == eid)
+    detail = call(f"/projects/{project}/entities/{eid}")
+    assert list_item["head_rev"] == detail["head_rev"] == 2
+    assert list_item["approved_rev"] == detail["approved_rev"] == 1
+    assert list_item["has_unapproved_draft"] is detail["has_unapproved_draft"] is True
+    assert list_item["normative_force"] == detail["normative_force"] == "active"
+
+    # (c) Real withdrawal on v2 -> draft v3 MUST stay withdrawn in BOTH list and detail!
+    w_ev = approve(
+        project,
+        req_v2,
+        expected=201,
+        token=owner_cli_token,
+        approval_kind="withdrawal",
+        reason="Withdrawn for GOV-01 test",
+    )
+    list_after_w = next(x for x in call(f"/projects/{project}/entities") if x["id"] == eid)
+    detail_after_w = call(f"/projects/{project}/entities/{eid}")
+    assert list_after_w["normative_force"] == detail_after_w["normative_force"] == "withdrawn"
+
+    # Append draft v3 after withdrawal -> MUST NOT reinstate v1 approval!
+    req_v3 = call(f"/projects/{project}/entities/{eid}/revisions", {
+        "base_rev": 2,
+        "content": {"title": "Canonical req v3 draft after withdrawal"},
+        "provenance": {"synthetic": True},
+        "normative_status": "draft",
+        "links": [],
+    }, 201)
+    list_after_v3 = next(x for x in call(f"/projects/{project}/entities") if x["id"] == eid)
+    detail_after_v3 = call(f"/projects/{project}/entities/{eid}")
+    assert list_after_v3["head_rev"] == detail_after_v3["head_rev"] == 3
+    assert list_after_v3["approved_rev"] == detail_after_v3["approved_rev"] == 1
+    assert list_after_v3["normative_force"] == detail_after_v3["normative_force"] == "withdrawn"
+
+    # Revoke the withdrawal on v2 BEFORE re-approval on v3:
+    # must transition withdrawn -> active with approved_rev=1!
+    approve(
+        project,
+        req_v2,
+        expected=201,
+        token=owner_cli_token,
+        approval_kind="revocation",
+        revokes_event_id=w_ev["event_id"],
+        reason="Revoke withdrawal to restore v1",
+    )
+    list_after_rv = next(x for x in call(f"/projects/{project}/entities") if x["id"] == eid)
+    detail_after_rv = call(f"/projects/{project}/entities/{eid}")
+    assert list_after_rv["normative_force"] == detail_after_rv["normative_force"] == "active"
+    assert list_after_rv["approved_rev"] == detail_after_rv["approved_rev"] == 1
+
+    # Explicit approval on v3 -> advances approved_rev=3, remains active
+    approve(project, req_v3, expected=201, token=owner_cli_token, reason="Approve v3")
+    list_after_reapprove = next(x for x in call(f"/projects/{project}/entities") if x["id"] == eid)
+    detail_after_reapprove = call(f"/projects/{project}/entities/{eid}")
+    assert list_after_reapprove["approved_rev"] == detail_after_reapprove["approved_rev"] == 3
+    assert list_after_reapprove["normative_force"] == detail_after_reapprove["normative_force"] == "active"
+    assert app_ev["event_id"]
+
+    # Legacy spoof coverage: fail loudly if EFER_PARITY_ADMIN_DSN is missing.
+    # Seed a legacy row directly with normative_status='approved' and resolution_status='resolved'
+    # (bypassing new write API) and assert unchanged digest, /check integrity='pass', and open conflict.
+    admin_dsn = os.environ.get("EFER_PARITY_ADMIN_DSN")
+    if not admin_dsn:
+        raise RuntimeError("EFER_PARITY_ADMIN_DSN is required to execute GOV-01 legacy spoof verification")
+    import psycopg as _pg
+    spoof_id = str(uuid4())
+    spoof_payload = json.dumps({
+        "project_id": project,
+        "entity_id": spoof_id,
+        "kind": "requirement",
+        "rev": 1,
+        "base_rev": 0,
+        "content": {"title": "Legacy spoofed", "category": "conflict", "resolution_status": "resolved"},
+        "provenance": {"legacy": True},
+        "normative_status": "approved",
+        "links": [],
+    }, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    spoof_digest = __import__("hashlib").sha256(spoof_payload.encode("utf-8")).hexdigest()
+    with _pg.connect(admin_dsn, autocommit=True) as ac:
+        ac.execute("INSERT INTO entities (project_id, id, kind, head_rev) VALUES (%s,%s,'requirement',0)", (project, spoof_id))
+        ac.execute("INSERT INTO revisions (project_id, entity_id, rev, payload, digest) VALUES (%s,%s,1,%s,%s)", (project, spoof_id, spoof_payload, spoof_digest))
+        ac.execute("UPDATE entities SET head_rev=1 WHERE project_id=%s AND id=%s", (project, spoof_id))
+    spoof_detail = call(f"/projects/{project}/entities/{spoof_id}")
+    assert spoof_detail["latest"]["digest"] == spoof_digest
+    assert spoof_detail["normative_force"] == "draft"
+    assert spoof_detail["approved_rev"] is None
+    report = call(f"/projects/{project}/check")
+    assert report["integrity"] == "pass", report
+    assert any(c["entity_id"] == spoof_id for c in report["open_conflicts"])
+    print(json.dumps({"legacy_spoof_verified": True}))
+
+    health = call("/health")
+    assert health["status"] == "ok"
+    assert "schema_version" in health
+    print("GOV01_NORMATIVE_PROJECTION_PASS")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "initial":
         print(json.dumps(initial()))
@@ -1188,5 +1339,7 @@ if __name__ == "__main__":
         ears_validator()
     elif sys.argv[1] == "trace_impact_withdraw_ideas":
         trace_impact_withdraw_ideas()
+    elif sys.argv[1] == "gov01_normative_projection":
+        gov01_normative_projection()
     else:
         persistence(json.loads(sys.argv[2]))

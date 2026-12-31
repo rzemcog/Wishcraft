@@ -311,7 +311,19 @@ BEGIN
     END LOOP;
 END;
 $$;
+CREATE TABLE schema_migrations (
+    version text PRIMARY KEY,
+    applied_at timestamptz NOT NULL DEFAULT now()
+);
+INSERT INTO schema_migrations (version) VALUES
+    ('001_add_decision_and_task_kinds'),
+    ('002_authority_subjects_mandates_attestations'),
+    ('003_owner_password_auth'),
+    ('004_tasks_provenance_policies_obligations'),
+    ('005_trace_impact_withdraw_ideas'),
+    ('006_schema_migrations');
 REVOKE CREATE ON SCHEMA public FROM PUBLIC;
 GRANT USAGE ON SCHEMA public TO efer_app;
 GRANT SELECT, INSERT ON projects, entities, revisions, revision_links, approvals, subjects, subject_credentials, mandates, task_events TO efer_app;
+GRANT SELECT ON schema_migrations TO efer_app;
 GRANT UPDATE (head_rev) ON entities TO efer_app;

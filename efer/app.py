@@ -417,33 +417,138 @@ def validate_idea_status(kind: str, content: dict) -> None:
             )
 
 
-def _compute_normative_force(
-    conn,
-    project_id: UUID,
-    entity_id: UUID,
+RESERVED_AUTHORITY_NORMATIVE_STATUSES = frozenset({
+    "approved",
+    "withdrawn",
+    "revoked",
+    "superseded",
+    "normative",
+})
+
+
+def validate_normative_status(normative_status: str | None) -> None:
+    if normative_status is None:
+        return
+    if normative_status.strip().lower() in RESERVED_AUTHORITY_NORMATIVE_STATUSES:
+        raise HTTPException(
+            422,
+            (
+                f"normative_status='{normative_status}' is reserved; "
+                "authority state is derived strictly from approval, withdrawal, "
+                "and revocation events"
+            ),
+        )
+
+
+def _compute_normative_force_from_revs(
     head_rev: int,
     approved_rev: int | None,
+    withdrawn_rev: int | None,
 ) -> str:
-    revs_to_check = [head_rev]
-    if approved_rev is not None and approved_rev not in revs_to_check:
-        revs_to_check.append(approved_rev)
-    withdrawn = conn.execute(
-        """SELECT 1 FROM approvals a
-           WHERE a.project_id = %s
-             AND a.entity_id = %s
-             AND a.rev = ANY(%s)
-             AND a.approval_kind = 'withdrawal'
-             AND NOT EXISTS (
-                 SELECT 1 FROM approvals rv WHERE rv.revokes_event_id = a.event_id
-             )
-           LIMIT 1""",
-        (project_id, entity_id, revs_to_check),
-    ).fetchone()
-    if withdrawn:
+    """Entity-level normative force precedence across all revisions <= head_rev.
+
+    A draft appended after a withdrawal MUST NOT reinstate an earlier approval.
+    Only revoking the withdrawal or recording a strictly newer explicit approval
+    (approved_rev > withdrawn_rev) restores ``active`` force.
+    """
+    if withdrawn_rev is not None and (approved_rev is None or withdrawn_rev >= approved_rev):
         return "withdrawn"
     if approved_rev is not None:
         return "active"
     return "draft"
+
+
+def _query_entity_projections(conn, project_id: UUID, entity_id: UUID | None = None) -> list[dict]:
+    """Single set-based SQL projection shared by list and detail endpoints (no N+1)."""
+    where_clause = "WHERE e.project_id = %s"
+    params: list[object] = [project_id]
+    if entity_id is not None:
+        where_clause += " AND e.id = %s"
+        params.append(entity_id)
+    rows = conn.execute(
+        f"""SELECT e.id, e.kind, e.head_rev, r.payload,
+                   ap.event_id AS approval_event_id,
+                   ap.rev AS approved_rev,
+                   ap.digest AS approval_digest,
+                   ap.asserted_by AS approval_asserted_by,
+                   ap.approval_kind AS approval_kind,
+                   ap.subject_id AS approval_subject_id,
+                   ap.authority_basis_entity_id AS approval_authority_basis_entity_id,
+                   ap.authority_basis_rev AS approval_authority_basis_rev,
+                   ap.revokes_event_id AS approval_revokes_event_id,
+                   ap.reason AS approval_reason,
+                   ap.channel AS approval_channel,
+                   ap.created_at AS approval_created_at,
+                   wd.withdrawn_rev
+            FROM entities e
+            LEFT JOIN revisions r
+              ON (r.project_id, r.entity_id, r.rev) = (e.project_id, e.id, e.head_rev)
+            LEFT JOIN LATERAL (
+                SELECT a.event_id, a.rev, a.digest, a.asserted_by, a.approval_kind,
+                       a.subject_id, a.authority_basis_entity_id, a.authority_basis_rev,
+                       a.revokes_event_id, a.reason, a.channel, a.created_at
+                FROM approvals a
+                WHERE a.project_id = e.project_id
+                  AND a.entity_id = e.id
+                  AND a.rev <= e.head_rev
+                  AND a.approval_kind IN ('normative_approval', 'conflict_resolution')
+                  AND NOT EXISTS (
+                      SELECT 1 FROM approvals rv WHERE rv.revokes_event_id = a.event_id
+                  )
+                ORDER BY a.rev DESC, a.created_at DESC, a.event_id DESC
+                LIMIT 1
+            ) ap ON TRUE
+            LEFT JOIN LATERAL (
+                SELECT a.rev AS withdrawn_rev
+                FROM approvals a
+                WHERE a.project_id = e.project_id
+                  AND a.entity_id = e.id
+                  AND a.rev <= e.head_rev
+                  AND a.approval_kind = 'withdrawal'
+                  AND NOT EXISTS (
+                      SELECT 1 FROM approvals rv WHERE rv.revokes_event_id = a.event_id
+                  )
+                ORDER BY a.rev DESC, a.created_at DESC, a.event_id DESC
+                LIMIT 1
+            ) wd ON TRUE
+            {where_clause}
+            ORDER BY e.id""",
+        tuple(params),
+    ).fetchall()
+    projections: list[dict] = []
+    for row in rows:
+        approved_rev = row["approved_rev"]
+        withdrawn_rev = row["withdrawn_rev"]
+        head_rev = row["head_rev"]
+        normative_force = _compute_normative_force_from_revs(head_rev, approved_rev, withdrawn_rev)
+        approval = None
+        if row["approval_event_id"] is not None:
+            approval = {
+                "event_id": row["approval_event_id"],
+                "rev": approved_rev,
+                "digest": row["approval_digest"],
+                "asserted_by": row["approval_asserted_by"],
+                "approval_kind": row["approval_kind"],
+                "subject_id": row["approval_subject_id"],
+                "authority_basis_entity_id": row["approval_authority_basis_entity_id"],
+                "authority_basis_rev": row["approval_authority_basis_rev"],
+                "revokes_event_id": row["approval_revokes_event_id"],
+                "reason": row["approval_reason"],
+                "channel": row["approval_channel"],
+                "created_at": row["approval_created_at"],
+            }
+        projections.append({
+            "id": row["id"],
+            "kind": row["kind"],
+            "head_rev": head_rev,
+            "approved_rev": approved_rev,
+            "withdrawn_rev": withdrawn_rev,
+            "has_unapproved_draft": (approved_rev is None) or (head_rev > approved_rev),
+            "normative_force": normative_force,
+            "approval": approval,
+            "payload": row["payload"],
+        })
+    return projections
 
 
 def extract_task_categories(content: dict | None) -> list[str]:
@@ -473,6 +578,7 @@ def append_revision(conn, entity, request):
     validate_task_categories(entity["kind"], request.content)
     validate_criterion_ref(entity["kind"], request.content)
     validate_idea_status(entity["kind"], request.content)
+    validate_normative_status(request.normative_status)
     rev = head + 1
     links = normalize_links(request)
     for link in links:
@@ -628,9 +734,19 @@ def record_approval(
 
 @app.get("/health")
 def health():
+    schema_version = "unknown"
     with transaction(readonly=True) as conn:
         conn.execute("SELECT count(*) FROM projects").fetchone()
-    return {"status": "ok"}
+        exists = conn.execute(
+            "SELECT to_regclass('public.schema_migrations') AS tbl"
+        ).fetchone()
+        if exists and exists["tbl"] is not None:
+            row = conn.execute(
+                "SELECT version FROM schema_migrations ORDER BY version DESC LIMIT 1"
+            ).fetchone()
+            if row and row["version"]:
+                schema_version = row["version"]
+    return {"status": "ok", "schema_version": schema_version}
 
 
 @app.post("/projects", status_code=201)
@@ -699,32 +815,18 @@ def _extract_entity_summary_fields(content: dict | None) -> tuple[str | None, st
 @app.get("/projects/{project_id}/entities")
 def list_entities(project_id: UUID):
     with transaction(project_id, readonly=True) as conn:
-        rows = conn.execute(
-            """SELECT e.id, e.kind, e.head_rev,
-                (SELECT max(a.rev) FROM approvals a
-                 WHERE a.project_id = e.project_id
-                   AND a.entity_id = e.id
-                   AND a.approval_kind IN ('normative_approval','conflict_resolution')
-                   AND NOT EXISTS (
-                       SELECT 1 FROM approvals rv WHERE rv.revokes_event_id = a.event_id
-                   )) AS approved_rev,
-                r.payload
-            FROM entities e
-            LEFT JOIN revisions r
-              ON (r.project_id, r.entity_id, r.rev) = (e.project_id, e.id, e.head_rev)
-            WHERE e.project_id=%s
-            ORDER BY e.id""",
-            (project_id,),
-        ).fetchall()
+        projections = _query_entity_projections(conn, project_id)
         result = []
-        for row in rows:
-            payload = json.loads(row["payload"]) if row["payload"] else {}
+        for proj in projections:
+            payload = json.loads(proj["payload"]) if proj["payload"] else {}
             key_val, title_val = _extract_entity_summary_fields(payload.get("content"))
             result.append({
-                "id": row["id"],
-                "kind": row["kind"],
-                "head_rev": row["head_rev"],
-                "approved_rev": row["approved_rev"],
+                "id": proj["id"],
+                "kind": proj["kind"],
+                "head_rev": proj["head_rev"],
+                "approved_rev": proj["approved_rev"],
+                "has_unapproved_draft": proj["has_unapproved_draft"],
+                "normative_force": proj["normative_force"],
                 "normative_status": payload.get("normative_status"),
                 "key": key_val,
                 "title": title_val,
@@ -736,21 +838,8 @@ def list_entities(project_id: UUID):
 def get_entity(project_id: UUID, entity_id: UUID):
     with transaction(project_id, readonly=True) as conn:
         entity = read_entity(conn, project_id, entity_id)
-        approval = conn.execute(
-            """SELECT a.event_id, a.rev, a.digest, a.asserted_by, a.approval_kind,
-                      a.subject_id, a.authority_basis_entity_id, a.authority_basis_rev,
-                      a.revokes_event_id, a.reason, a.channel, a.created_at
-               FROM approvals a
-               WHERE a.project_id = %s
-                 AND a.entity_id = %s
-                 AND a.approval_kind IN ('normative_approval','conflict_resolution')
-                 AND NOT EXISTS (
-                     SELECT 1 FROM approvals rv WHERE rv.revokes_event_id = a.event_id
-                 )
-               ORDER BY a.rev DESC, a.created_at DESC, a.event_id DESC
-               LIMIT 1""",
-            (project_id, entity_id),
-        ).fetchone()
+        projection = _query_entity_projections(conn, project_id, entity_id)[0]
+        approval = projection["approval"]
         events = conn.execute(
             """SELECT a.event_id, a.rev, a.digest, a.asserted_by, a.approval_kind,
                       a.subject_id, a.authority_basis_entity_id, a.authority_basis_rev,
@@ -764,21 +853,18 @@ def get_entity(project_id: UUID, entity_id: UUID):
             (project_id, entity_id),
         ).fetchall()
         approved = None
-        approved_rev = None
-        if approval:
-            approved_rev = approval["rev"]
+        approved_rev = projection["approved_rev"]
+        if approved_rev is not None:
             approved = revision_view(read_revision(conn, project_id, entity_id, approved_rev))
-        has_unapproved_draft = (approved_rev is None) or (entity["head_rev"] > approved_rev)
-        normative_force = _compute_normative_force(
-            conn, project_id, entity_id, entity["head_rev"], approved_rev
-        )
         return {
             "latest": revision_view(read_revision(conn, project_id, entity_id, entity["head_rev"])),
             "approved": approved,
             "approval": approval,
             "approval_events": events,
-            "has_unapproved_draft": has_unapproved_draft,
-            "normative_force": normative_force,
+            "head_rev": projection["head_rev"],
+            "approved_rev": approved_rev,
+            "has_unapproved_draft": projection["has_unapproved_draft"],
+            "normative_force": projection["normative_force"],
         }
 
 
@@ -1642,40 +1728,33 @@ def get_glossary(
         if include_global:
             allowed_scopes.add("global")
     with transaction(project_id, readonly=True) as conn:
-        rows = conn.execute(
-            """SELECT e.id, e.head_rev, r.payload, r.digest,
-                (SELECT max(a.rev) FROM approvals a
-                 WHERE a.project_id = e.project_id
-                   AND a.entity_id = e.id
-                   AND a.approval_kind IN ('normative_approval','conflict_resolution')
-                   AND NOT EXISTS (
-                       SELECT 1 FROM approvals rv WHERE rv.revokes_event_id = a.event_id
-                   )) AS approved_rev
-               FROM entities e
-               JOIN revisions r
-                 ON (r.project_id, r.entity_id, r.rev) = (e.project_id, e.id, e.head_rev)
-               WHERE e.project_id = %s AND e.kind = 'term'
-               ORDER BY e.id""",
-            (project_id,),
-        ).fetchall()
+        projections = [p for p in _query_entity_projections(conn, project_id) if p["kind"] == "term"]
+        digests = {
+            r["entity_id"]: r["digest"]
+            for r in conn.execute(
+                """SELECT r.entity_id, r.digest
+                   FROM entities e
+                   JOIN revisions r
+                     ON (r.project_id, r.entity_id, r.rev) = (e.project_id, e.id, e.head_rev)
+                   WHERE e.project_id = %s AND e.kind = 'term'""",
+                (project_id,),
+            ).fetchall()
+        }
         result = []
-        for row in rows:
-            payload = json.loads(row["payload"])
+        for proj in projections:
+            payload = json.loads(proj["payload"]) if proj["payload"] else {}
             content = payload.get("content") if isinstance(payload.get("content"), dict) else {}
             term_scope = _non_empty_str(content.get("scope")) or "project"
             if allowed_scopes is not None and term_scope not in allowed_scopes:
                 continue
-            normative_force = _compute_normative_force(
-                conn, project_id, row["id"], row["head_rev"], row["approved_rev"]
-            )
             result.append({
-                "entity_id": str(row["id"]),
-                "head_rev": row["head_rev"],
-                "approved_rev": row["approved_rev"],
-                "normative_force": normative_force,
+                "entity_id": str(proj["id"]),
+                "head_rev": proj["head_rev"],
+                "approved_rev": proj["approved_rev"],
+                "normative_force": proj["normative_force"],
                 "latest": {
-                    "rev": row["head_rev"],
-                    "digest": row["digest"],
+                    "rev": proj["head_rev"],
+                    "digest": digests.get(proj["id"]),
                     "term": content.get("term"),
                     "definition": content.get("definition"),
                     "scope": term_scope,

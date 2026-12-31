@@ -799,7 +799,7 @@ function ProjectContent({
 
     const quickItems: QuickSearchItem[] = items.map(item => {
       const meta = resolveEntityMeta(item, resolvedMeta.get(item.id))
-      const isWithdrawn = item.normative_force === 'withdrawn' || item.normative_status === 'withdrawn'
+      const isWithdrawn = item.normative_force === 'withdrawn'
       const pending = isPendingApproval(item)
       const statusTone: QuickSearchItem['statusTone'] = isWithdrawn
         ? 'danger'
@@ -812,8 +812,8 @@ function ProjectContent({
         kindLabel: kindLabel(t, item.kind),
         title: meta.title || kindLabel(t, item.kind),
         key: meta.key,
-        status: item.normative_status,
-        statusLabel: statusLabel(t, item.normative_status),
+        status: item.normative_force ?? (item.approved_rev !== null ? 'active' : 'draft'),
+        statusLabel: forceLabel(t, item.normative_force ?? (item.approved_rev !== null ? 'active' : 'draft')),
         statusTone,
         rev: item.head_rev,
         href: href(project.id, item.id, undefined, viewForKind(item.kind)),
@@ -933,7 +933,7 @@ function MiniEntityLink({
 }) {
   const { t } = usePreferences()
   const meta = resolveEntityMeta(item, cachedMeta)
-  const isWithdrawn = item.normative_force === 'withdrawn' || item.normative_status === 'withdrawn'
+  const isWithdrawn = item.normative_force === 'withdrawn'
   return (
     <a className="compact-item" href={href(project, item.id, undefined, view, { fromView: 'overview' })}>
       <div className="compact-item-main">
@@ -979,10 +979,10 @@ function Overview({
   const ownerHref = '/owner?project_id=' + encodeURIComponent(project)
 
   const withdrawnCount = items.filter(
-    item => item.normative_force === 'withdrawn' || item.normative_status === 'withdrawn',
+    item => item.normative_force === 'withdrawn',
   ).length
   const draftCount = items.filter(
-    item => !(item.normative_force === 'withdrawn' || item.normative_status === 'withdrawn') && isPendingApproval(item),
+    item => !(item.normative_force === 'withdrawn') && isPendingApproval(item),
   ).length
   const approvedCount = Math.max(0, items.length - withdrawnCount - draftCount)
 
@@ -1414,8 +1414,8 @@ function Workspace({
   }, [isDecisionsRules, scoped])
 
   const options = [...new Set(scoped.map(item => item.kind))].sort()
-  const statusOptions = [...new Set(scoped.map(item => item.normative_status))].sort((a, b) =>
-    statusLabel(t, a).localeCompare(statusLabel(t, b)),
+  const statusOptions = [...new Set(scoped.map(item => item.normative_force ?? (item.approved_rev !== null ? 'active' : 'draft')))].sort((a, b) =>
+    forceLabel(t, a).localeCompare(forceLabel(t, b)),
   )
   const pendingCount = useMemo(() => scoped.filter(isPendingApproval).length, [scoped])
   const candidates = useMemo(
@@ -1424,7 +1424,7 @@ function Workspace({
         item =>
           (!chipDef || chipDef.id === 'all' || (chipDef.kinds as readonly string[]).includes(item.kind)) &&
           (!kind || item.kind === kind) &&
-          (!normative || JSON.stringify(item.normative_status) === normative) &&
+          (!normative || JSON.stringify(item.normative_force ?? (item.approved_rev !== null ? 'active' : 'draft')) === normative) &&
           (!onlyDraft || isPendingApproval(item)),
       ),
     [scoped, chipDef, kind, normative, onlyDraft],
@@ -1622,7 +1622,7 @@ function EntityRow({
 }) {
   const { t } = usePreferences()
   const meta = resolveEntityMeta(item, cachedMeta)
-  const isWithdrawn = item.normative_force === 'withdrawn' || item.normative_status === 'withdrawn'
+  const isWithdrawn = item.normative_force === 'withdrawn'
   return (
     <a
       className={'entity ' + (selected ? 'selected' : '')}
@@ -1640,7 +1640,9 @@ function EntityRow({
         {meta.title || kindLabel(t, item.kind)}
       </div>
       <div className="badges">
-        <Badge tone={isWithdrawn ? 'danger' : undefined}>{statusLabel(t, item.normative_status)}</Badge>
+        <Badge tone={isWithdrawn ? 'danger' : item.approved_rev !== null ? 'approved' : undefined}>
+          {forceLabel(t, item.normative_force ?? (item.approved_rev !== null ? 'active' : 'draft'))}
+        </Badge>
         <Badge
           tone={
             item.approved_rev === null
@@ -1888,12 +1890,12 @@ function EntityDetailLoaded({
           <a className="doc-meta-rev" href={href(project, entity, detail.latest.rev, view)}>
             v{detail.latest.rev}
           </a>
-          <Badge tone={forceTone(force)}>{statusLabel(t, detail.latest.normative_status)}</Badge>
+          <Badge tone={forceTone(force)}>{forceLabel(t, force)}</Badge>
           {detail.approved ? (
             <a className="doc-meta-approved" href={href(project, entity, detail.approved.rev, view)}>
-              <Badge tone={force === 'withdrawn' ? 'danger' : 'approved'}>
+              <Badge tone={force === 'withdrawn' ? 'neutral' : 'approved'}>
                 {force === 'withdrawn'
-                  ? forceLabel(t, force)
+                  ? `${t('Последнее утверждение', 'Last approval')} (v${detail.approved.rev})`
                   : `${t('Утверждена', 'Approved')} v${detail.approved.rev}`}
               </Badge>
             </a>
@@ -1945,13 +1947,31 @@ function EntityDetailLoaded({
               const hasMoreFields = hasVisibleStructuredFields(value.content, true, excludeKeys)
               return (
                 <>
-                  {value.rev !== detail.latest.rev && (
-                    <div className="doc-old-rev-notice">
-                      <Badge tone="neutral">{t('Просмотр редакции', 'Viewing revision')} v{value.rev}</Badge>
-                      {titleOf(value) && <strong>{titleOf(value)}</strong>}
-                      <Badge>{statusLabel(t, value.normative_status)}</Badge>
-                    </div>
-                  )}
+                  {value.rev !== detail.latest.rev && (() => {
+                    const evs = detail.approval_events ?? []
+                    const revApproved = evs.some(
+                      ev =>
+                        ev.rev === value.rev &&
+                        !ev.revoked &&
+                        (ev.approval_kind === 'normative_approval' || ev.approval_kind === 'conflict_resolution'),
+                    )
+                    const revWithdrawn = evs.some(
+                      ev => ev.rev === value.rev && !ev.revoked && ev.approval_kind === 'withdrawal',
+                    )
+                    return (
+                      <div className="doc-old-rev-notice">
+                        <Badge tone="neutral">{t('Просмотр редакции', 'Viewing revision')} v{value.rev}</Badge>
+                        {titleOf(value) && <strong>{titleOf(value)}</strong>}
+                        <Badge tone={revWithdrawn ? 'danger' : revApproved ? 'approved' : 'neutral'}>
+                          {revWithdrawn
+                            ? t('Отозвана', 'Withdrawn')
+                            : revApproved
+                              ? t('Утверждена', 'Approved')
+                              : t('Без утверждения', 'Unapproved')}
+                        </Badge>
+                      </div>
+                    )
+                  })()}
                   {lead && <p className="doc-lead">{lead.text}</p>}
                   {hasMoreFields && (
                     <section className="card doc-fields-card">
@@ -1997,14 +2017,27 @@ function EntityDetailLoaded({
                 <div className="history">
                   {items.map(item => {
                     const isHead = item.rev === detail.latest.rev
-                    const isApproved = item.rev === detail.approved?.rev
-                    const itemForce = isApproved
-                      ? force === 'withdrawn'
-                        ? 'withdrawn'
-                        : 'active'
-                      : item.normative_status === 'withdrawn'
-                        ? 'withdrawn'
-                        : 'draft'
+                    const isCurrentApproved = force === 'active' && item.rev === detail.approved?.rev
+                    const evs = detail.approval_events ?? []
+                    const revHasActiveApproval = evs.some(
+                      ev =>
+                        ev.rev === item.rev &&
+                        !ev.revoked &&
+                        (ev.approval_kind === 'normative_approval' || ev.approval_kind === 'conflict_resolution'),
+                    )
+                    const revHasActiveWithdrawal = evs.some(
+                      ev => ev.rev === item.rev && !ev.revoked && ev.approval_kind === 'withdrawal',
+                    )
+                    const itemTone = revHasActiveWithdrawal
+                      ? 'danger'
+                      : revHasActiveApproval
+                        ? 'approved'
+                        : 'neutral'
+                    const itemBadgeText = revHasActiveWithdrawal
+                      ? t('отозвана', 'withdrawn')
+                      : revHasActiveApproval
+                        ? t('утверждена', 'approved')
+                        : t('черновик', 'draft')
                     return (
                       <a
                         key={item.rev}
@@ -2012,11 +2045,18 @@ function EntityDetailLoaded({
                         href={href(project, entity, item.rev, view, trace)}
                       >
                         <strong>v{item.rev}</strong>
-                        <span>{statusLabel(t, item.normative_status)}</span>
+                        <span>
+                          {revHasActiveWithdrawal
+                            ? t('Отозвана', 'Withdrawn')
+                            : isCurrentApproved
+                              ? t('Текущая утверждённая', 'Current approved')
+                              : revHasActiveApproval
+                                ? t('Исторически утверждена', 'Historically approved')
+                                : t('Черновик', 'Draft')}
+                        </span>
                         <div className="badges">
                           {isHead && <Badge>{t('актуальная', 'head')}</Badge>}
-                          {isApproved && <Badge tone="approved">{t('утверждена', 'approved')}</Badge>}
-                          <Badge tone={forceTone(itemForce)}>{forceLabel(t, itemForce)}</Badge>
+                          <Badge tone={itemTone}>{itemBadgeText}</Badge>
                         </div>
                       </a>
                     )
@@ -2709,7 +2749,7 @@ function Compare({
   const right = useResource<Revision>(path + '/revisions/' + after)
   const options = revisions.map(r => (
     <option key={r.rev} value={r.rev}>
-      v{r.rev} · {statusLabel(t, r.normative_status)}
+      v{r.rev}
     </option>
   ))
   return (
