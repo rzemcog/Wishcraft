@@ -1,0 +1,751 @@
+{
+  "status": "preliminary_topic_crosswalk_not_semantic_parity",
+  "source": "normative-source-units.json",
+  "rows": [
+    {
+      "id": "D-001",
+      "source_units": [
+        "D-001.01",
+        "D-001.02",
+        "D-001.03",
+        "D-001.04",
+        "D-001.05"
+      ],
+      "foundations": [
+        "F1",
+        "F2.6"
+      ],
+      "related_intents": [
+        "IR-01",
+        "IR-06"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-002",
+      "source_units": [
+        "D-002.01",
+        "D-002.02",
+        "D-002.03",
+        "D-002.04",
+        "D-002.05"
+      ],
+      "foundations": [
+        "F1"
+      ],
+      "related_intents": [
+        "IR-01"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-003",
+      "source_units": [
+        "D-003.01",
+        "D-003.02",
+        "D-003.03",
+        "D-003.04",
+        "D-003.05",
+        "D-003.06",
+        "D-003.07"
+      ],
+      "foundations": [
+        "F2.4"
+      ],
+      "related_intents": [
+        "IR-03",
+        "IR-16"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-004",
+      "source_units": [
+        "D-004.01",
+        "D-004.02",
+        "D-004.03",
+        "D-004.04",
+        "D-004.05",
+        "D-004.06"
+      ],
+      "foundations": [
+        "F2.4"
+      ],
+      "related_intents": [
+        "IR-03"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-005",
+      "source_units": [
+        "D-005.01",
+        "D-005.02",
+        "D-005.03",
+        "D-005.04",
+        "D-005.05",
+        "D-005.06"
+      ],
+      "foundations": [
+        "F2.4",
+        "F5"
+      ],
+      "related_intents": [
+        "IR-03",
+        "IR-16"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-006",
+      "source_units": [
+        "D-006.01",
+        "D-006.02",
+        "D-006.03",
+        "D-006.04",
+        "D-006.05",
+        "D-006.06",
+        "D-006.07",
+        "D-006.08",
+        "D-006.09",
+        "D-006.10",
+        "D-006.11",
+        "D-006.12",
+        "D-006.13",
+        "D-006.14",
+        "D-006.15",
+        "D-006.16",
+        "D-006.17",
+        "D-006.18",
+        "D-006.19",
+        "D-006.20",
+        "D-006.21",
+        "D-006.22"
+      ],
+      "foundations": [
+        "F2.3",
+        "F2.4",
+        "F4"
+      ],
+      "related_intents": [
+        "IR-03",
+        "IR-04",
+        "IR-16",
+        "IR-20",
+        "IR-21",
+        "IR-22",
+        "IR-23"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-007",
+      "source_units": [
+        "D-007.01",
+        "D-007.02",
+        "D-007.03",
+        "D-007.04",
+        "D-007.05",
+        "D-007.06",
+        "D-007.07",
+        "D-007.08",
+        "D-007.09"
+      ],
+      "foundations": [
+        "F1.Efficiency",
+        "F7"
+      ],
+      "related_intents": [
+        "IR-04",
+        "IR-20",
+        "IR-21",
+        "IR-22",
+        "IR-23"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-008",
+      "source_units": [
+        "D-008.01",
+        "D-008.02",
+        "D-008.03",
+        "D-008.04",
+        "D-008.05",
+        "D-008.06",
+        "D-008.07",
+        "D-008.08"
+      ],
+      "foundations": [
+        "F2.1",
+        "F2.2",
+        "F2.6",
+        "F3"
+      ],
+      "related_intents": [
+        "IR-05",
+        "IR-11",
+        "IR-14",
+        "IR-17",
+        "IR-19"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-009",
+      "source_units": [
+        "D-009.01",
+        "D-009.02",
+        "D-009.03",
+        "D-009.04",
+        "D-009.05",
+        "D-009.06"
+      ],
+      "foundations": [
+        "F2.3",
+        "F2.4"
+      ],
+      "related_intents": [],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-010",
+      "source_units": [
+        "D-010.01",
+        "D-010.02",
+        "D-010.03",
+        "D-010.04",
+        "D-010.05",
+        "D-010.06",
+        "D-010.07",
+        "D-010.08",
+        "D-010.09",
+        "D-010.10",
+        "D-010.11",
+        "D-010.12",
+        "D-010.13",
+        "D-010.14",
+        "D-010.15",
+        "D-010.16"
+      ],
+      "foundations": [
+        "F2.3",
+        "F2.6"
+      ],
+      "related_intents": [
+        "IR-05",
+        "IR-12",
+        "IR-17",
+        "IR-20",
+        "IR-21",
+        "IR-22",
+        "IR-23"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-011",
+      "source_units": [
+        "D-011.01",
+        "D-011.02",
+        "D-011.03",
+        "D-011.04"
+      ],
+      "foundations": [
+        "F6"
+      ],
+      "related_intents": [
+        "IR-02",
+        "IR-06",
+        "IR-09",
+        "IR-15"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-012",
+      "source_units": [
+        "D-012.01",
+        "D-012.02",
+        "D-012.03",
+        "D-012.04",
+        "D-012.05",
+        "D-012.06"
+      ],
+      "foundations": [
+        "F2.2"
+      ],
+      "related_intents": [
+        "IR-05",
+        "IR-10",
+        "IR-17"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-013",
+      "source_units": [
+        "D-013.01",
+        "D-013.02",
+        "D-013.03",
+        "D-013.04",
+        "D-013.05",
+        "D-013.06",
+        "D-013.07",
+        "D-013.08",
+        "D-013.09",
+        "D-013.10",
+        "D-013.11",
+        "D-013.12",
+        "D-013.13",
+        "D-013.14",
+        "D-013.15"
+      ],
+      "foundations": [
+        "F2.6",
+        "F6"
+      ],
+      "related_intents": [
+        "IR-06",
+        "IR-09",
+        "IR-10",
+        "IR-14",
+        "IR-18"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-014",
+      "source_units": [
+        "D-014.01",
+        "D-014.02",
+        "D-014.03",
+        "D-014.04",
+        "D-014.05",
+        "D-014.06",
+        "D-014.07",
+        "D-014.08",
+        "D-014.09",
+        "D-014.10"
+      ],
+      "foundations": [
+        "F5",
+        "F6"
+      ],
+      "related_intents": [
+        "IR-02",
+        "IR-06",
+        "IR-07"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-015",
+      "source_units": [
+        "D-015.01",
+        "D-015.02",
+        "D-015.03",
+        "D-015.04",
+        "D-015.05",
+        "D-015.06",
+        "D-015.07",
+        "D-015.08",
+        "D-015.09",
+        "D-015.10",
+        "D-015.11",
+        "D-015.12",
+        "D-015.13",
+        "D-015.14",
+        "D-015.15",
+        "D-015.16"
+      ],
+      "foundations": [
+        "F2.6",
+        "F6",
+        "F8"
+      ],
+      "related_intents": [
+        "IR-01",
+        "IR-08",
+        "IR-09",
+        "IR-10",
+        "IR-11",
+        "IR-12",
+        "IR-13",
+        "IR-14",
+        "IR-16",
+        "IR-17",
+        "IR-18",
+        "IR-19",
+        "IR-20",
+        "IR-21",
+        "IR-22",
+        "IR-23"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-016",
+      "source_units": [
+        "D-016.01",
+        "D-016.02"
+      ],
+      "foundations": [
+        "F3"
+      ],
+      "related_intents": [
+        "IR-17"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "D-017",
+      "source_units": [
+        "D-017.01",
+        "D-017.02",
+        "D-017.03",
+        "D-017.04",
+        "D-017.05",
+        "D-017.06",
+        "D-017.07",
+        "D-017.08",
+        "D-017.09"
+      ],
+      "foundations": [
+        "F2.6",
+        "F5",
+        "F6"
+      ],
+      "related_intents": [],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "DELIVERABLES",
+      "source_units": [
+        "DELIVERABLES.01",
+        "DELIVERABLES.02",
+        "DELIVERABLES.03",
+        "DELIVERABLES.04",
+        "DELIVERABLES.05",
+        "DELIVERABLES.06",
+        "DELIVERABLES.07"
+      ],
+      "foundations": [],
+      "related_intents": [
+        "IR-02"
+      ],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "OPEN",
+      "source_units": [
+        "OPEN.01",
+        "OPEN.02",
+        "OPEN.03",
+        "OPEN.04",
+        "OPEN.05",
+        "OPEN.06",
+        "OPEN.07",
+        "OPEN.08",
+        "OPEN.09"
+      ],
+      "foundations": [],
+      "related_intents": [],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    },
+    {
+      "id": "PREAMBLE",
+      "source_units": [
+        "PREAMBLE.01",
+        "PREAMBLE.02"
+      ],
+      "foundations": [],
+      "related_intents": [],
+      "relation": "topic_only_not_equivalence",
+      "disposition": "retain_source_pending_clause_review"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "T-SOURCE",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-INTENT",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-GOAL",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-REQ",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-EXP",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-CLAIM",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-AC",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-PO",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-EVID",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-DEC",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    },
+    {
+      "id": "T-SCOPE",
+      "version": 1,
+      "status": "approved",
+      "disposition": "retain_exact_definition"
+    }
+  ],
+  "intent_inventory": [
+    {
+      "id": "IR-01",
+      "coverage": "principle_recorded",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-02",
+      "coverage": "principle_recorded",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-03",
+      "coverage": "principle_recorded_details_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-04",
+      "coverage": "principle_recorded_details_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-05",
+      "coverage": "principle_recorded_details_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-06",
+      "coverage": "principle_recorded",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-07",
+      "coverage": "principle_recorded",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-08",
+      "coverage": "principle_recorded_details_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-09",
+      "coverage": "principle_recorded_details_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-10",
+      "coverage": "principle_recorded_details_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-11",
+      "coverage": "principle_recorded_details_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-12",
+      "coverage": "principle_recorded_details_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-13",
+      "coverage": "principle_recorded",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-14",
+      "coverage": "explicit_intent_partially_operationalized",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-15",
+      "coverage": "profile_choice_recorded",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-16",
+      "coverage": "explicit_intent_research_open",
+      "origin": "recovered_discussion",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-17",
+      "coverage": "working_definitions_approved_implementation_open",
+      "origin": "current_request",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-18",
+      "coverage": "concept_agreed_implementation_open",
+      "origin": "current_request",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-19",
+      "coverage": "profile_approach_agreed_implementation_open",
+      "origin": "current_request",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-20",
+      "coverage": "principle_approved_implementation_open",
+      "origin": "explicit_intent",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-21",
+      "coverage": "direction_agreed_policy_draft",
+      "origin": "explicit_intent",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-22",
+      "coverage": "direction_agreed_normative_revision_open",
+      "origin": "explicit_intent",
+      "disposition": "retain_source_pending_review"
+    },
+    {
+      "id": "IR-23",
+      "coverage": "principle_approved_implementation_open",
+      "origin": "explicit_intent",
+      "disposition": "retain_source_pending_review"
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "refs": [
+        "D-003",
+        "D-005",
+        "IR-03"
+      ],
+      "finding": "F2.4 references D-003–D-007 but does not restate priority of useful formalization, mandatory verifiability or stronger-method search policy. Preserve full decisions."
+    },
+    {
+      "id": "R2",
+      "refs": [
+        "D-008",
+        "D-010",
+        "D-016",
+        "IR-17"
+      ],
+      "finding": "F2.2 inferred and anticipated intent do not confer authority; glossary T-INTENT is desired state/result, not a normative requirement. New intent categories remain draft."
+    },
+    {
+      "id": "R3",
+      "refs": [
+        "D-011",
+        "IR-06",
+        "IR-15"
+      ],
+      "finding": "F6 is not a replacement for separate universal options and project composition. Git-first profile intent must not become universal obligation."
+    },
+    {
+      "id": "R4",
+      "refs": [
+        "D-015",
+        "IR-11",
+        "IR-18",
+        "IR-19"
+      ],
+      "finding": "F6/F8 do not restate research question evolution, shared authoritative data or link resilience; IR-19 is profile-level approach, not universal norm."
+    },
+    {
+      "id": "R5",
+      "refs": [
+        "D-017"
+      ],
+      "finding": "No direct IR reference to D-017 in existing intent catalog; catalog cannot establish normative coverage. D-017 remains approved despite source draft status."
+    },
+    {
+      "id": "R6",
+      "refs": [
+        "D-014",
+        "IR-07",
+        "IR-23"
+      ],
+      "finding": "IR-23 refs omit D-014 although coverage and action explicitly cite it; add derived cross-reference without rewriting historical record."
+    }
+  ]
+}
