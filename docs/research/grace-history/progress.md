@@ -17,13 +17,14 @@ Scope: ascending ID, extract transferable concepts and historical changes, disti
 - Text/caption screening: IDs 401–500, 100 records, 0 absent IDs.
 - Cumulative: IDs 1–500, 450 records, 50 absent IDs, 31 candidates.
 - Legacy v1 screening ended at ID 500; superseded by v2 for subsequent screening.
-- Historical reconstruction v2 next ID: 1101; text/caption screening IDs 1–1100 (1023 records); images screened IDs 701–1100 (271 available, 8 unavailable); earlier images pending.
+- Historical reconstruction v2 next ID: 1201; text/caption screening IDs 1–1200 (1119 records); images screened IDs 701–1200 (336 available, 9 unavailable); earlier images pending.
+- [Historical 012](historical-012.md): implementation constraints, requirement ownership, correction capability, MCP and language dependence; GH-050–054 provisional.
 - [Historical 011](historical-011.md): sufficient capability, human escalation, YAML/SQL specification experiments; GH-047–049 provisional.
 - [Historical 010](historical-010.md): iterative generation, human escalation, reasoning models, process evaluation and XP adaptation; GH-044–046 provisional.
 - [Historical 009](historical-009.md): LDB, MapCoder composition, DUP, Step-DPO distinction; GH-040–043 provisional.
 - [Historical 008](historical-008.md): artifacts, resource leveling, stage diagnostics, structured compression; GH-036–039 provisional.
 - [Historical 007](historical-007.md): explicit author development link 646→662 and LATS connection 671; four provisional transfer candidates GH-032–035.
-- Cumulative provisional candidates: 49 (31 legacy, 18 v2); missing IDs: 77. Videos excluded from mandatory review by user decision; 646/662, 671, 672 remain unreviewed. Continue posts and available images; earlier image backlog tracked separately.
+- Cumulative provisional candidates: 54 (31 legacy, 23 v2); missing IDs: 81. Videos excluded from mandatory review by user decision; 646/662, 671, 672 remain unreviewed. Continue posts and available images; earlier image backlog tracked separately.
 - [Historical 006](historical-006.md): direct author account of bot curation and promotional experiments; recurring methodology debates.
 - [Historical 005](historical-005.md): implementation experience, requirements/documentation, tool integration and energy investment; no established causal lineage.
 - Legacy text re-screening complete; continue sequentially under v2.
